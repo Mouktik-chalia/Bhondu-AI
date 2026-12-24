@@ -1,0 +1,34 @@
+Bhondu AI is a decoder-only Large Language Model built completely from scratch in PyTorch.
+Building a language model from scratch helps you understand every single component deeply.
+A tokenizer converts raw text into integer token IDs, and converts token IDs back into text.
+Byte Pair Encoding (BPE) starts with 256 byte values and iteratively merges frequent adjacent pairs.
+
+In machine learning, clean data and reproducible experiments matter more than shortcuts.
+Training a neural network requires patience, clear hypotheses, and careful evaluation.
+Numbers like 0, 42, 256, 8000, 3.14159, and 2026 should tokenize and decode accurately.
+Punctuation test: hello, world! Are you ready? Yes: "Bhondu AI" — version 0.1.0 (alpha).
+
+Whitespace and newlines:
+    Indented line with four spaces.
+	Tab-indented line.
+
+Multiple blank lines appear above and below this sentence.
+
+Unicode characters: café, naïve, résumé, über, 東京, 한국어, العربية, 🚀🔥✨, ∑∏√∞.
+
+Hindi / Devanagari compatibility samples:
+नमस्ते दुनिया! भोंदू एआई एक नया भाषा मॉडल है।
+हम शून्य से अपना खुद का लार्ज लैंग्वेज मॉडल बना रहे हैं।
+यह टोकनाइज़र अंग्रेजी और हिंदी दोनों भाषाओं को संभाल सकता है।
+डेटा तैयार करना, प्रशिक्षण करना और मूल्यांकन करना बहुत ज़रूरी है।
+भारत में आर्टिफिशियल इंटेलिजेंस का भविष्य उज्ज्वल है।
+
+Repeated phrases help BPE learn meaningful subword merges:
+the quick brown fox jumps over the lazy dog.
+the language model learns patterns from the training corpus.
+the tokenizer learns frequent byte pairs from the training text.
+language models learn from data, and better data leads to better language models.
+building a tokenizer from scratch is the first step in building Bhondu AI.
+building a decoder-only Transformer in PyTorch comes after the tokenizer is verified.
+नमस्ते दोस्त! कैसे हैं आप? मैं बिल्कुल ठीक हूँ।
+नमस्ते दोस्त! आज हम अपना खुद का टोकनाइज़र बना रहे हैं।

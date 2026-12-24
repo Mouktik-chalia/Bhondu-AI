@@ -1,0 +1,30 @@
+# ==============================================================================
+# Bhondu AI - Small Model GPU Benchmark Preset (Overrides base.yaml)
+# ==============================================================================
+# Designed for Google Colab Free GPU benchmarking and local CPU verification.
+# Exact benchmark dimensions:
+#   d_model=128, n_layers=4, n_heads=4, context_length=256, vocab_size=8000
+# ==============================================================================
+
+device: auto
+
+tokenizer:
+  vocab_size: 8000
+
+data:
+  block_size: 256
+
+model:
+  vocab_size: 8000
+  context_length: 256
+  n_layers: 4
+  n_heads: 4
+  d_model: 128
+  dropout: 0.1
+  bias: false
+  use_weight_tying: true
+
+training:
+  batch_size: 8
+  grad_accum_steps: 1
+  precision: fp16

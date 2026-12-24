@@ -1,0 +1,32 @@
+# ==============================================================================
+# Bhondu AI - Python Dependencies
+# ==============================================================================
+# Recommended Python version: 3.11 (matches Google Colab Pro compatibility)
+#
+# NOTE on PyTorch:
+#   - On Google Colab Pro (Linux + CUDA), PyTorch is typically pre-installed.
+#   - On Windows local dev (CPU-only):
+#       pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   - On Windows local dev (NVIDIA CUDA):
+#       Follow https://pytorch.org/get-started/locally/
+# ==============================================================================
+
+# --- Core ML & Numerical Computing ---
+torch>=2.2.0
+numpy>=1.26.0
+
+# --- Configuration & Utilities ---
+PyYAML>=6.0.1
+tqdm>=4.66.0
+
+# --- Data Processing (for future dataset pipeline) ---
+regex>=2023.12.25
+
+# --- Experiment Tracking & Visualization ---
+tensorboard>=2.16.0
+matplotlib>=3.8.0
+
+# --- Development & Testing ---
+pytest>=8.0.0
+ruff>=0.4.0
+ipykernel>=6.29.0

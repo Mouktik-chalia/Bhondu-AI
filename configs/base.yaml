@@ -1,0 +1,68 @@
+# ==============================================================================
+# Bhondu AI - Base Configuration
+# ==============================================================================
+# Shared default settings for local development and future training runs.
+# All model weights will be initialized randomly (trained from scratch).
+# ==============================================================================
+
+project_name: bhondu-ai
+seed: 42
+device: auto  # "auto", "cpu", "cuda", or "mps"
+
+paths:
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  tokenizer_dir: data/tokenizer
+  checkpoint_dir: checkpoints
+  log_dir: logs
+
+tokenizer:
+  type: bpe
+  vocab_size: 8192
+  min_frequency: 2
+  special_tokens:
+    - "<|endoftext|>"
+    - "<|pad|>"
+    - "<|unk|>"
+    - "<|user|>"
+    - "<|assistant|>"
+
+data:
+  train_split: 0.9
+  val_split: 0.1
+  block_size: 256
+  num_workers: 0  # Safe default for Windows local dev
+
+model:
+  vocab_size: 8192
+  context_length: 256
+  n_layers: 6
+  n_heads: 6
+  d_model: 384
+  dropout: 0.1
+  bias: false
+  use_weight_tying: true
+
+training:
+  batch_size: 16
+  grad_accum_steps: 4
+  max_steps: 10000
+  learning_rate: 0.0003
+  min_learning_rate: 0.00003
+  weight_decay: 0.1
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip: 1.0
+  warmup_steps: 500
+  lr_schedule: cosine
+  precision: fp32  # "fp32", "fp16", or "bf16"
+  eval_interval: 250
+  eval_steps: 50
+  checkpoint_interval: 1000
+  log_interval: 10
+
+generation:
+  max_new_tokens: 128
+  temperature: 0.8
+  top_k: 40
+  top_p: 0.95

@@ -1,0 +1,41 @@
+# ==============================================================================
+# Bhondu AI - Google Colab Pro Training Preset (Overrides base.yaml)
+# ==============================================================================
+# Designed for GPU training on Google Colab Pro with Google Drive storage.
+# Update paths below to match your mounted Google Drive folder when training.
+# ==============================================================================
+
+device: cuda
+
+paths:
+  raw_data_dir: /content/drive/MyDrive/bhondu-ai/data/raw
+  processed_data_dir: /content/drive/MyDrive/bhondu-ai/data/processed
+  tokenizer_dir: /content/drive/MyDrive/bhondu-ai/data/tokenizer
+  checkpoint_dir: /content/drive/MyDrive/bhondu-ai/checkpoints
+  log_dir: /content/drive/MyDrive/bhondu-ai/logs
+
+data:
+  block_size: 512
+  num_workers: 2
+
+model:
+  vocab_size: 16384
+  context_length: 512
+  n_layers: 8
+  n_heads: 8
+  d_model: 512
+  dropout: 0.1
+
+tokenizer:
+  vocab_size: 16384
+
+training:
+  batch_size: 32
+  grad_accum_steps: 4
+  max_steps: 50000
+  learning_rate: 0.0006
+  min_learning_rate: 0.00006
+  warmup_steps: 1000
+  precision: bf16  # Use bf16 on A100/L4, or fp16 on T4/V100
+  eval_interval: 500
+  checkpoint_interval: 2000
