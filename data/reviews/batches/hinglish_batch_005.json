@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinglish_batch_005",
+  "created_at": "2026-12-24T07:07:37.413765+00:00",
+  "batch_size_requested": 50,
+  "record_count": 50,
+  "category_filter": null,
+  "search_filter": null,
+  "markdown_file": "data\\reviews\\batches\\hinglish_batch_005.md",
+  "manifest_file": "data\\reviews\\batches\\hinglish_batch_005.json",
+  "records": [
+    {
+      "record_id": "hg_v3_casual_daily_100",
+      "category": "casual_daily",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 143
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_001",
+      "category": "friend_to_friend",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_002",
+      "category": "friend_to_friend",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_003",
+      "category": "friend_to_friend",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 133
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_004",
+      "category": "friend_to_friend",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 139
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_005",
+      "category": "friend_to_friend",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_006",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 130
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_007",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 141
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_008",
+      "category": "friend_to_friend",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_009",
+      "category": "friend_to_friend",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 121
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_010",
+      "category": "friend_to_friend",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_011",
+      "category": "friend_to_friend",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_012",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 131
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_013",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 143
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_014",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 150
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_015",
+      "category": "friend_to_friend",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 138
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_016",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 132
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_017",
+      "category": "friend_to_friend",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 153
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_018",
+      "category": "friend_to_friend",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_019",
+      "category": "friend_to_friend",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 146
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_020",
+      "category": "friend_to_friend",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 128
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_021",
+      "category": "friend_to_friend",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 146
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_022",
+      "category": "friend_to_friend",
+      "word_count": 17,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 106
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_023",
+      "category": "friend_to_friend",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 164
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_024",
+      "category": "friend_to_friend",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_025",
+      "category": "friend_to_friend",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 134
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_026",
+      "category": "friend_to_friend",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_027",
+      "category": "friend_to_friend",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 122
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_028",
+      "category": "friend_to_friend",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 125
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_029",
+      "category": "friend_to_friend",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 135
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_030",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 139
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_031",
+      "category": "friend_to_friend",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 163
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_032",
+      "category": "friend_to_friend",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_033",
+      "category": "friend_to_friend",
+      "word_count": 18,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 115
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_034",
+      "category": "friend_to_friend",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_035",
+      "category": "friend_to_friend",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_036",
+      "category": "friend_to_friend",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 113
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_037",
+      "category": "friend_to_friend",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_038",
+      "category": "friend_to_friend",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_039",
+      "category": "friend_to_friend",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 108
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_040",
+      "category": "friend_to_friend",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 139
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_041",
+      "category": "friend_to_friend",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 154
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_042",
+      "category": "friend_to_friend",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 155
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_043",
+      "category": "friend_to_friend",
+      "word_count": 19,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 125
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_044",
+      "category": "friend_to_friend",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 127
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_045",
+      "category": "friend_to_friend",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_046",
+      "category": "friend_to_friend",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 148
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_047",
+      "category": "friend_to_friend",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 140
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_048",
+      "category": "friend_to_friend",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 134
+      }
+    },
+    {
+      "record_id": "hg_v3_friend_to_friend_049",
+      "category": "friend_to_friend",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    }
+  ]
+}

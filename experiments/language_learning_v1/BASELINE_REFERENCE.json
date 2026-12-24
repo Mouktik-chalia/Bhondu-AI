@@ -1,0 +1,12 @@
+{
+  "checkpoint": "experiments/cpu_extended_diagnostic/checkpoints/checkpoint_step_120.pt",
+  "evaluation_source": "experiments/evaluation/results/checkpoint_generation_results.json",
+  "baseline_items": 48,
+  "languages": {"english": 20, "roman_hinglish": 16, "mixed": 12},
+  "invalid_token_ids": 0,
+  "historical_repetition_ratio": 24.0,
+  "whitespace_or_repeated_token_collapse": true,
+  "trained_comparison_checkpoint": null,
+  "measured_improvement": false,
+  "references_exposed_to_model": false
+}

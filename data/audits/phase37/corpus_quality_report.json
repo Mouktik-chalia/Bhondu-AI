@@ -1,0 +1,47 @@
+{
+  "schema_version": 37,
+  "staging_dir": "data/processed/bilingual_balanced_staging_v5",
+  "approved_for_commercial_training": false,
+  "split_sizes": {
+    "train": 1845,
+    "val": 231,
+    "test": 231
+  },
+  "total_records": 2307,
+  "total_words": 110914,
+  "language_record_counts": {
+    "english": 1268,
+    "roman_hinglish": 780,
+    "mixed": 259
+  },
+  "language_word_counts": {
+    "english": 77649,
+    "roman_hinglish": 22607,
+    "mixed": 10658
+  },
+  "language_word_pct": {
+    "english": 70.01,
+    "mixed": 9.61,
+    "roman_hinglish": 20.38
+  },
+  "quality_flags": {
+    "low_information_too_short": 1
+  },
+  "exact_duplicates": 0,
+  "near_duplicates": 0,
+  "type_token_ratio": 0.11633,
+  "leakage_check": {
+    "near_dup_threshold": 0.55,
+    "semantic_embedding_checked": false,
+    "exact_overlap": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "near_duplicate_leakage": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  }
+}

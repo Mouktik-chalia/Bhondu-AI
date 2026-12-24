@@ -1,0 +1,1 @@
+{"seed":42,"ratios":{"train":0.8,"validation":0.1,"test":0.1},"train_records":0,"validation_records":0,"test_records":0,"cross_split_exact_duplicates":0,"cross_split_normalized_duplicates":0,"grouping":"conversation_id, contributor_id or author contributor_id","test_used_for_training":false}

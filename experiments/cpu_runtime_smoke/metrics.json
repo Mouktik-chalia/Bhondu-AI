@@ -1,0 +1,27 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "torch": "2.16.0+cpu",
+  "cuda_available": false,
+  "device": "cpu",
+  "tokenizer_path": "data/tokenizer/tokenizer.json",
+  "actual_vocab_size": 501,
+  "special_token_ids": {
+    "pad": 256,
+    "unk": 257,
+    "bos": 258,
+    "eos": 259
+  },
+  "model_parameters": 134784,
+  "train_tokens": 84097,
+  "validation_tokens": 10379,
+  "steps_completed": 5,
+  "initial_train_loss": 6.239927291870117,
+  "final_train_loss": 6.123395919799805,
+  "final_validation_loss": 6.0789618492126465,
+  "losses_finite": true,
+  "checkpoint_path": "experiments\\cpu_runtime_smoke\\checkpoints\\checkpoint_step_5.pt",
+  "checkpoint_saved": true,
+  "fresh_load_step": 5,
+  "optimizer_metadata_preserved": true,
+  "provenance": "Phase 42 approved training split only; synthetic-origin, human-reviewed, not human-authored"
+}

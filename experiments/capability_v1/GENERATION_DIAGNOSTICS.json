@@ -1,0 +1,10 @@
+{
+  "source": "experiments/evaluation/results/checkpoint_generation_results.json",
+  "records": 48,
+  "duplicate_token_fraction": 0.958333,
+  "whitespace_loop_observed": true,
+  "repeated_ngram_diagnostic": "available in generation investigation artifacts",
+  "invalid_token_ids": 0,
+  "eos_claim": "not established as a capability; diagnostic outputs were dominated by max-length/repetition behavior",
+  "language_outputs": {"english": 20, "roman_hinglish": 16, "mixed": 12}
+}

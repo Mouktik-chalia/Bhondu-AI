@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "method": "grouped by source_id/document_id",
+  "train_documents": 0,
+  "validation_documents": 0,
+  "test_documents": 0,
+  "leakage_check": "vacuously passed; no acquired records"
+}

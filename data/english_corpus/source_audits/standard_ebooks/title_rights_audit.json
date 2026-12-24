@@ -1,0 +1,3821 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+  "catalogue_url": "https://standardebooks.org/ebooks",
+  "title_count": 100,
+  "classification_counts": {
+    "CANDIDATE_REQUIRES_LEGAL_REVIEW": 100,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "REJECTED": 0
+  },
+  "metadata_coverage": {
+    "title": 100,
+    "author": 100,
+    "author_death_year": 0,
+    "original_publication_year": 0,
+    "edition_information": 0
+  },
+  "collection_error": null,
+  "titles": [
+    {
+      "document_id": "a-a-milne/when-we-were-very-young",
+      "title": "When We Were Very Young",
+      "author": "A A Milne",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young",
+      "download_url": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "a-e-w-mason/the-house-of-the-arrow",
+      "title": "The House Of The Arrow",
+      "author": "A E W Mason",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/a-e-w-mason/the-house-of-the-arrow",
+      "download_url": "https://standardebooks.org/ebooks/a-e-w-mason/the-house-of-the-arrow/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/a-e-w-mason/the-house-of-the-arrow",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/a-e-w-mason/the-house-of-the-arrow",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "a-e-w-mason/the-prisoner-in-the-opal",
+      "title": "The Prisoner In The Opal",
+      "author": "A E W Mason",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/a-e-w-mason/the-prisoner-in-the-opal",
+      "download_url": "https://standardebooks.org/ebooks/a-e-w-mason/the-prisoner-in-the-opal/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/a-e-w-mason/the-prisoner-in-the-opal",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/a-e-w-mason/the-prisoner-in-the-opal",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "agatha-christie/partners-in-crime",
+      "title": "Partners In Crime",
+      "author": "Agatha Christie",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/agatha-christie/partners-in-crime",
+      "download_url": "https://standardebooks.org/ebooks/agatha-christie/partners-in-crime/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/agatha-christie/partners-in-crime",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/agatha-christie/partners-in-crime",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "ameen-rihani/the-book-of-khalid",
+      "title": "The Book Of Khalid",
+      "author": "Ameen Rihani",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/ameen-rihani/the-book-of-khalid",
+      "download_url": "https://standardebooks.org/ebooks/ameen-rihani/the-book-of-khalid/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/ameen-rihani/the-book-of-khalid",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/ameen-rihani/the-book-of-khalid",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "ann-radcliffe/the-italian",
+      "title": "The Italian",
+      "author": "Ann Radcliffe",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian",
+      "download_url": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/ann-radcliffe/the-italian",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "anna-katharine-green/hand-and-ring",
+      "title": "Hand And Ring",
+      "author": "Anna Katharine Green",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/anna-katharine-green/hand-and-ring",
+      "download_url": "https://standardebooks.org/ebooks/anna-katharine-green/hand-and-ring/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/anna-katharine-green/hand-and-ring",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/anna-katharine-green/hand-and-ring",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "anton-chekhov/ivanov/constance-garnett",
+      "title": "Ivanov",
+      "author": "Anton Chekhov",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/anton-chekhov/ivanov/constance-garnett",
+      "download_url": "https://standardebooks.org/ebooks/anton-chekhov/ivanov/constance-garnett/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/anton-chekhov/ivanov/constance-garnett",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/anton-chekhov/ivanov/constance-garnett",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "aristophanes/the-birds/the-athenian-society",
+      "title": "The Birds",
+      "author": "Aristophanes",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society",
+      "download_url": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "arthur-b-reeve/craig-kennedy-stories",
+      "title": "Craig Kennedy Stories",
+      "author": "Arthur B Reeve",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories",
+      "download_url": "https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "arthur-conan-doyle/brigadier-gerard-stories",
+      "title": "Brigadier Gerard Stories",
+      "author": "Arthur Conan Doyle",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/brigadier-gerard-stories",
+      "download_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/brigadier-gerard-stories/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/brigadier-gerard-stories",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/arthur-conan-doyle/brigadier-gerard-stories",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "arthur-conan-doyle/sir-nigel",
+      "title": "Sir Nigel",
+      "author": "Arthur Conan Doyle",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel",
+      "download_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "arthur-ransome/racundras-first-cruise",
+      "title": "Racundras First Cruise",
+      "author": "Arthur Ransome",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/arthur-ransome/racundras-first-cruise",
+      "download_url": "https://standardebooks.org/ebooks/arthur-ransome/racundras-first-cruise/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/arthur-ransome/racundras-first-cruise",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/arthur-ransome/racundras-first-cruise",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "benito-perez-galdos/saragossa/minna-caroline-smith",
+      "title": "Saragossa",
+      "author": "Benito Perez Galdos",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/benito-perez-galdos/saragossa/minna-caroline-smith",
+      "download_url": "https://standardebooks.org/ebooks/benito-perez-galdos/saragossa/minna-caroline-smith/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/benito-perez-galdos/saragossa/minna-caroline-smith",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/benito-perez-galdos/saragossa/minna-caroline-smith",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "c-h-spurgeon/the-art-of-illustration",
+      "title": "The Art Of Illustration",
+      "author": "C H Spurgeon",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration",
+      "download_url": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "carolyn-wells/the-gold-bag",
+      "title": "The Gold Bag",
+      "author": "Carolyn Wells",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag",
+      "download_url": "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "charles-brockden-brown/wieland",
+      "title": "Wieland",
+      "author": "Charles Brockden Brown",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/charles-brockden-brown/wieland",
+      "download_url": "https://standardebooks.org/ebooks/charles-brockden-brown/wieland/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/charles-brockden-brown/wieland",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/charles-brockden-brown/wieland",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "charles-dickens/the-mystery-of-edwin-drood",
+      "title": "The Mystery Of Edwin Drood",
+      "author": "Charles Dickens",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/charles-dickens/the-mystery-of-edwin-drood",
+      "download_url": "https://standardebooks.org/ebooks/charles-dickens/the-mystery-of-edwin-drood/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/charles-dickens/the-mystery-of-edwin-drood",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/charles-dickens/the-mystery-of-edwin-drood",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "charles-kingsley/hypatia",
+      "title": "Hypatia",
+      "author": "Charles Kingsley",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/charles-kingsley/hypatia",
+      "download_url": "https://standardebooks.org/ebooks/charles-kingsley/hypatia/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/charles-kingsley/hypatia",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/charles-kingsley/hypatia",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "charlotte-m-yonge/the-clever-woman-of-the-family",
+      "title": "The Clever Woman Of The Family",
+      "author": "Charlotte M Yonge",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/charlotte-m-yonge/the-clever-woman-of-the-family",
+      "download_url": "https://standardebooks.org/ebooks/charlotte-m-yonge/the-clever-woman-of-the-family/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/charlotte-m-yonge/the-clever-woman-of-the-family",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/charlotte-m-yonge/the-clever-woman-of-the-family",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "confucius/analects/james-legge",
+      "title": "Analects",
+      "author": "Confucius",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/confucius/analects/james-legge",
+      "download_url": "https://standardebooks.org/ebooks/confucius/analects/james-legge/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/confucius/analects/james-legge",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/confucius/analects/james-legge",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "d-l-moody/the-way-to-god-and-how-to-find-it",
+      "title": "The Way To God And How To Find It",
+      "author": "D L Moody",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it",
+      "download_url": "https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "david-hume/a-treatise-of-human-nature",
+      "title": "A Treatise Of Human Nature",
+      "author": "David Hume",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/david-hume/a-treatise-of-human-nature",
+      "download_url": "https://standardebooks.org/ebooks/david-hume/a-treatise-of-human-nature/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/david-hume/a-treatise-of-human-nature",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/david-hume/a-treatise-of-human-nature",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "david-hume/an-enquiry-concerning-the-principles-of-morals",
+      "title": "An Enquiry Concerning The Principles Of Morals",
+      "author": "David Hume",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals",
+      "download_url": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "dorothy-m-richardson/deadlock",
+      "title": "Deadlock",
+      "author": "Dorothy M Richardson",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/deadlock",
+      "download_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/deadlock/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/deadlock",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/dorothy-m-richardson/deadlock",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "dorothy-m-richardson/interim",
+      "title": "Interim",
+      "author": "Dorothy M Richardson",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/interim",
+      "download_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/interim/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/interim",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/dorothy-m-richardson/interim",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "dorothy-m-richardson/oberland",
+      "title": "Oberland",
+      "author": "Dorothy M Richardson",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/oberland",
+      "download_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/oberland/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/oberland",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/dorothy-m-richardson/oberland",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "dorothy-m-richardson/revolving-lights",
+      "title": "Revolving Lights",
+      "author": "Dorothy M Richardson",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/revolving-lights",
+      "download_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/revolving-lights/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/revolving-lights",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/dorothy-m-richardson/revolving-lights",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "dorothy-m-richardson/the-trap",
+      "title": "The Trap",
+      "author": "Dorothy M Richardson",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/the-trap",
+      "download_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/the-trap/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/dorothy-m-richardson/the-trap",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/dorothy-m-richardson/the-trap",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "e-nesbit/beautiful-stories-from-shakespeare",
+      "title": "Beautiful Stories From Shakespeare",
+      "author": "E Nesbit",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/e-nesbit/beautiful-stories-from-shakespeare",
+      "download_url": "https://standardebooks.org/ebooks/e-nesbit/beautiful-stories-from-shakespeare/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/e-nesbit/beautiful-stories-from-shakespeare",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/e-nesbit/beautiful-stories-from-shakespeare",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "edgar-rice-burroughs/a-fighting-man-of-mars",
+      "title": "A Fighting Man Of Mars",
+      "author": "Edgar Rice Burroughs",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars",
+      "download_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "edgar-rice-burroughs/pirates-of-venus",
+      "title": "Pirates Of Venus",
+      "author": "Edgar Rice Burroughs",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/pirates-of-venus",
+      "download_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/pirates-of-venus/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/pirates-of-venus",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/edgar-rice-burroughs/pirates-of-venus",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "edgar-rice-burroughs/the-cave-girl",
+      "title": "The Cave Girl",
+      "author": "Edgar Rice Burroughs",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl",
+      "download_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "edgar-saltus/short-fiction",
+      "title": "Short Fiction",
+      "author": "Edgar Saltus",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/edgar-saltus/short-fiction",
+      "download_url": "https://standardebooks.org/ebooks/edgar-saltus/short-fiction/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/edgar-saltus/short-fiction",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/edgar-saltus/short-fiction",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "edgar-saltus/the-perfume-of-eros",
+      "title": "The Perfume Of Eros",
+      "author": "Edgar Saltus",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/edgar-saltus/the-perfume-of-eros",
+      "download_url": "https://standardebooks.org/ebooks/edgar-saltus/the-perfume-of-eros/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/edgar-saltus/the-perfume-of-eros",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/edgar-saltus/the-perfume-of-eros",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "edmund-burke/reflections-on-the-revolution-in-france",
+      "title": "Reflections On The Revolution In France",
+      "author": "Edmund Burke",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france",
+      "download_url": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "ernst-junger/the-storm-of-steel/basil-creighton",
+      "title": "The Storm Of Steel",
+      "author": "Ernst Junger",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/ernst-junger/the-storm-of-steel/basil-creighton",
+      "download_url": "https://standardebooks.org/ebooks/ernst-junger/the-storm-of-steel/basil-creighton/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/ernst-junger/the-storm-of-steel/basil-creighton",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/ernst-junger/the-storm-of-steel/basil-creighton",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "fergus-hume/the-green-mummy",
+      "title": "The Green Mummy",
+      "author": "Fergus Hume",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/fergus-hume/the-green-mummy",
+      "download_url": "https://standardebooks.org/ebooks/fergus-hume/the-green-mummy/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/fergus-hume/the-green-mummy",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/fergus-hume/the-green-mummy",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "franklin-w-dixon/the-great-airport-mystery",
+      "title": "The Great Airport Mystery",
+      "author": "Franklin W Dixon",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/franklin-w-dixon/the-great-airport-mystery",
+      "download_url": "https://standardebooks.org/ebooks/franklin-w-dixon/the-great-airport-mystery/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/franklin-w-dixon/the-great-airport-mystery",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/franklin-w-dixon/the-great-airport-mystery",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky",
+      "title": "The Condition Of The Working Class In England",
+      "author": "Friedrich Engels",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky",
+      "download_url": "https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "george-eliot/romola",
+      "title": "Romola",
+      "author": "George Eliot",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/george-eliot/romola",
+      "download_url": "https://standardebooks.org/ebooks/george-eliot/romola/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/george-eliot/romola",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/george-eliot/romola",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "george-macdonald/if-i-had-a-father",
+      "title": "If I Had A Father",
+      "author": "George Macdonald",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father",
+      "download_url": "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "george-macdonald/within-and-without",
+      "title": "Within And Without",
+      "author": "George Macdonald",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/george-macdonald/within-and-without",
+      "download_url": "https://standardebooks.org/ebooks/george-macdonald/within-and-without/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/george-macdonald/within-and-without",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/george-macdonald/within-and-without",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "gustave-flaubert/sentimental-education/m-walter-dunne",
+      "title": "Sentimental Education",
+      "author": "Gustave Flaubert",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/gustave-flaubert/sentimental-education/m-walter-dunne",
+      "download_url": "https://standardebooks.org/ebooks/gustave-flaubert/sentimental-education/m-walter-dunne/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/gustave-flaubert/sentimental-education/m-walter-dunne",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/gustave-flaubert/sentimental-education/m-walter-dunne",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "h-c-mcneile/the-black-gang",
+      "title": "The Black Gang",
+      "author": "H C Mcneile",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-black-gang",
+      "download_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-black-gang/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-black-gang",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/h-c-mcneile/the-black-gang",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "h-c-mcneile/the-final-count",
+      "title": "The Final Count",
+      "author": "H C Mcneile",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-final-count",
+      "download_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-final-count/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-final-count",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/h-c-mcneile/the-final-count",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "h-c-mcneile/the-third-round",
+      "title": "The Third Round",
+      "author": "H C Mcneile",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-third-round",
+      "download_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-third-round/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/h-c-mcneile/the-third-round",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/h-c-mcneile/the-third-round",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "h-g-wells/the-wheels-of-chance",
+      "title": "The Wheels Of Chance",
+      "author": "H G Wells",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/h-g-wells/the-wheels-of-chance",
+      "download_url": "https://standardebooks.org/ebooks/h-g-wells/the-wheels-of-chance/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/h-g-wells/the-wheels-of-chance",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/h-g-wells/the-wheels-of-chance",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "harry-harrison/short-fiction",
+      "title": "Short Fiction",
+      "author": "Harry Harrison",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/harry-harrison/short-fiction",
+      "download_url": "https://standardebooks.org/ebooks/harry-harrison/short-fiction/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/harry-harrison/short-fiction",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/harry-harrison/short-fiction",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "heinrich-kramer/malleus-maleficarum/montague-summers",
+      "title": "Malleus Maleficarum",
+      "author": "Heinrich Kramer",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/heinrich-kramer/malleus-maleficarum/montague-summers",
+      "download_url": "https://standardebooks.org/ebooks/heinrich-kramer/malleus-maleficarum/montague-summers/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/heinrich-kramer/malleus-maleficarum/montague-summers",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/heinrich-kramer/malleus-maleficarum/montague-summers",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "henry-seton-merriman/barlasch-of-the-guard",
+      "title": "Barlasch Of The Guard",
+      "author": "Henry Seton Merriman",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard",
+      "download_url": "https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "henry-seton-merriman/suspense",
+      "title": "Suspense",
+      "author": "Henry Seton Merriman",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/henry-seton-merriman/suspense",
+      "download_url": "https://standardebooks.org/ebooks/henry-seton-merriman/suspense/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/henry-seton-merriman/suspense",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/henry-seton-merriman/suspense",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "henry-seton-merriman/the-sowers",
+      "title": "The Sowers",
+      "author": "Henry Seton Merriman",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/henry-seton-merriman/the-sowers",
+      "download_url": "https://standardebooks.org/ebooks/henry-seton-merriman/the-sowers/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/henry-seton-merriman/the-sowers",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/henry-seton-merriman/the-sowers",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "henry-seton-merriman/the-vultures",
+      "title": "The Vultures",
+      "author": "Henry Seton Merriman",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures",
+      "download_url": "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "henry-seton-merriman/with-edged-tools",
+      "title": "With Edged Tools",
+      "author": "Henry Seton Merriman",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools",
+      "download_url": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "henry-van-dyke-jr/the-house-of-rimmon",
+      "title": "The House Of Rimmon",
+      "author": "Henry Van Dyke Jr",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/henry-van-dyke-jr/the-house-of-rimmon",
+      "download_url": "https://standardebooks.org/ebooks/henry-van-dyke-jr/the-house-of-rimmon/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/henry-van-dyke-jr/the-house-of-rimmon",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/henry-van-dyke-jr/the-house-of-rimmon",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "henry-wade/the-duke-of-yorks-steps",
+      "title": "The Duke Of Yorks Steps",
+      "author": "Henry Wade",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps",
+      "download_url": "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "herbert-gorman/the-place-called-dagon",
+      "title": "The Place Called Dagon",
+      "author": "Herbert Gorman",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/herbert-gorman/the-place-called-dagon",
+      "download_url": "https://standardebooks.org/ebooks/herbert-gorman/the-place-called-dagon/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/herbert-gorman/the-place-called-dagon",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/herbert-gorman/the-place-called-dagon",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "herman-whitaker/the-mystery-of-the-barranca",
+      "title": "The Mystery Of The Barranca",
+      "author": "Herman Whitaker",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/herman-whitaker/the-mystery-of-the-barranca",
+      "download_url": "https://standardebooks.org/ebooks/herman-whitaker/the-mystery-of-the-barranca/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/herman-whitaker/the-mystery-of-the-barranca",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/herman-whitaker/the-mystery-of-the-barranca",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "italo-svevo/confessions-of-zeno/beryl-de-zoete",
+      "title": "Confessions Of Zeno",
+      "author": "Italo Svevo",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete",
+      "download_url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "j-j-connington/nemesis-at-raynham-parva",
+      "title": "Nemesis At Raynham Parva",
+      "author": "J J Connington",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/j-j-connington/nemesis-at-raynham-parva",
+      "download_url": "https://standardebooks.org/ebooks/j-j-connington/nemesis-at-raynham-parva/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/j-j-connington/nemesis-at-raynham-parva",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/j-j-connington/nemesis-at-raynham-parva",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "j-storer-clouston/the-man-from-the-clouds",
+      "title": "The Man From The Clouds",
+      "author": "J Storer Clouston",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/j-storer-clouston/the-man-from-the-clouds",
+      "download_url": "https://standardebooks.org/ebooks/j-storer-clouston/the-man-from-the-clouds/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/j-storer-clouston/the-man-from-the-clouds",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/j-storer-clouston/the-man-from-the-clouds",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "james-branch-cabell/the-line-of-love",
+      "title": "The Line Of Love",
+      "author": "James Branch Cabell",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/james-branch-cabell/the-line-of-love",
+      "download_url": "https://standardebooks.org/ebooks/james-branch-cabell/the-line-of-love/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/james-branch-cabell/the-line-of-love",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/james-branch-cabell/the-line-of-love",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "jane-c-loudon/the-mummy",
+      "title": "The Mummy",
+      "author": "Jane C Loudon",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/jane-c-loudon/the-mummy",
+      "download_url": "https://standardebooks.org/ebooks/jane-c-loudon/the-mummy/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/jane-c-loudon/the-mummy",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/jane-c-loudon/the-mummy",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "john-buchan/short-fiction",
+      "title": "Short Fiction",
+      "author": "John Buchan",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/john-buchan/short-fiction",
+      "download_url": "https://standardebooks.org/ebooks/john-buchan/short-fiction/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/john-buchan/short-fiction",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/john-buchan/short-fiction",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "john-donne/poetry",
+      "title": "Poetry",
+      "author": "John Donne",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/john-donne/poetry",
+      "download_url": "https://standardebooks.org/ebooks/john-donne/poetry/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/john-donne/poetry",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/john-donne/poetry",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "john-gay/the-beggars-opera",
+      "title": "The Beggars Opera",
+      "author": "John Gay",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/john-gay/the-beggars-opera",
+      "download_url": "https://standardebooks.org/ebooks/john-gay/the-beggars-opera/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/john-gay/the-beggars-opera",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/john-gay/the-beggars-opera",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "john-meade-falkner/the-lost-stradivarius",
+      "title": "The Lost Stradivarius",
+      "author": "John Meade Falkner",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/john-meade-falkner/the-lost-stradivarius",
+      "download_url": "https://standardebooks.org/ebooks/john-meade-falkner/the-lost-stradivarius/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/john-meade-falkner/the-lost-stradivarius",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/john-meade-falkner/the-lost-stradivarius",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "joseph-conrad/short-fiction",
+      "title": "Short Fiction",
+      "author": "Joseph Conrad",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/joseph-conrad/short-fiction",
+      "download_url": "https://standardebooks.org/ebooks/joseph-conrad/short-fiction/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/joseph-conrad/short-fiction",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/joseph-conrad/short-fiction",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "joseph-conrad/suspense",
+      "title": "Suspense",
+      "author": "Joseph Conrad",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/joseph-conrad/suspense",
+      "download_url": "https://standardebooks.org/ebooks/joseph-conrad/suspense/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/joseph-conrad/suspense",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/joseph-conrad/suspense",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "joseph-conrad/the-rescue",
+      "title": "The Rescue",
+      "author": "Joseph Conrad",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/joseph-conrad/the-rescue",
+      "download_url": "https://standardebooks.org/ebooks/joseph-conrad/the-rescue/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/joseph-conrad/the-rescue",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/joseph-conrad/the-rescue",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington",
+      "title": "Robur The Conqueror",
+      "author": "Jules Verne",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington",
+      "download_url": "https://standardebooks.org/ebooks/jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "kahlil-gibran/jesus-the-son-of-man",
+      "title": "Jesus The Son Of Man",
+      "author": "Kahlil Gibran",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/kahlil-gibran/jesus-the-son-of-man",
+      "download_url": "https://standardebooks.org/ebooks/kahlil-gibran/jesus-the-son-of-man/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/kahlil-gibran/jesus-the-son-of-man",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/kahlil-gibran/jesus-the-son-of-man",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "karel-capek/krakatit/lawrence-hyde",
+      "title": "Krakatit",
+      "author": "Karel Capek",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/karel-capek/krakatit/lawrence-hyde",
+      "download_url": "https://standardebooks.org/ebooks/karel-capek/krakatit/lawrence-hyde/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/karel-capek/krakatit/lawrence-hyde",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/karel-capek/krakatit/lawrence-hyde",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "l-frank-baum/the-emerald-city-of-oz",
+      "title": "The Emerald City Of Oz",
+      "author": "L Frank Baum",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz",
+      "download_url": "https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "maria-lowell/poetry",
+      "title": "Poetry",
+      "author": "Maria Lowell",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/maria-lowell/poetry",
+      "download_url": "https://standardebooks.org/ebooks/maria-lowell/poetry/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/maria-lowell/poetry",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/maria-lowell/poetry",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "marie-belloc-lowndes/the-chink-in-the-armour",
+      "title": "The Chink In The Armour",
+      "author": "Marie Belloc Lowndes",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/marie-belloc-lowndes/the-chink-in-the-armour",
+      "download_url": "https://standardebooks.org/ebooks/marie-belloc-lowndes/the-chink-in-the-armour/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/marie-belloc-lowndes/the-chink-in-the-armour",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/marie-belloc-lowndes/the-chink-in-the-armour",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons",
+      "title": "The Protestant Ethic And The Spirit Of Capitalism",
+      "author": "Max Weber",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons",
+      "download_url": "https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+      "title": "Midst The Wild Carpathians",
+      "author": "Mor Jokai",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+      "download_url": "https://standardebooks.org/ebooks/mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain",
+      "title": "The Slaves Of The Padishah",
+      "author": "Mor Jokai",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain",
+      "download_url": "https://standardebooks.org/ebooks/mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "mourning-dove/cogewea-the-half-blood",
+      "title": "Cogewea The Half Blood",
+      "author": "Mourning Dove",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/mourning-dove/cogewea-the-half-blood",
+      "download_url": "https://standardebooks.org/ebooks/mourning-dove/cogewea-the-half-blood/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/mourning-dove/cogewea-the-half-blood",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/mourning-dove/cogewea-the-half-blood",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+      "title": "A Narrative Of The Life And Travels Of Mrs Nancy Prince",
+      "author": "Nancy Prince",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+      "download_url": "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "noel-coward/hay-fever",
+      "title": "Hay Fever",
+      "author": "Noel Coward",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/noel-coward/hay-fever",
+      "download_url": "https://standardebooks.org/ebooks/noel-coward/hay-fever/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/noel-coward/hay-fever",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/noel-coward/hay-fever",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "noel-loomis/short-science-fiction",
+      "title": "Short Science Fiction",
+      "author": "Noel Loomis",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/noel-loomis/short-science-fiction",
+      "download_url": "https://standardebooks.org/ebooks/noel-loomis/short-science-fiction/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/noel-loomis/short-science-fiction",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/noel-loomis/short-science-fiction",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "pauline-e-hopkins/contending-forces",
+      "title": "Contending Forces",
+      "author": "Pauline E Hopkins",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/pauline-e-hopkins/contending-forces",
+      "download_url": "https://standardebooks.org/ebooks/pauline-e-hopkins/contending-forces/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/pauline-e-hopkins/contending-forces",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/pauline-e-hopkins/contending-forces",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "pauline-e-hopkins/of-one-blood",
+      "title": "Of One Blood",
+      "author": "Pauline E Hopkins",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/pauline-e-hopkins/of-one-blood",
+      "download_url": "https://standardebooks.org/ebooks/pauline-e-hopkins/of-one-blood/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/pauline-e-hopkins/of-one-blood",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/pauline-e-hopkins/of-one-blood",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+      "title": "The Home And The World",
+      "author": "Rabindranath Tagore",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+      "download_url": "https://standardebooks.org/ebooks/rabindranath-tagore/the-home-and-the-world/surendranath-tagore/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "ring-lardner/fred-gross-stories",
+      "title": "Fred Gross Stories",
+      "author": "Ring Lardner",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/ring-lardner/fred-gross-stories",
+      "download_url": "https://standardebooks.org/ebooks/ring-lardner/fred-gross-stories/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/ring-lardner/fred-gross-stories",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/ring-lardner/fred-gross-stories",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "robert-hugh-benson/the-necromancers",
+      "title": "The Necromancers",
+      "author": "Robert Hugh Benson",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/robert-hugh-benson/the-necromancers",
+      "download_url": "https://standardebooks.org/ebooks/robert-hugh-benson/the-necromancers/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/robert-hugh-benson/the-necromancers",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/robert-hugh-benson/the-necromancers",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "rudyard-kipling/captains-courageous",
+      "title": "Captains Courageous",
+      "author": "Rudyard Kipling",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/rudyard-kipling/captains-courageous",
+      "download_url": "https://standardebooks.org/ebooks/rudyard-kipling/captains-courageous/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/rudyard-kipling/captains-courageous",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/rudyard-kipling/captains-courageous",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "sabine-baring-gould/mehalah",
+      "title": "Mehalah",
+      "author": "Sabine Baring Gould",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/sabine-baring-gould/mehalah",
+      "download_url": "https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/sabine-baring-gould/mehalah",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/sabine-baring-gould/mehalah",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard",
+      "title": "The Emperor Of Portugallia",
+      "author": "Selma Lagerlof",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard",
+      "download_url": "https://standardebooks.org/ebooks/selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "seneca/moral-letters-to-lucilius/richard-m-gummere",
+      "title": "Moral Letters To Lucilius",
+      "author": "Seneca",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere",
+      "download_url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "siegfried-sassoon/memoirs-of-an-infantry-officer",
+      "title": "Memoirs Of An Infantry Officer",
+      "author": "Siegfried Sassoon",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/siegfried-sassoon/memoirs-of-an-infantry-officer",
+      "download_url": "https://standardebooks.org/ebooks/siegfried-sassoon/memoirs-of-an-infantry-officer/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/siegfried-sassoon/memoirs-of-an-infantry-officer",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/siegfried-sassoon/memoirs-of-an-infantry-officer",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "sutton-e-griggs/overshadowed",
+      "title": "Overshadowed",
+      "author": "Sutton E Griggs",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed",
+      "download_url": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+      "title": "A Book Lovers Holidays In The Open",
+      "author": "Theodore Roosevelt",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+      "download_url": "https://standardebooks.org/ebooks/theodore-roosevelt/a-book-lovers-holidays-in-the-open/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "theodore-roosevelt/outdoor-pastimes-of-an-american-hunter",
+      "title": "Outdoor Pastimes Of An American Hunter",
+      "author": "Theodore Roosevelt",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter",
+      "download_url": "https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "thomas-mann/short-fiction/various-translators",
+      "title": "Short Fiction",
+      "author": "Thomas Mann",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/thomas-mann/short-fiction/various-translators",
+      "download_url": "https://standardebooks.org/ebooks/thomas-mann/short-fiction/various-translators/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/thomas-mann/short-fiction/various-translators",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/thomas-mann/short-fiction/various-translators",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "w-e-b-du-bois/the-quest-of-the-silver-fleece",
+      "title": "The Quest Of The Silver Fleece",
+      "author": "W E B Du Bois",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/w-e-b-du-bois/the-quest-of-the-silver-fleece",
+      "download_url": "https://standardebooks.org/ebooks/w-e-b-du-bois/the-quest-of-the-silver-fleece/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/w-e-b-du-bois/the-quest-of-the-silver-fleece",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/w-e-b-du-bois/the-quest-of-the-silver-fleece",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    },
+    {
+      "document_id": "w-h-davies/the-autobiography-of-a-super-tramp",
+      "title": "The Autobiography Of A Super Tramp",
+      "author": "W H Davies",
+      "author_death_year": null,
+      "original_publication_year": null,
+      "edition_information": null,
+      "official_project_url": "https://standardebooks.org/ebooks/w-h-davies/the-autobiography-of-a-super-tramp",
+      "download_url": "https://standardebooks.org/ebooks/w-h-davies/the-autobiography-of-a-super-tramp/downloads",
+      "catalogue_metadata_url": "https://standardebooks.org/ebooks/w-h-davies/the-autobiography-of-a-super-tramp",
+      "cc0_dedication_evidence": {
+        "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+        "claim": "Standard Ebooks dedicates project-produced work to CC0; this does not independently clear the underlying work."
+      },
+      "underlying_work_copyright_concerns": [
+        "Underlying public-domain status must be verified per work and jurisdiction."
+      ],
+      "translation_editorial_illustration_concerns": [
+        "Translation, editorial additions, introductions, notes, and illustrations require component-level review."
+      ],
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "status": "CANDIDATE_REQUIRES_LEGAL_REVIEW",
+      "missing_evidence": [
+        "author death year",
+        "original publication year",
+        "edition and source scan",
+        "India copyright analysis",
+        "third-party content inventory"
+      ],
+      "conflicting_evidence": [],
+      "evidence_urls": [
+        "https://standardebooks.org/ebooks/w-h-davies/the-autobiography-of-a-super-tramp",
+        "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+      ],
+      "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+      "collection_error": null
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"type":"object","required":["contributor_id","consent_reference","agreement_version","consent_date","withdrawal_contact"],"properties":{"contributor_id":{"type":"string"},"consent_reference":{"type":"string"},"agreement_version":{"type":"string"},"consent_date":{"type":"string"},"withdrawal_contact":{"type":"string"},"legal_review_status":{"enum":["required","reviewed"]}}}

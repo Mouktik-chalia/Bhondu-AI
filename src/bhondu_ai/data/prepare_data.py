@@ -13,6 +13,7 @@ import argparse
 from pathlib import Path
 
 from bhondu_ai.config import ProjectConfig
+from bhondu_ai.data.manifest import MANIFEST_CATEGORIES, verify_manifest_for_category
 from bhondu_ai.data.pipeline import DatasetPreparationPipeline
 
 
@@ -44,11 +45,40 @@ def parse_args() -> argparse.Namespace:
         default=1,
         help="Minimum normalized character length to keep a record (default: 1).",
     )
+    parser.add_argument(
+        "--manifest",
+        type=Path,
+        default=None,
+        help="Path to dataset manifest JSON; enforces approved provenance before preparation.",
+    )
+    parser.add_argument(
+        "--dataset-category",
+        choices=MANIFEST_CATEGORIES,
+        default="pretraining_text",
+        help="Manifest category to verify (default: pretraining_text).",
+    )
+    parser.add_argument(
+        "--dataset-name",
+        type=str,
+        default=None,
+        help="Optional exact dataset name that must be approved in the manifest category.",
+    )
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
+    if args.manifest is not None:
+        approved = verify_manifest_for_category(
+            manifest_path=args.manifest,
+            category=args.dataset_category,
+            dataset_name=args.dataset_name,
+        )
+        print(
+            f"Manifest verified: {len(approved)} approved entry(ies) "
+            f"in '{args.dataset_category}'."
+        )
+
     project_config = ProjectConfig.from_yaml(args.config)
     output_dir = args.output or Path(project_config.paths.processed_data_dir)
 
@@ -56,7 +86,7 @@ def main() -> None:
         project_config,
         min_length=args.min_length,
     )
-    _, _, stats, saved_paths = pipeline.run(source_path=args.input, output_dir=output_dir)
+    _, _, _, stats, saved_paths = pipeline.run_splits(source_path=args.input, output_dir=output_dir)
 
     print(stats.format_report())
     if saved_paths:

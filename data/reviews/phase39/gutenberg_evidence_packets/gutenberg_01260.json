@@ -1,0 +1,37 @@
+{
+  "schema_version": 39,
+  "generated_at": "2026-12-24T06:36:45.164492+00:00",
+  "gutenberg_id": 1260,
+  "pool": "expansion",
+  "title": "Jane Eyre",
+  "author": "Charlotte Brontë",
+  "author_death_year": 1855,
+  "original_publication_year": 1847,
+  "translation_status": "original_english_work_verify_edition",
+  "edition_info": "Original English novel.",
+  "source_url": "https://www.gutenberg.org/ebooks/1260.txt.utf-8",
+  "sha256": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631",
+  "cleaned_word_count": 189613,
+  "cleaning_audit": {
+    "validation_found": true,
+    "overall_passed": null,
+    "word_retention_pct": null,
+    "boilerplate_removed": null
+  },
+  "india_copyright_checklist": [
+    "Confirm author death year + 60 years elapsed under Indian Copyright Act 1957.",
+    "Confirm no separate translator/editor copyright subsists in this edition.",
+    "Confirm Project Gutenberg trademarks/headers removed from training copy.",
+    "Confirm no jurisdiction-specific commercial AI training restriction applies."
+  ],
+  "missing_evidence": [
+    "Formal confirmation of public-domain status in India (not just US).",
+    "Verification that no modern copyrighted introduction, notes, or illustrations remain in the acquired edition."
+  ],
+  "approval_status": "PENDING_LEGAL_REVIEW",
+  "final_legal_decision": "PENDING",
+  "approved_for_commercial_training": false,
+  "reviewer_id": "",
+  "decision_date": "",
+  "decision_reason": ""
+}

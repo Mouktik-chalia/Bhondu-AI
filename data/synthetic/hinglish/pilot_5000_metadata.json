@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "total_records": 5000,
+  "seed": 42,
+  "origin": "synthetic",
+  "is_human_written": false,
+  "generation_method": "deterministic_structured_composer_v2",
+  "approval_status": "pending_review",
+  "category_counts": {
+    "qa_detailed": 500,
+    "explanations_teaching": 500,
+    "code_switching": 500,
+    "friend_to_friend": 500,
+    "casual_daily": 500,
+    "problem_solving": 500,
+    "multi_turn": 500,
+    "shopping_money": 500,
+    "college_student": 500,
+    "tech_programming": 500
+  },
+  "output_file": "data\\synthetic\\hinglish\\pilot_5000.jsonl"
+}

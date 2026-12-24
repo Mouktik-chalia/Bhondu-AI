@@ -1,0 +1,24 @@
+gutenberg_id,pool,title,author,author_death_year,original_publication_year,earliest_india_pd_year_sec22,potentially_pd_india,cleaned_word_count,raw_file_found,raw_sha256_matches_ledger,cleaned_file_found,editorial_markers,automated_suggested_decision,human_legal_decision,approval_status,gutenberg_ebook_url
+11,baseline,Alice's Adventures in Wonderland,Lewis Carroll (Charles Lutwidge Dodgson),1898,1865,1959,True,27429,True,True,True,illustration,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/11
+84,baseline,"Frankenstein; Or, The Modern Prometheus",Mary Wollstonecraft Shelley,1851,1818,1912,True,75394,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/84
+1342,baseline,Pride and Prejudice,Jane Austen,1817,1813,1878,True,128531,True,True,True,illustration; illustrations; preface,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/1342
+23,expansion,Narrative of the Life of Frederick Douglass,Frederick Douglass,1895,1845,1956,True,41372,True,True,True,preface,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/23
+36,expansion,The War of the Worlds,H. G. Wells,1946,1898,2007,True,61018,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/36
+46,expansion,A Christmas Carol,Charles Dickens,1870,1843,1931,True,28858,True,True,True,preface,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/46
+74,expansion,The Adventures of Tom Sawyer,Mark Twain (Samuel Langhorne Clemens),1910,1876,1971,True,74394,True,True,True,illustrations; preface,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/74
+76,expansion,Adventures of Huckleberry Finn,Mark Twain (Samuel Langhorne Clemens),1910,1884,1971,True,117787,True,True,True,illustrations,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/76
+98,expansion,A Tale of Two Cities,Charles Dickens,1870,1859,1931,True,138495,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/98
+158,expansion,Emma,Jane Austen,1817,1815,1878,True,162103,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/158
+161,expansion,Sense and Sensibility,Jane Austen,1817,1811,1878,True,120872,True,True,True,illustration,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/161
+205,expansion,Walden,Henry David Thoreau,1862,1854,1923,True,117435,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/205
+215,expansion,The Call of the Wild,Jack London,1916,1903,1977,True,32433,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/215
+219,expansion,Heart of Darkness,Joseph Conrad,1924,1899,1985,True,39071,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/219
+236,expansion,The Jungle Book,Rudyard Kipling,1936,1894,1997,True,52347,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/236
+289,expansion,The Wind in the Willows,Kenneth Grahame,1932,1908,1993,True,60770,True,True,True,illustration,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/289
+514,expansion,Little Women,Louisa May Alcott,1888,1868,1949,True,191249,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/514
+730,expansion,Oliver Twist,Charles Dickens,1870,1838,1931,True,162230,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/730
+768,expansion,Wuthering Heights,Emily Brontë,1848,1847,1909,True,119372,True,True,True,,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/768
+910,expansion,White Fang,Jack London,1916,1906,1977,True,73795,True,True,True,illustration,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/910
+1260,expansion,Jane Eyre,Charlotte Brontë,1855,1847,1916,True,189613,True,True,True,copyright; preface,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/1260
+1400,expansion,Great Expectations,Charles Dickens,1870,1861,1931,True,189057,True,True,True,illustration,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/1400
+5230,expansion,The Invisible Man,H. G. Wells,1946,1897,2007,True,49986,True,True,True,illustration; introduction,NEEDS_LEGAL_REVIEW,PENDING,PENDING_LEGAL_REVIEW,https://www.gutenberg.org/ebooks/5230

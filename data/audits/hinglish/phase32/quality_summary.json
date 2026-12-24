@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "honesty_note": "Automated heuristics only; do NOT prove human-level naturalness.",
+  "total_records": 5500,
+  "empty_records": 0,
+  "malformed_records": 0,
+  "exact_duplicate_rows": 0,
+  "near_duplicate_rows_jaccard_075": 2,
+  "repeated_12word_prefix_rows": 1,
+  "total_words": 266573,
+  "unique_vocabulary_words": 1149,
+  "type_token_ratio": 0.00431,
+  "avg_sentence_words": 14.43,
+  "sentence_words_range": [
+    1,
+    28
+  ],
+  "avg_hinglish_marker_ratio": 0.2272,
+  "devanagari_contaminated_rows": 0,
+  "non_ascii_rows": 2401,
+  "roman_script_compliant_pct": 100.0,
+  "pii_pattern_rows": 0,
+  "avg_heuristic_quality_score": 100.0,
+  "top_repeated_openings": [
+    {
+      "prefix": "user real life example ke saath",
+      "count": 200
+    },
+    {
+      "prefix": "user friends ko explain karna hai",
+      "count": 200
+    },
+    {
+      "prefix": "user agar time sirf 15 minutes",
+      "count": 200
+    },
+    {
+      "prefix": "user weekend pe free hai kya",
+      "count": 15
+    },
+    {
+      "prefix": "user kal jaldi uthna hai yaar",
+      "count": 15
+    },
+    {
+      "prefix": "user tera favorite movie genre kaunsa",
+      "count": 15
+    },
+    {
+      "prefix": "user mujhe lag raha hai time",
+      "count": 15
+    },
+    {
+      "prefix": "user aaj mood thoda off lag",
+      "count": 15
+    },
+    {
+      "prefix": "user bahut kaam pending hai aaj",
+      "count": 15
+    },
+    {
+      "prefix": "user thoda break lena chahiye ab",
+      "count": 15
+    }
+  ],
+  "top_repeated_endings": [
+    {
+      "suffix": "quality turant upar chali jaati hai",
+      "count": 500
+    },
+    {
+      "suffix": "tension wahin khatam ho jaati hai",
+      "count": 473
+    },
+    {
+      "suffix": "hamesha long term jeet ti hai",
+      "count": 467
+    },
+    {
+      "suffix": "ek line mein seekh likh lena",
+      "count": 461
+    },
+    {
+      "suffix": "raha hai usse trim kar de",
+      "count": 459
+    },
+    {
+      "suffix": "aur apna progress note karta reh",
+      "count": 458
+    },
+    {
+      "suffix": "plans se zyada kaam karti hai",
+      "count": 456
+    },
+    {
+      "suffix": "aur agli baar slightly improve kar",
+      "count": 453
+    },
+    {
+      "suffix": "ya experiment karke confirm kar le",
+      "count": 451
+    },
+    {
+      "suffix": "aaram se add ho sakti hai",
+      "count": 422
+    }
+  ],
+  "review_sample_size": 100
+}

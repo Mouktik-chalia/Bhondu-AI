@@ -1,0 +1,17 @@
+{
+  "retrieved_at": "2026-12-24T08:31:35.384256+00:00",
+  "sources": [
+    {
+      "url": "https://standardebooks.org/ebooks",
+      "role": "official catalogue page"
+    },
+    {
+      "url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain",
+      "role": "official CC0/public-domain statement"
+    },
+    {
+      "url": "https://standardebooks.org/manual/9-metadata",
+      "role": "official metadata schema guidance"
+    }
+  ]
+}

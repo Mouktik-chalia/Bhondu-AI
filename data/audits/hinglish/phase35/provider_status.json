@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-24T06:20:31.078346+00:00",
+  "providers": [
+    {
+      "provider": "gemini",
+      "env_var": "GEMINI_API_KEY",
+      "configured": false,
+      "default_model": "gemini-2.0-flash"
+    },
+    {
+      "provider": "openai",
+      "env_var": "OPENAI_API_KEY",
+      "configured": false,
+      "default_model": "gpt-4o-mini"
+    },
+    {
+      "provider": "groq",
+      "env_var": "GROQ_API_KEY",
+      "configured": false,
+      "default_model": "llama-3.1-8b-instant"
+    },
+    {
+      "provider": "anthropic",
+      "env_var": "ANTHROPIC_API_KEY",
+      "configured": false,
+      "default_model": "claude-3-5-haiku-latest"
+    },
+    {
+      "provider": "ollama",
+      "env_var": "OLLAMA_HOST",
+      "configured": false,
+      "default_model": "llama3.1:8b"
+    }
+  ],
+  "ready_providers": [],
+  "any_provider_configured": false,
+  "offline_mode_supported": true
+}

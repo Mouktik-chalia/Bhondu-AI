@@ -1,0 +1,66 @@
+{
+  "schema_version": 43,
+  "generated_at": "2026-12-24T07:43:29.860837+00:00",
+  "current_verified_approved_baseline": {
+    "english_approved_words": 0,
+    "roman_hinglish_approved_words": 20421,
+    "total_approved_words": 20421,
+    "note": "Derived from Phase 42 rubric-complete subset (725 synthetic, human-reviewed records). All 23 Gutenberg books (2,253,611 words) remain PENDING_LEGAL_REVIEW."
+  },
+  "priority_domains": [
+    "natural_dialogue",
+    "multi_turn_conversations",
+    "explanations_teaching",
+    "qa_detailed",
+    "reasoning_problem_solving",
+    "programming_technical",
+    "indian_everyday_contexts",
+    "code_switching_roman_hinglish"
+  ],
+  "script_policy": "Roman script only; Devanagari excluded from target corpus.",
+  "data_origin_policy": "Explicitly separate human_authored, licensed_third_party, and synthetic records. Avoid template collapse and repetitive generated conversations.",
+  "staged_targets": [
+    {
+      "stage": "stage_1_pipeline_smoke",
+      "purpose": "End-to-end training/eval/checkpoint smoke test (not chat quality).",
+      "english_target_words": 100000,
+      "roman_hinglish_target_words": 20000,
+      "total_target_words": 120000,
+      "mix_pct": {
+        "english": 83.3,
+        "roman_hinglish": 16.7
+      },
+      "english_gap_words": 100000,
+      "roman_hinglish_gap_words": 0,
+      "total_gap_words": 100000
+    },
+    {
+      "stage": "stage_2_small_model_experiment",
+      "purpose": "Meaningful small-model (~1M–3M params) bilingual fluency experiment.",
+      "english_target_words": 3500000,
+      "roman_hinglish_target_words": 1500000,
+      "total_target_words": 5000000,
+      "mix_pct": {
+        "english": 70.0,
+        "roman_hinglish": 30.0
+      },
+      "english_gap_words": 3500000,
+      "roman_hinglish_gap_words": 1479579,
+      "total_gap_words": 4979579
+    },
+    {
+      "stage": "stage_3_base_model_baseline",
+      "purpose": "First credible baseline for configs/base.yaml (13.8M params, 8k vocab).",
+      "english_target_words": 35000000,
+      "roman_hinglish_target_words": 15000000,
+      "total_target_words": 50000000,
+      "mix_pct": {
+        "english": 70.0,
+        "roman_hinglish": 30.0
+      },
+      "english_gap_words": 35000000,
+      "roman_hinglish_gap_words": 14979579,
+      "total_gap_words": 49979579
+    }
+  ]
+}

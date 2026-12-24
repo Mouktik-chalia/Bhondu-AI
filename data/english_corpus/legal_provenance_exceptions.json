@@ -1,0 +1,40 @@
+{
+  "exceptions": [
+    {
+      "source_id": "local_gutenberg_cleaned",
+      "status": "REQUIRES_LEGAL_REVIEW",
+      "reason": "Unresolved for India and per-book editions; no book has completed sign-off",
+      "evidence_url": "https://www.gutenberg.org/policy/permission.html"
+    },
+    {
+      "source_id": "local_cosmopedia_openstax",
+      "status": "REJECTED_FOR_COMMERCIAL_INGESTION",
+      "reason": "No: OpenStax official guidance says non-commercial; generated seed provenance is not cleared",
+      "evidence_url": "https://help.openstax.org/s/article/Licensing-information-of-OpenStax-textbooks?nocache=https%3A%2F%2Fhelp.openstax.org%2Fs%2Farticle%2FLicensing-information-of-OpenStax-textbooks"
+    },
+    {
+      "source_id": "local_cosmopedia_stories",
+      "status": "REQUIRES_LEGAL_REVIEW",
+      "reason": "Unknown; synthetic generation does not clear underlying seed/web rights",
+      "evidence_url": "https://huggingface.co/datasets/HuggingFaceTB/cosmopedia"
+    },
+    {
+      "source_id": "openstax_official",
+      "status": "REJECTED_FOR_COMMERCIAL_INGESTION",
+      "reason": "No without separate commercial permission",
+      "evidence_url": "https://help.openstax.org/s/article/Licensing-information-of-OpenStax-textbooks?nocache=https%3A%2F%2Fhelp.openstax.org%2Fs%2Farticle%2FLicensing-information-of-OpenStax-textbooks"
+    },
+    {
+      "source_id": "standard_ebooks",
+      "status": "REQUIRES_LEGAL_REVIEW",
+      "reason": "Strong US evidence; verify each title in intended jurisdictions and preserve edition provenance",
+      "evidence_url": "https://standardebooks.org/about/standard-ebooks-and-the-public-domain"
+    },
+    {
+      "source_id": "us_federal_works",
+      "status": "REQUIRES_LEGAL_REVIEW",
+      "reason": "Clear only after document-level federal-authorship and third-party-content screening",
+      "evidence_url": "https://uscode.house.gov/us/usc/t17/s105/"
+    }
+  ]
+}

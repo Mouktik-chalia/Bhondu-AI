@@ -1,0 +1,298 @@
+{
+  "dataset": "HuggingFaceTB/cosmopedia",
+  "samples_per_subset_requested": 1000,
+  "subsets": {
+    "openstax": {
+      "subset": "openstax",
+      "sample_count": 1000,
+      "total_chars": 3868932,
+      "avg_chars": 3868.9,
+      "min_chars": 660,
+      "max_chars": 11107,
+      "total_words": 543989,
+      "avg_words": 544.0,
+      "empty_count": 0,
+      "short_under_200_chars": 0,
+      "incomplete_ending_count": 96,
+      "repeated_line_count": 4,
+      "exact_duplicate_rows": 0,
+      "repeated_12word_prefix_rows": 37,
+      "non_ascii_rows": 807,
+      "devanagari_rows": 0,
+      "boilerplate_or_disclaimer_rows": 10,
+      "top_formulaic_phrases": [
+        [
+          "once upon a time",
+          222
+        ],
+        [
+          "delve into",
+          121
+        ],
+        [
+          "in conclusion",
+          92
+        ],
+        [
+          "crucial role",
+          78
+        ],
+        [
+          "in the realm of",
+          78
+        ],
+        [
+          "pivotal role",
+          47
+        ],
+        [
+          "let's explore",
+          35
+        ],
+        [
+          "in summary",
+          33
+        ],
+        [
+          "tapestry",
+          27
+        ],
+        [
+          "it is important to note",
+          15
+        ]
+      ],
+      "formats": [
+        [
+          "e-learning_module",
+          481
+        ],
+        [
+          "textbook_academic",
+          266
+        ],
+        [
+          "scientific_article",
+          253
+        ]
+      ],
+      "audiences": [
+        [
+          "college_studnets",
+          266
+        ],
+        [
+          "researchers",
+          253
+        ],
+        [
+          "young_children",
+          245
+        ],
+        [
+          "middle_school_students",
+          236
+        ]
+      ],
+      "seed_data_values": [
+        [
+          "openstax",
+          1000
+        ]
+      ],
+      "good_examples": [
+        {
+          "index": 4,
+          "word_count": 322,
+          "format": "textbook_academic",
+          "audience": "college_studnets",
+          "snippet": "III. Application (10-25 min)\n\nA. Analyzing the Declaration of Independence\n\nNow that you have explored the historical context leading up to the drafting and signing of the Declaration of Independence, take some time to closely analyze the d"
+        },
+        {
+          "index": 9,
+          "word_count": 387,
+          "format": "e-learning_module",
+          "audience": "young_children",
+          "snippet": "Welcome to \"Nature vs. Nurture: The Great Squirrel Debate\"! Today, let's join two adorable squirrel siblings, Sammy and Shelly, as they explore what makes them unique – their genes (nature) and how they were raised by their family and frien"
+        },
+        {
+          "index": 13,
+          "word_count": 360,
+          "format": "e-learning_module",
+          "audience": "young_children",
+          "snippet": "Title: \"Helping Out at Farmer Fred's Farm: A Story About Economic Incentives\"\n\nFarmer Fred had a big farm full of fruits and vegetables. He grew juicy apples, crunchy carrots, sweet strawberries, and many other tasty treats! But farming was"
+        }
+      ],
+      "poor_examples": [
+        {
+          "index": 18,
+          "reason": "incomplete_ending",
+          "word_count": 402,
+          "snippet": "Title: Speciation Through Geographic Separation: An Analysis of Contemporary Models and Empirical Evidence\n\nAbstract: This paper critically examines the role of geographic separation in speciation, focusing on contemporary models and empiri"
+        },
+        {
+          "index": 32,
+          "reason": "incomplete_ending",
+          "word_count": 617,
+          "snippet": "**Unit: Einstein’s Postulates**\n\n*Key Term: Postulate* - An assumption or proposition set forth without proof as a basis for argument or computation; also called an axiom.\n\nIn 1905, while working as a patent clerk in Bern, Switzerland, Albe"
+        },
+        {
+          "index": 51,
+          "reason": "incomplete_ending",
+          "word_count": 108,
+          "snippet": "Title: Sources of Economic Growth: The Magic Factory\n\nOnce upon a time, there was a magical factory that could turn ordinary objects into delicious pizzas! This factory had three important ingredients – workers, machines, and resources. Eac"
+        }
+      ],
+      "saved_file": "data\\audits\\cosmopedia\\openstax_sample.jsonl",
+      "file_size_bytes": 5480835
+    },
+    "stories": {
+      "subset": "stories",
+      "sample_count": 1000,
+      "total_chars": 2731115,
+      "avg_chars": 2731.1,
+      "min_chars": 630,
+      "max_chars": 5328,
+      "total_words": 425319,
+      "avg_words": 425.3,
+      "empty_count": 0,
+      "short_under_200_chars": 0,
+      "incomplete_ending_count": 7,
+      "repeated_line_count": 0,
+      "exact_duplicate_rows": 0,
+      "repeated_12word_prefix_rows": 43,
+      "non_ascii_rows": 701,
+      "devanagari_rows": 1,
+      "boilerplate_or_disclaimer_rows": 8,
+      "top_formulaic_phrases": [
+        [
+          "once upon a time",
+          201
+        ],
+        [
+          "in conclusion",
+          39
+        ],
+        [
+          "tapestry",
+          29
+        ],
+        [
+          "testament to",
+          25
+        ],
+        [
+          "crucial role",
+          13
+        ],
+        [
+          "ever-evolving",
+          11
+        ],
+        [
+          "in the realm of",
+          6
+        ],
+        [
+          "delve into",
+          5
+        ],
+        [
+          "in summary",
+          1
+        ],
+        [
+          "let's explore",
+          1
+        ]
+      ],
+      "formats": [
+        [
+          "story_reddit",
+          263
+        ],
+        [
+          "story_life_lessons",
+          259
+        ],
+        [
+          "story_children",
+          227
+        ],
+        [
+          "story_morality",
+          132
+        ],
+        [
+          "story_forums",
+          119
+        ]
+      ],
+      "audiences": [
+        [
+          "general",
+          773
+        ],
+        [
+          "young_children",
+          227
+        ]
+      ],
+      "seed_data_values": [
+        [
+          "ultrachat",
+          576
+        ],
+        [
+          "openhermes2.5",
+          424
+        ]
+      ],
+      "good_examples": [
+        {
+          "index": 1,
+          "word_count": 287,
+          "format": "story_children",
+          "audience": "young_children",
+          "snippet": "In a bustling town full of curious creatures called the \"Wordlings,\" there lived two friends named Exy and Uppe. They loved exploring their world made up of different kinds of words. One sunny day, they decided to play a game of finding wor"
+        },
+        {
+          "index": 4,
+          "word_count": 307,
+          "format": "story_children",
+          "audience": "young_children",
+          "snippet": "On a bright, sunny day, two best friends, Timmy the Gazelle and Sally the Seal, decided to go on an adventure. They wanted to explore their homes of the grassland and ocean, and see which was better - running or swimming.\n\nAs they started t"
+        },
+        {
+          "index": 5,
+          "word_count": 474,
+          "format": "story_life_lessons",
+          "audience": "general",
+          "snippet": "In the bustling city of New York, there was a small but lively record store named Vinyl Vibes. The owner, a middle-aged man named Frank, had an uncanny ability to predict which songs would become hits. He prided himself on his knack for dis"
+        }
+      ],
+      "poor_examples": [
+        {
+          "index": 7,
+          "reason": "marker:note:",
+          "word_count": 527,
+          "snippet": "A couple of months ago, I stumbled upon an interesting question while browsing through r/NoStupidQuestions on Reddit: “Can anyone confirm if Vitamin C doesn’t occur naturally?” My curiosity piqued, I decided to share my knowledge about Cypr"
+        },
+        {
+          "index": 55,
+          "reason": "marker:i apologize",
+          "word_count": 393,
+          "snippet": "In the heart of bustling New York City, there was a quaint little antique shop named Timeless Treasures. The owner, Mr. Thompson, prided himself on his vast collection of rare books and enthusiastic customer service. One day, he received an"
+        },
+        {
+          "index": 289,
+          "reason": "incomplete_ending",
+          "word_count": 425,
+          "snippet": "In the bustling city of Moscow, there was a small design studio named \"Creative Minds.\" The team consisted of five talented individuals - Anna, Misha, Olga, Sergei, and Yuri. They were known for creating stunning visuals and designs that ca"
+        }
+      ],
+      "saved_file": "data\\audits\\cosmopedia\\stories_sample.jsonl",
+      "file_size_bytes": 4424792
+    }
+  }
+}

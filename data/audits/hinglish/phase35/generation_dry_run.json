@@ -1,0 +1,26 @@
+{
+  "mode": "dry_run",
+  "provider": "gemini",
+  "model": "gemini-2.0-flash",
+  "provider_configured": false,
+  "categories": [
+    "casual_daily",
+    "friend_to_friend",
+    "qa_detailed",
+    "explanations_teaching",
+    "college_student",
+    "tech_programming",
+    "shopping_money",
+    "problem_solving",
+    "multi_turn",
+    "code_switching"
+  ],
+  "per_category_target": 1000,
+  "total_target_records": 10000,
+  "batch_size": 25,
+  "total_planned_batches": 400,
+  "max_requests_limit": 10,
+  "max_budget_usd": null,
+  "api_calls_made": 0,
+  "batches_dir": "data/synthetic/hinglish/batches/phase35"
+}

@@ -1,0 +1,6 @@
+{
+  "current_formula": "len(generated_token_ids) / len(set(generated_token_ids)) if ids else 0",
+  "bounded": false,
+  "interpretation": "24.0 means all 24 generated token IDs were identical; it is an unbounded duplication factor, not a percentage. Whitespace loops can produce the same value and should be reported with whitespace share and repeated n-grams. Empty output returns 0.",
+  "recommendation": "Retain the historical field for compatibility and add bounded duplicate_fraction and repeated_bigram_count in future results; no production metric was changed."
+}

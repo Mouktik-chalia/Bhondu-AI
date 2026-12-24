@@ -1,0 +1,5 @@
+{
+  "exact_or_normalized_duplicate_groups": [],
+  "group_count": 0,
+  "near_duplicate_detection": "Not run across unresolved sources; MinHash/SimHash is a required next step before approval."
+}

@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinglish_batch_013",
+  "created_at": "2026-12-24T07:20:03.455644+00:00",
+  "batch_size_requested": 100,
+  "record_count": 100,
+  "category_filter": null,
+  "search_filter": null,
+  "markdown_file": "data\\reviews\\batches\\hinglish_batch_013.md",
+  "manifest_file": "data\\reviews\\batches\\hinglish_batch_013.json",
+  "records": [
+    {
+      "record_id": "hg_v3_tech_programming_100",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_001",
+      "category": "shopping_money",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 208
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_002",
+      "category": "shopping_money",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_003",
+      "category": "shopping_money",
+      "word_count": 42,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_004",
+      "category": "shopping_money",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_005",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_006",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 206
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_007",
+      "category": "shopping_money",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_008",
+      "category": "shopping_money",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_009",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_010",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_011",
+      "category": "shopping_money",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_012",
+      "category": "shopping_money",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_013",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_014",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_015",
+      "category": "shopping_money",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 206
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_016",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_017",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_018",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_019",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_020",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_021",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_022",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 199
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_023",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_024",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_025",
+      "category": "shopping_money",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 193
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_026",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_027",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_028",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_029",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_030",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_031",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_032",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 172
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_033",
+      "category": "shopping_money",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_034",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_035",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_036",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_037",
+      "category": "shopping_money",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 203
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_038",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_039",
+      "category": "shopping_money",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 140
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_040",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_041",
+      "category": "shopping_money",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_042",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 152
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_043",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_044",
+      "category": "shopping_money",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_045",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 165
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_046",
+      "category": "shopping_money",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_047",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_048",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_049",
+      "category": "shopping_money",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_050",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_051",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_052",
+      "category": "shopping_money",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 172
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_053",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_054",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 165
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_055",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_056",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 165
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_057",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_058",
+      "category": "shopping_money",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 152
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_059",
+      "category": "shopping_money",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 190
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_060",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_061",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_062",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 165
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_063",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_064",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 157
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_065",
+      "category": "shopping_money",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_066",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 175
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_067",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_068",
+      "category": "shopping_money",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_069",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_070",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_071",
+      "category": "shopping_money",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_072",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_073",
+      "category": "shopping_money",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_074",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 164
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_075",
+      "category": "shopping_money",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 199
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_076",
+      "category": "shopping_money",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 148
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_077",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_078",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_079",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 164
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_080",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_081",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_082",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_083",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_084",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_085",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_086",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_087",
+      "category": "shopping_money",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_088",
+      "category": "shopping_money",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_089",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_090",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_091",
+      "category": "shopping_money",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_092",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_093",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_094",
+      "category": "shopping_money",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_095",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 154
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_096",
+      "category": "shopping_money",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_097",
+      "category": "shopping_money",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_098",
+      "category": "shopping_money",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_shopping_money_099",
+      "category": "shopping_money",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    }
+  ]
+}

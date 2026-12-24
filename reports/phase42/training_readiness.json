@@ -1,0 +1,90 @@
+{
+  "commercial_approval_status": {
+    "approved_hinglish_records": 725,
+    "approved_hinglish_words": 20421,
+    "gutenberg_approved_books": 0,
+    "gutenberg_excluded": true,
+    "approved_for_production_commercial_training": false
+  },
+  "technical_readiness": {
+    "ready_for_general_purpose_training": false,
+    "ready_for_tiny_controlled_pipeline_experiment": true,
+    "existing_checkpoints_found": [],
+    "train_tokens_active_tokenizer": 84600,
+    "train_tokens_experimental_tokenizer": 42537,
+    "overfitting_risk": "CRITICAL",
+    "reason": "The approved corpus (~16k-20k tokens) is orders of magnitude below the Chinchilla-optimal range even for a tiny Transformer, so any multi-epoch training run will rapidly memorize rather than generalize."
+  },
+  "model_profiles": [
+    {
+      "name": "configs_base_8k",
+      "config": {
+        "vocab_size": 8000,
+        "context_length": 256,
+        "n_layers": 6,
+        "n_heads": 6,
+        "d_model": 384,
+        "dropout": 0.1,
+        "use_weight_tying": true
+      },
+      "total_parameters": 13792128,
+      "non_embedding_parameters": 13693824,
+      "fp32_static_memory_mb": 210.45,
+      "train_tokens": 42537,
+      "tokens_per_parameter": 0.003084,
+      "chinchilla_20x_target_tokens": 275842560,
+      "effective_tokens_per_step": 16384,
+      "approx_steps_per_epoch": 3
+    },
+    {
+      "name": "configs_base_501_active",
+      "config": {
+        "vocab_size": 501,
+        "context_length": 256,
+        "n_layers": 6,
+        "n_heads": 6,
+        "d_model": 384,
+        "dropout": 0.1,
+        "use_weight_tying": true
+      },
+      "total_parameters": 10912512,
+      "non_embedding_parameters": 10814208,
+      "fp32_static_memory_mb": 166.51,
+      "train_tokens": 84600,
+      "tokens_per_parameter": 0.007753,
+      "chinchilla_20x_target_tokens": 218250240,
+      "effective_tokens_per_step": 16384,
+      "approx_steps_per_epoch": 6
+    },
+    {
+      "name": "tiny_controlled_experiment",
+      "config": {
+        "vocab_size": 4114,
+        "context_length": 128,
+        "n_layers": 2,
+        "n_heads": 4,
+        "d_model": 128,
+        "dropout": 0.2,
+        "use_weight_tying": true
+      },
+      "total_parameters": 936832,
+      "non_embedding_parameters": 920448,
+      "fp32_static_memory_mb": 14.29,
+      "train_tokens": 42537,
+      "tokens_per_parameter": 0.045405,
+      "chinchilla_20x_target_tokens": 18736640,
+      "effective_tokens_per_step": 2048,
+      "approx_steps_per_epoch": 21
+    }
+  ],
+  "general_purpose_capability_claim": false,
+  "controlled_experiment_plan": {
+    "justified": true,
+    "purpose": "End-to-end engineering verification of tokenization, batching, loss curve, checkpointing, and overfitting behavior ONLY — not general chat capability.",
+    "suggested_max_steps": 100,
+    "suggested_eval_interval": 20,
+    "suggested_device": "cpu (local smoke) or single Colab T4",
+    "must_not_run_yet": "Do not launch full base.yaml training until Gutenberg/corpus scale reaches multi-million approved tokens."
+  },
+  "generated_at": "2026-12-24T07:31:33.183128+00:00"
+}

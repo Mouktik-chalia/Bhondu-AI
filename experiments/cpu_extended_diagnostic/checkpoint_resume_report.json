@@ -1,0 +1,8 @@
+{
+  "intermediate_step": 60,
+  "resumed_final_step": 120,
+  "optimizer_scheduler_rng_loaded": true,
+  "checkpoint_exists": true,
+  "resume_progressed": true,
+  "note": "Resume was performed in a fresh Trainer/model instance; no uninterrupted reference run was performed because the diagnostic is CPU constrained."
+}

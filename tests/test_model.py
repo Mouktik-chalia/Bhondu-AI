@@ -74,6 +74,22 @@ class TestBhonduTransformerLM(unittest.TestCase):
         self.assertTrue(torch.allclose(logits_a[0, :5], logits_b[0, :5], atol=1e-5))
         self.assertFalse(torch.allclose(logits_a[0, 5:], logits_b[0, 5:], atol=1e-5))
 
+    def test_pad_targets_are_ignored(self) -> None:
+        self.model.eval()
+        input_ids = torch.randint(1, self.config.vocab_size, (1, 6))
+        targets = torch.randint(1, self.config.vocab_size, (1, 6))
+        padded_targets = targets.clone()
+        padded_targets[0, 3:] = 0
+
+        _, unmasked_loss = self.model(input_ids, targets=targets)
+        _, masked_loss = self.model(input_ids, targets=padded_targets, pad_token_id=0)
+        _, prefix_loss = self.model(input_ids[:, :3], targets=targets[:, :3])
+
+        assert unmasked_loss is not None
+        assert masked_loss is not None
+        assert prefix_loss is not None
+        self.assertTrue(torch.allclose(masked_loss, prefix_loss, atol=1e-6))
+
     def test_weight_tying_and_parameter_count(self) -> None:
         self.assertIs(self.model.lm_head.weight, self.model.token_embedding.weight)
         total = self.model.count_parameters(non_embedding=False)

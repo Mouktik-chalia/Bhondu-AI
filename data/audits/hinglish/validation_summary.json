@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "input_file": "data\\synthetic\\hinglish\\pilot_500.jsonl",
+  "total_records": 500,
+  "valid_records": 500,
+  "invalid_records": 0,
+  "duplicate_records": 0,
+  "total_words": 15635,
+  "category_counts": {
+    "everyday_conversations": 150,
+    "simple_explanations": 100,
+    "questions_and_answers": 100,
+    "indian_everyday_contexts": 75,
+    "technical_educational": 75
+  },
+  "error_counts": {},
+  "passed": true
+}

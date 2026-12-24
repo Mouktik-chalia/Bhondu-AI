@@ -18,23 +18,23 @@ paths:
 
 tokenizer:
   type: bpe
-  vocab_size: 8192
+  vocab_size: 8000
   min_frequency: 2
   special_tokens:
-    - "<|endoftext|>"
     - "<|pad|>"
     - "<|unk|>"
-    - "<|user|>"
-    - "<|assistant|>"
+    - "<|bos|>"
+    - "<|eos|>"
 
 data:
-  train_split: 0.9
+  train_split: 0.8
   val_split: 0.1
+  test_split: 0.1
   block_size: 256
   num_workers: 0  # Safe default for Windows local dev
 
 model:
-  vocab_size: 8192
+  vocab_size: 8000
   context_length: 256
   n_layers: 6
   n_heads: 6

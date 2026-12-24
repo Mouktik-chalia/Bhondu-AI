@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinglish_batch_011",
+  "created_at": "2026-12-24T07:16:25.917334+00:00",
+  "batch_size_requested": 100,
+  "record_count": 100,
+  "category_filter": null,
+  "search_filter": null,
+  "markdown_file": "data\\reviews\\batches\\hinglish_batch_011.md",
+  "manifest_file": "data\\reviews\\batches\\hinglish_batch_011.json",
+  "records": [
+    {
+      "record_id": "hg_v3_explanations_teaching_100",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_001",
+      "category": "college_student",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_002",
+      "category": "college_student",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_003",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_004",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_005",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_006",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 200
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_007",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_008",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_009",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_010",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_011",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 196
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_012",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_013",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_014",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_015",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_016",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_017",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_018",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_019",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_020",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_021",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_022",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_023",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 193
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_024",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_025",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_026",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_027",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 163
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_028",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_029",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_030",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 160
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_031",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_032",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_033",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_034",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_035",
+      "category": "college_student",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 137
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_036",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_037",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_038",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_039",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_040",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 138
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_041",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 203
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_042",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_043",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_044",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_045",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_046",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_047",
+      "category": "college_student",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_048",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_049",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_050",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_051",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_052",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_053",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_054",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_055",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_056",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 190
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_057",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_058",
+      "category": "college_student",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 141
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_059",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 155
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_060",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_061",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_062",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_063",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_064",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 152
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_065",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_066",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_067",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 206
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_068",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_069",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_070",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_071",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_072",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_073",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_074",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_075",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_076",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_077",
+      "category": "college_student",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 147
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_078",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_079",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_080",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_081",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_082",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 172
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_083",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 172
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_084",
+      "category": "college_student",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 144
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_085",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_086",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_087",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_088",
+      "category": "college_student",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 143
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_089",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_090",
+      "category": "college_student",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 156
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_091",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_092",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 160
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_093",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 193
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_094",
+      "category": "college_student",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_095",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 163
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_096",
+      "category": "college_student",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 133
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_097",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 160
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_098",
+      "category": "college_student",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_099",
+      "category": "college_student",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    }
+  ]
+}

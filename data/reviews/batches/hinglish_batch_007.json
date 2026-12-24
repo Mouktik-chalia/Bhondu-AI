@@ -1,0 +1,2013 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinglish_batch_007",
+  "created_at": "2026-12-24T07:10:32.315332+00:00",
+  "batch_size_requested": 200,
+  "record_count": 200,
+  "category_filter": null,
+  "search_filter": null,
+  "markdown_file": "data\\reviews\\batches\\hinglish_batch_007.md",
+  "manifest_file": "data\\reviews\\batches\\hinglish_batch_007.json",
+  "records": [
+    {
+      "record_id": "hg_v3_qa_detailed_050",
+      "category": "qa_detailed",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_051",
+      "category": "qa_detailed",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_052",
+      "category": "qa_detailed",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_053",
+      "category": "qa_detailed",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_054",
+      "category": "qa_detailed",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_055",
+      "category": "qa_detailed",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_056",
+      "category": "qa_detailed",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 196
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_057",
+      "category": "qa_detailed",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 147
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_058",
+      "category": "qa_detailed",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_059",
+      "category": "qa_detailed",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_060",
+      "category": "qa_detailed",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_061",
+      "category": "qa_detailed",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_062",
+      "category": "qa_detailed",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 200
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_063",
+      "category": "qa_detailed",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_064",
+      "category": "qa_detailed",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_065",
+      "category": "qa_detailed",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_066",
+      "category": "qa_detailed",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 152
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_067",
+      "category": "qa_detailed",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_068",
+      "category": "qa_detailed",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_069",
+      "category": "qa_detailed",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_070",
+      "category": "qa_detailed",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_071",
+      "category": "qa_detailed",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_072",
+      "category": "qa_detailed",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_073",
+      "category": "qa_detailed",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 175
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_074",
+      "category": "qa_detailed",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_075",
+      "category": "qa_detailed",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_076",
+      "category": "qa_detailed",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 147
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_077",
+      "category": "qa_detailed",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 147
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_078",
+      "category": "qa_detailed",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_079",
+      "category": "qa_detailed",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_080",
+      "category": "qa_detailed",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_081",
+      "category": "qa_detailed",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_082",
+      "category": "qa_detailed",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_083",
+      "category": "qa_detailed",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 164
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_084",
+      "category": "qa_detailed",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_085",
+      "category": "qa_detailed",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 150
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_086",
+      "category": "qa_detailed",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 131
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_087",
+      "category": "qa_detailed",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 156
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_088",
+      "category": "qa_detailed",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_089",
+      "category": "qa_detailed",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_090",
+      "category": "qa_detailed",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_091",
+      "category": "qa_detailed",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 136
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_092",
+      "category": "qa_detailed",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_093",
+      "category": "qa_detailed",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 155
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_094",
+      "category": "qa_detailed",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_095",
+      "category": "qa_detailed",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_096",
+      "category": "qa_detailed",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_097",
+      "category": "qa_detailed",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 157
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_098",
+      "category": "qa_detailed",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_099",
+      "category": "qa_detailed",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_qa_detailed_100",
+      "category": "qa_detailed",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_001",
+      "category": "explanations_teaching",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 242
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_002",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 223
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_003",
+      "category": "explanations_teaching",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_004",
+      "category": "explanations_teaching",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_005",
+      "category": "explanations_teaching",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 216
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_006",
+      "category": "explanations_teaching",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_007",
+      "category": "explanations_teaching",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 214
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_008",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_009",
+      "category": "explanations_teaching",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 213
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_010",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 207
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_011",
+      "category": "explanations_teaching",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_012",
+      "category": "explanations_teaching",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_013",
+      "category": "explanations_teaching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_014",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 208
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_015",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_016",
+      "category": "explanations_teaching",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_017",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 206
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_018",
+      "category": "explanations_teaching",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_019",
+      "category": "explanations_teaching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 175
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_020",
+      "category": "explanations_teaching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_021",
+      "category": "explanations_teaching",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 204
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_022",
+      "category": "explanations_teaching",
+      "word_count": 40,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 216
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_023",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 207
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_024",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_025",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 220
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_026",
+      "category": "explanations_teaching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_027",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 212
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_028",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 219
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_029",
+      "category": "explanations_teaching",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_030",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_031",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 200
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_032",
+      "category": "explanations_teaching",
+      "word_count": 40,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 237
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_033",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_034",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_035",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 197
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_036",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_037",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_038",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 190
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_039",
+      "category": "explanations_teaching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 195
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_040",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 205
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_041",
+      "category": "explanations_teaching",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_042",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_043",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_044",
+      "category": "explanations_teaching",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 227
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_045",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_046",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 204
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_047",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_048",
+      "category": "explanations_teaching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_049",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_050",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 203
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_051",
+      "category": "explanations_teaching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 205
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_052",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_053",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 197
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_054",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 223
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_055",
+      "category": "explanations_teaching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_056",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_057",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_058",
+      "category": "explanations_teaching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_059",
+      "category": "explanations_teaching",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 216
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_060",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_061",
+      "category": "explanations_teaching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_062",
+      "category": "explanations_teaching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 196
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_063",
+      "category": "explanations_teaching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_064",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_065",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_066",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_067",
+      "category": "explanations_teaching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_068",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_069",
+      "category": "explanations_teaching",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_070",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_071",
+      "category": "explanations_teaching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_072",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 208
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_073",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_074",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_075",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 195
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_076",
+      "category": "explanations_teaching",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 219
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_077",
+      "category": "explanations_teaching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_078",
+      "category": "explanations_teaching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_079",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_080",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 207
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_081",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 157
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_082",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_083",
+      "category": "explanations_teaching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 197
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_084",
+      "category": "explanations_teaching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 175
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_085",
+      "category": "explanations_teaching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 172
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_086",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 193
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_087",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 157
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_088",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 208
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_089",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_090",
+      "category": "explanations_teaching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 195
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_091",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_092",
+      "category": "explanations_teaching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_093",
+      "category": "explanations_teaching",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_094",
+      "category": "explanations_teaching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_095",
+      "category": "explanations_teaching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_096",
+      "category": "explanations_teaching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_097",
+      "category": "explanations_teaching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_098",
+      "category": "explanations_teaching",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 215
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_099",
+      "category": "explanations_teaching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 215
+      }
+    },
+    {
+      "record_id": "hg_v3_explanations_teaching_100",
+      "category": "explanations_teaching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_001",
+      "category": "college_student",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_002",
+      "category": "college_student",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_003",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_004",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_005",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_006",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 200
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_007",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_008",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_009",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_010",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_011",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 196
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_012",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_013",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_014",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 198
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_015",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_016",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_017",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_018",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_019",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_020",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_021",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_022",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_023",
+      "category": "college_student",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 193
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_024",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_025",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_026",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_027",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 163
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_028",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_029",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_030",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 160
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_031",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_032",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_033",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_034",
+      "category": "college_student",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_035",
+      "category": "college_student",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 137
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_036",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 177
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_037",
+      "category": "college_student",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_038",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_039",
+      "category": "college_student",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_040",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 138
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_041",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 203
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_042",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_043",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_044",
+      "category": "college_student",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_045",
+      "category": "college_student",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_046",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_047",
+      "category": "college_student",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_048",
+      "category": "college_student",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_college_student_049",
+      "category": "college_student",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    }
+  ]
+}

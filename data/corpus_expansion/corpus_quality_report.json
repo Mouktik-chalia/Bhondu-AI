@@ -1,0 +1,11 @@
+{
+  "documents_cleared": 0,
+  "cleared_words": 0,
+  "quarantined_documents": 0,
+  "malformed_records": 0,
+  "exact_duplicates": 0,
+  "normalized_duplicates": 0,
+  "near_duplicates": "not run because no source passed the gate",
+  "english_words": 0,
+  "roman_hinglish_words": 0
+}

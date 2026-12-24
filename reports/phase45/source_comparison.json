@@ -1,0 +1,67 @@
+{
+  "schema_version": 45,
+  "generated_at": "2026-12-24T07:55:18.814552+00:00",
+  "downloads_executed": false,
+  "corpus_scale_targets_words": {
+    "general_english_pretraining": {
+      "stage_2": 3500000,
+      "stage_3": 35000000
+    },
+    "english_conversational_sft": {
+      "stage_2": 500000,
+      "stage_3": 5000000
+    },
+    "roman_hinglish_instruction": {
+      "stage_2": 1500000,
+      "stage_3": 15000000
+    }
+  },
+  "top_five_english_sources": [
+    {
+      "source_id": "openstax_textbooks_cc_by",
+      "intended_use": "pretraining",
+      "classification": "CONDITIONAL",
+      "format": "long-form educational prose",
+      "license": "CC-BY-4.0",
+      "estimated_scale_note": "Dozens of full textbooks (multi-million words; exact count unverified)",
+      "recommended_priority": 1
+    },
+    {
+      "source_id": "openassistant_oasst1",
+      "intended_use": "sft",
+      "classification": "CONDITIONAL",
+      "format": "multi-turn human dialogue trees",
+      "license": "Apache-2.0",
+      "estimated_scale_note": "161,443 messages / 10k+ trees (~160 MB reported on card)",
+      "recommended_priority": 2
+    },
+    {
+      "source_id": "databricks_dolly_15k",
+      "intended_use": "sft",
+      "classification": "CONDITIONAL",
+      "format": "instruction/response pairs",
+      "license": "CC-BY-SA-3.0",
+      "estimated_scale_note": "~15,000 records (~13.1 MB JSONL reported on card)",
+      "recommended_priority": 3
+    },
+    {
+      "source_id": "local_gutenberg_23_books",
+      "intended_use": "pretraining",
+      "classification": "NEEDS_LEGAL_REVIEW",
+      "format": "long-form classic literature",
+      "license": "US PD (India Sec. 22 review pending)",
+      "estimated_scale_note": "2,253,611 cleaned words (already local)",
+      "recommended_priority": 4
+    },
+    {
+      "source_id": "common_pile_comma_v01_non_gutenberg",
+      "intended_use": "pretraining",
+      "classification": "NEEDS_LEGAL_REVIEW",
+      "format": "curated diverse web/academic/gov/code",
+      "license": "Open Def 2.1 / PD per subset",
+      "estimated_scale_note": "~8 TB full raw collection (subset-selectable)",
+      "recommended_priority": 5
+    }
+  ],
+  "cost_and_storage_notes": "No paid APIs required for CC-BY / Apache-2.0 / PD sources. Exact disk/bandwidth costs depend on subset selection and are not estimated precisely until approved."
+}

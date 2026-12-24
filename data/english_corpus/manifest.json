@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T08:25:56.703567+00:00",
+  "corpus_status": "EMPTY_PENDING_LEGAL_CLEARANCE",
+  "commercially_cleared_words": 0,
+  "quarantined_words": 912261,
+  "files": [
+    "cleared/train.jsonl",
+    "cleared/validation.jsonl",
+    "cleared/test.jsonl"
+  ],
+  "source_ids": []
+}

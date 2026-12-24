@@ -1,0 +1,118 @@
+{
+  "schema_version": 4,
+  "seed": 42,
+  "honesty_note": "No human review has been performed. Every worksheet record is marked UNREVIEWED.",
+  "source_stats": {
+    "pilot_500": {
+      "path": "data/synthetic/hinglish/pilot_500.jsonl",
+      "records": 500,
+      "total_words": 15635,
+      "unique_words": 770,
+      "type_token_ratio": 0.04925,
+      "categories": {
+        "everyday_conversations": 150,
+        "simple_explanations": 100,
+        "questions_and_answers": 100,
+        "indian_everyday_contexts": 75,
+        "technical_educational": 75
+      }
+    },
+    "pilot_5000": {
+      "path": "data/synthetic/hinglish/pilot_5000.jsonl",
+      "records": 5000,
+      "total_words": 250938,
+      "unique_words": 637,
+      "type_token_ratio": 0.00254,
+      "categories": {
+        "qa_detailed": 500,
+        "explanations_teaching": 500,
+        "code_switching": 500,
+        "friend_to_friend": 500,
+        "casual_daily": 500,
+        "problem_solving": 500,
+        "multi_turn": 500,
+        "shopping_money": 500,
+        "college_student": 500,
+        "tech_programming": 500
+      }
+    },
+    "pilot_1000_v3": {
+      "path": "data/synthetic/hinglish/pilot_1000_v3.jsonl",
+      "records": 1000,
+      "total_words": 28402,
+      "unique_words": 5489,
+      "type_token_ratio": 0.19326,
+      "categories": {
+        "casual_daily": 100,
+        "friend_to_friend": 100,
+        "qa_detailed": 100,
+        "explanations_teaching": 100,
+        "college_student": 100,
+        "tech_programming": 100,
+        "shopping_money": 100,
+        "problem_solving": 100,
+        "multi_turn": 100,
+        "code_switching": 100
+      }
+    },
+    "phase33_accepted": {
+      "path": "data/audits/hinglish/phase33/accepted_records.jsonl",
+      "records": 999,
+      "total_words": 28361,
+      "unique_words": 5484,
+      "type_token_ratio": 0.19336,
+      "categories": {
+        "casual_daily": 100,
+        "friend_to_friend": 100,
+        "qa_detailed": 100,
+        "explanations_teaching": 100,
+        "college_student": 100,
+        "tech_programming": 100,
+        "shopping_money": 100,
+        "problem_solving": 100,
+        "multi_turn": 99,
+        "code_switching": 100
+      }
+    },
+    "phase33_rejected": {
+      "path": "data/audits/hinglish/phase33/rejected_records.jsonl",
+      "records": 1,
+      "total_words": 41,
+      "unique_words": 36,
+      "type_token_ratio": 0.87805,
+      "categories": {
+        "multi_turn": 1
+      }
+    },
+    "phase33_manual_review": {
+      "path": "data/audits/hinglish/phase33/manual_review_sample.jsonl",
+      "records": 100,
+      "total_words": 2815,
+      "unique_words": 1314,
+      "type_token_ratio": 0.46679,
+      "categories": {
+        "shopping_money": 12,
+        "friend_to_friend": 9,
+        "casual_daily": 14,
+        "problem_solving": 11,
+        "qa_detailed": 13,
+        "code_switching": 9,
+        "tech_programming": 6,
+        "college_student": 5,
+        "multi_turn": 10,
+        "explanations_teaching": 11
+      }
+    }
+  },
+  "worksheet_size": 200,
+  "worksheet_unreviewed_count": 200,
+  "worksheet_by_source": {
+    "data/audits/hinglish/phase33/rejected_records.jsonl": 1,
+    "data/synthetic/hinglish/pilot_500.jsonl": 20,
+    "data/synthetic/hinglish/pilot_5000.jsonl": 40,
+    "data/audits/hinglish/phase33/manual_review_sample.jsonl": 100,
+    "data/audits/hinglish/phase33/accepted_records.jsonl": 39
+  },
+  "rejected_records_included": 1,
+  "total_existing_unique_pool_records": 6500
+}

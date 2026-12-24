@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinglish_batch_016",
+  "created_at": "2026-12-24T07:27:40.098681+00:00",
+  "batch_size_requested": 100,
+  "record_count": 100,
+  "category_filter": "code_switching",
+  "search_filter": null,
+  "markdown_file": "data\\reviews\\batches\\hinglish_batch_016.md",
+  "manifest_file": "data\\reviews\\batches\\hinglish_batch_016.json",
+  "records": [
+    {
+      "record_id": "hg_v3_code_switching_001",
+      "category": "code_switching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_002",
+      "category": "code_switching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_003",
+      "category": "code_switching",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 186
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_004",
+      "category": "code_switching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 150
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_005",
+      "category": "code_switching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_006",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_007",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_008",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 141
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_009",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 155
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_010",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_011",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 125
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_012",
+      "category": "code_switching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 172
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_013",
+      "category": "code_switching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_014",
+      "category": "code_switching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_015",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_016",
+      "category": "code_switching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_017",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 163
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_018",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 137
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_019",
+      "category": "code_switching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_020",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 156
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_021",
+      "category": "code_switching",
+      "word_count": 19,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 123
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_022",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 159
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_023",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_024",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 146
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_025",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_026",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_027",
+      "category": "code_switching",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 163
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_028",
+      "category": "code_switching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_029",
+      "category": "code_switching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_030",
+      "category": "code_switching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_031",
+      "category": "code_switching",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_032",
+      "category": "code_switching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_033",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 141
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_034",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 154
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_035",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 135
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_036",
+      "category": "code_switching",
+      "word_count": 19,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 131
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_037",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 175
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_038",
+      "category": "code_switching",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_039",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 146
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_040",
+      "category": "code_switching",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 137
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_041",
+      "category": "code_switching",
+      "word_count": 18,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 132
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_042",
+      "category": "code_switching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_043",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_044",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_045",
+      "category": "code_switching",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 148
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_046",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 150
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_047",
+      "category": "code_switching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_048",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 157
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_049",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_050",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 146
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_051",
+      "category": "code_switching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 148
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_052",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 123
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_053",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 153
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_054",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_055",
+      "category": "code_switching",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_056",
+      "category": "code_switching",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 148
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_057",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_058",
+      "category": "code_switching",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_059",
+      "category": "code_switching",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_060",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_061",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 155
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_062",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 120
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_063",
+      "category": "code_switching",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 147
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_064",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 155
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_065",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_066",
+      "category": "code_switching",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_067",
+      "category": "code_switching",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_068",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 144
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_069",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_070",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 123
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_071",
+      "category": "code_switching",
+      "word_count": 19,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 137
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_072",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_073",
+      "category": "code_switching",
+      "word_count": 19,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 143
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_074",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_075",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 127
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_076",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 141
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_077",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 137
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_078",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 142
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_079",
+      "category": "code_switching",
+      "word_count": 18,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 126
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_080",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 141
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_081",
+      "category": "code_switching",
+      "word_count": 18,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 109
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_082",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 144
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_083",
+      "category": "code_switching",
+      "word_count": 19,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 136
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_084",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_085",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 153
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_086",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 145
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_087",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 134
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_088",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 142
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_089",
+      "category": "code_switching",
+      "word_count": 17,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 138
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_090",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 135
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_091",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 129
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_092",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 133
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_093",
+      "category": "code_switching",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 146
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_094",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 133
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_095",
+      "category": "code_switching",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_096",
+      "category": "code_switching",
+      "word_count": 18,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 127
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_097",
+      "category": "code_switching",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 143
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_098",
+      "category": "code_switching",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 133
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_099",
+      "category": "code_switching",
+      "word_count": 20,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 138
+      }
+    },
+    {
+      "record_id": "hg_v3_code_switching_100",
+      "category": "code_switching",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 140
+      }
+    }
+  ]
+}

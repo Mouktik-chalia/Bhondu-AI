@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-24T08:48:53.583583+00:00",
+  "evidence": [
+    {
+      "source_id": "databricks_dolly_15k",
+      "url": "https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm",
+      "description": "Share-alike; attribution; referenced Wikipedia material; downstream model-weight implications require legal review",
+      "accessed_at": "2026-12-24T08:48:53.583583+00:00",
+      "confidence": "documented_but_not_final_legal_clearance"
+    },
+    {
+      "source_id": "openassistant_oasst1",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+      "description": "Contributor agreement, PII, safety, and provenance review required",
+      "accessed_at": "2026-12-24T08:48:53.583583+00:00",
+      "confidence": "documented_but_not_final_legal_clearance"
+    },
+    {
+      "source_id": "common_pile_v01",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/file/52acc050138d6f40dad6f12f91a4ce22-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "description": "Subset-level rights, license-laundering and third-party excerpts remain unresolved",
+      "accessed_at": "2026-12-24T08:48:53.583583+00:00",
+      "confidence": "documented_but_not_final_legal_clearance"
+    },
+    {
+      "source_id": "wikimedia_enwiki",
+      "url": "https://meta.wikimedia.org/wiki/Data_dumps",
+      "description": "Share-alike, attribution, non-free/third-party content and model-weight implications",
+      "accessed_at": "2026-12-24T08:48:53.583583+00:00",
+      "confidence": "documented_but_not_final_legal_clearance"
+    },
+    {
+      "source_id": "openstax_textbooks",
+      "url": "https://help.openstax.org/s/article/Licensing-information-of-OpenStax-textbooks",
+      "description": "Non-commercial restriction",
+      "accessed_at": "2026-12-24T08:48:53.583583+00:00",
+      "confidence": "documented_but_not_final_legal_clearance"
+    },
+    {
+      "source_id": "phase42_hinglish",
+      "url": "data/processed/phase42_approved/manifest.json",
+      "description": "Synthetic-origin, human-reviewed; not human-authored; not an English expansion source",
+      "accessed_at": "2026-12-24T08:48:53.583583+00:00",
+      "confidence": "documented_but_not_final_legal_clearance"
+    }
+  ]
+}

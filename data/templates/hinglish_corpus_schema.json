@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "description": "Empty schema template for original Bhondu AI Roman Hinglish conversational data. Do NOT fabricate conversations and label them as third-party human data.",
+  "language": "hinglish",
+  "script": "latin",
+  "provenance": "first_party_original",
+  "allowed_roles": ["user", "assistant"],
+  "required_record_fields": [
+    "id",
+    "source",
+    "language",
+    "script",
+    "license_name",
+    "created_by",
+    "created_at",
+    "messages"
+  ],
+  "records": []
+}

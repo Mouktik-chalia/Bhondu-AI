@@ -1,0 +1,9 @@
+{
+  "tokenizer_vocab": 501,
+  "special_ids": {
+    "pad": 256,
+    "eos": 259
+  },
+  "runs": 24,
+  "note": "Whitespace token count uses decoded single-token strings; no tokenizer files were modified."
+}

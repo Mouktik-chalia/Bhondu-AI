@@ -1,0 +1,13 @@
+{
+  "checkpoint": "experiments/cpu_extended_diagnostic/checkpoints/checkpoint_step_120.pt",
+  "prompts_tested": ["Hello / Hi", "What is your name?", "How are you?", "What is AI?", "What is the capital of India?", "Explain computers simply.", "Tell me a short story.", "Reply in Roman Hinglish.", "Follow a simple instruction.", "Ask a follow-up using previous context."],
+  "source": "experiments/evaluation/results/checkpoint_generation_results.json",
+  "baseline_results": 24,
+  "historical_repetition_ratio": 24.0,
+  "invalid_token_ids": 0,
+  "empty_output_rate": "see source results",
+  "multi_turn_context": "prompt history is implemented, but model quality is not demonstrated",
+  "best_configuration": {"temperature": 0.8, "top_k": 40, "top_p": 0.9, "repetition_penalty": 1.15, "no_repeat_ngram_size": 3},
+  "actual_outputs_not_rewritten": true,
+  "capability_claim": "none"
+}

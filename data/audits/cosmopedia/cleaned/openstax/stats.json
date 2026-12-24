@@ -1,0 +1,85 @@
+{
+  "subset": "openstax",
+  "input_file": "data\\audits\\cosmopedia\\openstax_sample.jsonl",
+  "total_rows": 1000,
+  "accepted_rows": 906,
+  "rejected_rows": 94,
+  "retention_pct": 90.6,
+  "rejection_reasons": {
+    "mid_sentence_truncation": 49,
+    "broken_year_citation": 26,
+    "base64_garbage": 12,
+    "broken_latex": 4,
+    "html_clutter": 4,
+    "excessive_boilerplate": 3,
+    "repeated_line_spam": 3
+  },
+  "repeated_opening_templates_not_rejected": [
+    {
+      "prefix": "welcome to our exciting e learning adventure today we will explore the",
+      "count": 10
+    },
+    {
+      "prefix": "once upon a time there was a young student named alex who",
+      "count": 4
+    },
+    {
+      "prefix": "welcome to our exciting e learning adventure today we're going to explore",
+      "count": 4
+    },
+    {
+      "prefix": "once upon a time there was a young inventor named alex who",
+      "count": 3
+    },
+    {
+      "prefix": "welcome to our exciting e learning adventure today we re going to",
+      "count": 3
+    },
+    {
+      "prefix": "once upon a time in a land far far away there was",
+      "count": 3
+    },
+    {
+      "prefix": "welcome to our exciting e learning adventure today we will explore a",
+      "count": 3
+    },
+    {
+      "prefix": "meet alex a th grader who loves to write stories during his",
+      "count": 2
+    },
+    {
+      "prefix": "welcome back to our exciting adventure through workplace software and skills today",
+      "count": 2
+    },
+    {
+      "prefix": "once upon a time there was a group of friends who loved",
+      "count": 2
+    },
+    {
+      "prefix": "welcome back to our exciting adventure in the world of workplace software",
+      "count": 2
+    },
+    {
+      "prefix": "welcome to our e learning adventure today we're going to explore an",
+      "count": 2
+    },
+    {
+      "prefix": "once upon a time there was a young girl named alex who",
+      "count": 2
+    },
+    {
+      "prefix": "welcome to our exciting new e learning adventure today we will explore",
+      "count": 2
+    },
+    {
+      "prefix": "welcome back to our contemporary mathematics adventure today we re going to",
+      "count": 2
+    }
+  ],
+  "outputs": {
+    "cleaned": "data\\audits\\cosmopedia\\cleaned\\openstax\\cleaned.jsonl",
+    "rejected": "data\\audits\\cosmopedia\\cleaned\\openstax\\rejected.jsonl",
+    "stats": "data\\audits\\cosmopedia\\cleaned\\openstax\\stats.json",
+    "config": "data\\audits\\cosmopedia\\cleaned\\openstax\\cleaning_config.json"
+  }
+}

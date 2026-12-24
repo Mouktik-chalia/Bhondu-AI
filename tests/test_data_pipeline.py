@@ -13,8 +13,10 @@ from bhondu_ai.data.pipeline import (
     filter_texts,
     load_processed_dataset,
     load_raw_texts,
+    load_three_way_dataset,
     normalize_text,
     split_train_val,
+    split_train_val_test,
 )
 
 SAMPLE_CORPUS_PATH = Path(__file__).resolve().parent / "data" / "sample_corpus.txt"
@@ -77,7 +79,7 @@ class TestDatasetPipeline(unittest.TestCase):
             out_dir = Path(tmpdir) / "processed"
             cfg = ProjectConfig(
                 seed=42,
-                data=DataConfig(train_split=0.9, val_split=0.1),
+                data=DataConfig(train_split=0.9, val_split=0.1, test_split=0.0),
             )
             pipeline = DatasetPreparationPipeline.from_project_config(cfg)
             train, val, stats, saved = pipeline.run(SAMPLE_CORPUS_PATH, output_dir=out_dir)
@@ -93,6 +95,65 @@ class TestDatasetPipeline(unittest.TestCase):
             self.assertEqual(metadata["seed"], 42)
             self.assertEqual(metadata["kept_count"], stats.kept_count)
             self.assertEqual(stats.train_count + stats.val_count, stats.kept_count)
+
+    def test_three_way_split_ratios_no_overlap_and_hindi_preservation(self) -> None:
+        items = [f"वाक्य संख्या {i} sample text" for i in range(100)]
+        train_a, val_a, test_a = split_train_val_test(
+            items,
+            train_split=0.8,
+            val_split=0.1,
+            test_split=0.1,
+            seed=42,
+        )
+        train_b, val_b, test_b = split_train_val_test(
+            items,
+            train_split=0.8,
+            val_split=0.1,
+            test_split=0.1,
+            seed=42,
+        )
+        self.assertEqual(len(train_a), 80)
+        self.assertEqual(len(val_a), 10)
+        self.assertEqual(len(test_a), 10)
+        self.assertEqual(train_a, train_b)
+        self.assertEqual(val_a, val_b)
+        self.assertEqual(test_a, test_b)
+        self.assertEqual(set(train_a) & set(val_a), set())
+        self.assertEqual(set(train_a) & set(test_a), set())
+        self.assertEqual(set(val_a) & set(test_a), set())
+        self.assertEqual(set(train_a) | set(val_a) | set(test_a), set(items))
+
+        with self.assertRaises(ValueError):
+            split_train_val_test([], 0.8, 0.1, 0.1)
+        with self.assertRaises(ValueError):
+            split_train_val_test(["only one", "only two"], 0.8, 0.1, 0.1)
+        with self.assertRaises(ValueError):
+            split_train_val_test(items, 0.8, 0.2, 0.1)
+
+    def test_pipeline_exports_three_way_splits_and_metadata(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            raw_file = Path(tmpdir) / "corpus.txt"
+            out_dir = Path(tmpdir) / "out"
+            raw_lines = [f"यह परीक्षण पंक्ति {i} hai" for i in range(20)]
+            raw_lines.append(raw_lines[0])  # exact duplicate must be removed before split
+            raw_file.write_text("\n".join(raw_lines) + "\n", encoding="utf-8")
+
+            pipeline = DatasetPreparationPipeline(seed=7)
+            train, val, test, stats, saved = pipeline.run_splits(raw_file, output_dir=out_dir)
+            self.assertIsNotNone(saved)
+            assert saved is not None
+            self.assertTrue(saved["train"].is_file())
+            self.assertTrue(saved["val"].is_file())
+            self.assertTrue(saved["test"].is_file())
+            self.assertEqual(stats.duplicate_count, 1)
+            self.assertEqual(stats.train_count + stats.val_count + stats.test_count, 20)
+
+            lt, lv, ltest, meta = load_three_way_dataset(out_dir)
+            self.assertEqual(lt, train)
+            self.assertEqual(lv, val)
+            self.assertEqual(ltest, test)
+            self.assertEqual(meta["test_count"], len(test))
+            self.assertAlmostEqual(meta["test_split"], 0.1)
 
     def test_pipeline_end_to_end_reproducible_with_duplicates(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

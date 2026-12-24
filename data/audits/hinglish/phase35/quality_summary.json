@@ -1,0 +1,7 @@
+{
+  "schema_version": 5,
+  "total_records": 0,
+  "accepted_count": 0,
+  "rejected_count": 0,
+  "honesty_note": "No Phase 35 batch files generated yet (no LLM provider configured). Zero fake records were created."
+}

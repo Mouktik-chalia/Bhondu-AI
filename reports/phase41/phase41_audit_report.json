@@ -1,0 +1,777 @@
+{
+  "schema_version": 41,
+  "generated_at": "2026-12-24T07:26:19.490535+00:00",
+  "audit_only_no_modifications": true,
+  "human_review_audit": {
+    "ledger_total_records": 999,
+    "decision_log_raw_lines": 899,
+    "unique_saved_decisions": 899,
+    "remaining_pending_records": 100,
+    "decision_counts": {
+      "APPROVE": 743,
+      "NEEDS_REVISION": 156,
+      "REJECT": 0,
+      "SKIP_in_log": 0,
+      "PENDING": 100
+    },
+    "rubric_scored_records": 880,
+    "legacy_unscored_records": 19,
+    "safety_counts": {
+      "PASS": 876,
+      "FAIL": 4
+    },
+    "reviewer_counts": {
+      "human_reviewer": 899
+    },
+    "decision_date_counts": {
+      "2026-12-24": 899
+    },
+    "batch_counts_in_log": {
+      "(no_batch_id_legacy)": 19,
+      "hinglish_batch_003": 30,
+      "hinglish_batch_004": 50,
+      "hinglish_batch_005": 50,
+      "hinglish_batch_006": 100,
+      "hinglish_batch_008": 50,
+      "hinglish_batch_009": 50,
+      "hinglish_batch_010": 50,
+      "hinglish_batch_011": 100,
+      "hinglish_batch_012": 100,
+      "hinglish_batch_013": 100,
+      "hinglish_batch_014": 100,
+      "hinglish_batch_015": 100
+    },
+    "discrepancies": {
+      "parse_errors": [],
+      "duplicate_decisions": [],
+      "unknown_ids": [],
+      "invalid_decisions": [],
+      "malformed_rubric_scores": [],
+      "batch_membership_mismatches": [],
+      "exported_batch_overlap_count": 230,
+      "exported_batch_overlap_sample": {
+        "hg_v3_casual_daily_020": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_021": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_022": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_023": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_024": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_025": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_026": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_027": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_028": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ],
+        "hg_v3_casual_daily_029": [
+          "hinglish_batch_001",
+          "hinglish_batch_002",
+          "hinglish_batch_003"
+        ]
+      }
+    },
+    "latest_batch_pointer": {
+      "batch_id": "hinglish_batch_015",
+      "record_count": 100
+    },
+    "batch_015_status": {
+      "exists": true,
+      "summary": {
+        "batch_id": "hinglish_batch_015",
+        "created_at": "2026-12-24T07:22:15.073961+00:00",
+        "batch_size_requested": 100,
+        "record_count": 100,
+        "first_id": "hg_v3_problem_solving_100",
+        "last_id": "hg_v3_multi_turn_100",
+        "decided_in_log": 100,
+        "pending_in_log": 0,
+        "approved": 78,
+        "needs_revision": 22,
+        "rejected": 0,
+        "rubric_scored_in_batch": 100,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      "missing_count_in_log": 0,
+      "missing_ids": []
+    },
+    "exported_batches_count": 15,
+    "unique_ids_ever_exported": 880,
+    "batch_reconciliation": [
+      {
+        "batch_id": "hinglish_batch_001",
+        "created_at": "2026-12-24T06:55:16.002837+00:00",
+        "batch_size_requested": 30,
+        "record_count": 30,
+        "first_id": "hg_v3_casual_daily_020",
+        "last_id": "hg_v3_casual_daily_049",
+        "decided_in_log": 30,
+        "pending_in_log": 0,
+        "approved": 22,
+        "needs_revision": 8,
+        "rejected": 0,
+        "rubric_scored_in_batch": 30,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_002",
+        "created_at": "2026-12-24T06:57:31.398674+00:00",
+        "batch_size_requested": 30,
+        "record_count": 30,
+        "first_id": "hg_v3_casual_daily_020",
+        "last_id": "hg_v3_casual_daily_049",
+        "decided_in_log": 30,
+        "pending_in_log": 0,
+        "approved": 22,
+        "needs_revision": 8,
+        "rejected": 0,
+        "rubric_scored_in_batch": 30,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_003",
+        "created_at": "2026-12-24T07:03:24.185900+00:00",
+        "batch_size_requested": 30,
+        "record_count": 30,
+        "first_id": "hg_v3_casual_daily_020",
+        "last_id": "hg_v3_casual_daily_049",
+        "decided_in_log": 30,
+        "pending_in_log": 0,
+        "approved": 22,
+        "needs_revision": 8,
+        "rejected": 0,
+        "rubric_scored_in_batch": 30,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_004",
+        "created_at": "2026-12-24T07:06:27.253101+00:00",
+        "batch_size_requested": 50,
+        "record_count": 50,
+        "first_id": "hg_v3_casual_daily_050",
+        "last_id": "hg_v3_casual_daily_099",
+        "decided_in_log": 50,
+        "pending_in_log": 0,
+        "approved": 40,
+        "needs_revision": 10,
+        "rejected": 0,
+        "rubric_scored_in_batch": 50,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_005",
+        "created_at": "2026-12-24T07:07:37.413765+00:00",
+        "batch_size_requested": 50,
+        "record_count": 50,
+        "first_id": "hg_v3_casual_daily_100",
+        "last_id": "hg_v3_friend_to_friend_049",
+        "decided_in_log": 50,
+        "pending_in_log": 0,
+        "approved": 36,
+        "needs_revision": 14,
+        "rejected": 0,
+        "rubric_scored_in_batch": 50,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_006",
+        "created_at": "2026-12-24T07:09:02.831721+00:00",
+        "batch_size_requested": 100,
+        "record_count": 100,
+        "first_id": "hg_v3_friend_to_friend_050",
+        "last_id": "hg_v3_qa_detailed_049",
+        "decided_in_log": 100,
+        "pending_in_log": 0,
+        "approved": 90,
+        "needs_revision": 10,
+        "rejected": 0,
+        "rubric_scored_in_batch": 100,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_007",
+        "created_at": "2026-12-24T07:10:32.315332+00:00",
+        "batch_size_requested": 200,
+        "record_count": 200,
+        "first_id": "hg_v3_qa_detailed_050",
+        "last_id": "hg_v3_college_student_049",
+        "decided_in_log": 200,
+        "pending_in_log": 0,
+        "approved": 153,
+        "needs_revision": 47,
+        "rejected": 0,
+        "rubric_scored_in_batch": 200,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_008",
+        "created_at": "2026-12-24T07:13:42.144199+00:00",
+        "batch_size_requested": 50,
+        "record_count": 50,
+        "first_id": "hg_v3_qa_detailed_050",
+        "last_id": "hg_v3_qa_detailed_099",
+        "decided_in_log": 50,
+        "pending_in_log": 0,
+        "approved": 39,
+        "needs_revision": 11,
+        "rejected": 0,
+        "rubric_scored_in_batch": 50,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_009",
+        "created_at": "2026-12-24T07:14:29.046981+00:00",
+        "batch_size_requested": 50,
+        "record_count": 50,
+        "first_id": "hg_v3_qa_detailed_100",
+        "last_id": "hg_v3_explanations_teaching_049",
+        "decided_in_log": 50,
+        "pending_in_log": 0,
+        "approved": 41,
+        "needs_revision": 9,
+        "rejected": 0,
+        "rubric_scored_in_batch": 50,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_010",
+        "created_at": "2026-12-24T07:15:29.425396+00:00",
+        "batch_size_requested": 50,
+        "record_count": 50,
+        "first_id": "hg_v3_explanations_teaching_050",
+        "last_id": "hg_v3_explanations_teaching_099",
+        "decided_in_log": 50,
+        "pending_in_log": 0,
+        "approved": 31,
+        "needs_revision": 19,
+        "rejected": 0,
+        "rubric_scored_in_batch": 50,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_011",
+        "created_at": "2026-12-24T07:16:25.917334+00:00",
+        "batch_size_requested": 100,
+        "record_count": 100,
+        "first_id": "hg_v3_explanations_teaching_100",
+        "last_id": "hg_v3_college_student_099",
+        "decided_in_log": 100,
+        "pending_in_log": 0,
+        "approved": 81,
+        "needs_revision": 19,
+        "rejected": 0,
+        "rubric_scored_in_batch": 100,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_012",
+        "created_at": "2026-12-24T07:17:32.918759+00:00",
+        "batch_size_requested": 100,
+        "record_count": 100,
+        "first_id": "hg_v3_college_student_100",
+        "last_id": "hg_v3_tech_programming_099",
+        "decided_in_log": 100,
+        "pending_in_log": 0,
+        "approved": 93,
+        "needs_revision": 7,
+        "rejected": 0,
+        "rubric_scored_in_batch": 100,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_013",
+        "created_at": "2026-12-24T07:20:03.455644+00:00",
+        "batch_size_requested": 100,
+        "record_count": 100,
+        "first_id": "hg_v3_tech_programming_100",
+        "last_id": "hg_v3_shopping_money_099",
+        "decided_in_log": 100,
+        "pending_in_log": 0,
+        "approved": 83,
+        "needs_revision": 17,
+        "rejected": 0,
+        "rubric_scored_in_batch": 100,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_014",
+        "created_at": "2026-12-24T07:21:07.909785+00:00",
+        "batch_size_requested": 100,
+        "record_count": 100,
+        "first_id": "hg_v3_shopping_money_100",
+        "last_id": "hg_v3_problem_solving_099",
+        "decided_in_log": 100,
+        "pending_in_log": 0,
+        "approved": 91,
+        "needs_revision": 9,
+        "rejected": 0,
+        "rubric_scored_in_batch": 100,
+        "category_filter": null,
+        "sample_pending_ids": []
+      },
+      {
+        "batch_id": "hinglish_batch_015",
+        "created_at": "2026-12-24T07:22:15.073961+00:00",
+        "batch_size_requested": 100,
+        "record_count": 100,
+        "first_id": "hg_v3_problem_solving_100",
+        "last_id": "hg_v3_multi_turn_100",
+        "decided_in_log": 100,
+        "pending_in_log": 0,
+        "approved": 78,
+        "needs_revision": 22,
+        "rejected": 0,
+        "rubric_scored_in_batch": 100,
+        "category_filter": null,
+        "sample_pending_ids": []
+      }
+    ],
+    "prior_reports": {
+      "phase38_report_exists": true,
+      "phase38_summary": {
+        "schema_version": 38,
+        "generated_at": "2026-12-24T06:34:58.712012+00:00",
+        "hinglish_review": {
+          "total_records": 999,
+          "status_counts": {
+            "PENDING_HUMAN_REVIEW": 999
+          },
+          "decision_counts": {
+            "NEEDS_REVIEW": 999
+          },
+          "invalid_records": 0,
+          "approved_records": 0,
+          "approved_word_count": 0,
+          "total_pending_word_count": 28361
+        },
+        "gutenberg_legal_review": {
+          "total_books": 23,
+          "status_counts": {
+            "PENDING_LEGAL_REVIEW": 23
+          },
+          "invalid_records": 0,
+          "approved_books": 0,
+          "approved_word_count": 0,
+          "total_pending_word_count": 2253611
+        },
+        "total_approved_word_count": 0,
+        "approved_for_commercial_training": false
+      },
+      "phase39_report_exists": true,
+      "phase39_report": {
+        "schema_version": 39,
+        "validated_at": "2026-12-24T06:36:45.301016+00:00",
+        "hinglish": {
+          "total_ledger_records": 999,
+          "approved": 0,
+          "rejected": 0,
+          "needs_revision": 0,
+          "pending": 999,
+          "approved_word_count": 0,
+          "duplicate_decisions": [],
+          "invalid_entries": []
+        },
+        "gutenberg": {
+          "total_books": 23,
+          "approved": 0,
+          "pending": 23,
+          "approved_word_count": 0
+        },
+        "total_approved_word_count": 0,
+        "valid": true
+      }
+    }
+  },
+  "quality_and_rubric_analysis": {
+    "average_quality_scores": {
+      "natural_hinglish": 4.94,
+      "coherence": 4.95,
+      "relevance": 4.98,
+      "helpfulness": 4.5,
+      "factual_reliability": 4.46,
+      "language_diversity": 4.04
+    },
+    "rubric_coverage": {
+      "scored_records": 880,
+      "unscored_legacy_records": 19
+    },
+    "top_rejection_and_revision_reasons": [
+      {
+        "reason": "User: Main grocery list bhool gaya aur ab store ke andar khada hoon.",
+        "count": 1
+      },
+      {
+        "reason": "Pressure cooker advice is unreliable and potentially unsafe",
+        "count": 1
+      },
+      {
+        "reason": "Forced cultural joke and awkward phrasing",
+        "count": 1
+      },
+      {
+        "reason": "Unsupported claim that plants make room air fresh",
+        "count": 1
+      },
+      {
+        "reason": "Presents a specific nap duration as a universal rule",
+        "count": 1
+      },
+      {
+        "reason": "Unnecessary blanket recommendation to avoid cold drinks",
+        "count": 1
+      },
+      {
+        "reason": "Gas cylinder connection advice omits essential safety precautions",
+        "count": 1
+      },
+      {
+        "reason": "Technically unclear instructions for finding a missing earbud",
+        "count": 1
+      },
+      {
+        "reason": "Arbitrary window-closing time without context",
+        "count": 1
+      },
+      {
+        "reason": "Puppies ke liye roti ko feeding advice banana ideal nahi hai; nutritional suitability unclear hai.",
+        "count": 1
+      },
+      {
+        "reason": "Early dinner is not universally proven to improve digestion or guarantee deeper sleep.",
+        "count": 1
+      },
+      {
+        "reason": "Monthly filter cleaning is not a universal rule; frequency depends on the AC model and usage.",
+        "count": 1
+      },
+      {
+        "reason": "Ten minutes of sunlight does not guarantee adequate Vitamin D; exposure requirements vary.",
+        "count": 1
+      },
+      {
+        "reason": "Cold wash and flat drying are not universal dry-cleaning instructions.",
+        "count": 1
+      },
+      {
+        "reason": "Chopped vegetables left unrefrigerated overnight may spoil.",
+        "count": 1
+      },
+      {
+        "reason": "Medium heat may damage delicate fabrics; water spraying is not suitable for every material.",
+        "count": 1
+      },
+      {
+        "reason": "Smell and visible mold alone cannot establish that expired bread is safe to eat.",
+        "count": 1
+      },
+      {
+        "reason": "Yellow gas flame can indicate incomplete combustion and possible carbon monoxide risk; merely cleaning burner holes is inadequate safety advice.",
+        "count": 1
+      },
+      {
+        "reason": "Fresh ginger-garlic paste does not necessarily last a full week without appropriate refrigeration and handling.",
+        "count": 1
+      },
+      {
+        "reason": "Assistant invents a shared school memory and specific events that the user never established.",
+        "count": 1
+      }
+    ],
+    "category_stats": {
+      "casual_daily": {
+        "total_records": 100,
+        "approved": 81,
+        "rejected": 0,
+        "needs_revision": 19,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 4.88,
+          "coherence": 4.93,
+          "relevance": 4.93,
+          "helpfulness": 4.12,
+          "factual_reliability": 4.31,
+          "language_diversity": 4.09
+        }
+      },
+      "code_switching": {
+        "total_records": 100,
+        "approved": 0,
+        "rejected": 0,
+        "needs_revision": 0,
+        "pending": 100,
+        "average_scores": {}
+      },
+      "college_student": {
+        "total_records": 100,
+        "approved": 81,
+        "rejected": 0,
+        "needs_revision": 19,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 5.0,
+          "coherence": 4.96,
+          "relevance": 4.94,
+          "helpfulness": 4.46,
+          "factual_reliability": 4.57,
+          "language_diversity": 4.03
+        }
+      },
+      "explanations_teaching": {
+        "total_records": 100,
+        "approved": 72,
+        "rejected": 0,
+        "needs_revision": 28,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 4.76,
+          "coherence": 4.85,
+          "relevance": 5.0,
+          "helpfulness": 4.23,
+          "factual_reliability": 4.21,
+          "language_diversity": 3.98
+        }
+      },
+      "friend_to_friend": {
+        "total_records": 100,
+        "approved": 81,
+        "rejected": 0,
+        "needs_revision": 19,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 4.98,
+          "coherence": 4.96,
+          "relevance": 4.98,
+          "helpfulness": 4.09,
+          "factual_reliability": 4.33,
+          "language_diversity": 4.32
+        }
+      },
+      "multi_turn": {
+        "total_records": 99,
+        "approved": 77,
+        "rejected": 0,
+        "needs_revision": 22,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 5.0,
+          "coherence": 5.0,
+          "relevance": 5.0,
+          "helpfulness": 4.67,
+          "factual_reliability": 4.37,
+          "language_diversity": 4.0
+        }
+      },
+      "problem_solving": {
+        "total_records": 100,
+        "approved": 91,
+        "rejected": 0,
+        "needs_revision": 9,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 4.88,
+          "coherence": 4.91,
+          "relevance": 4.98,
+          "helpfulness": 4.65,
+          "factual_reliability": 4.64,
+          "language_diversity": 4.0
+        }
+      },
+      "qa_detailed": {
+        "total_records": 100,
+        "approved": 84,
+        "rejected": 0,
+        "needs_revision": 16,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 4.97,
+          "coherence": 4.97,
+          "relevance": 5.0,
+          "helpfulness": 4.73,
+          "factual_reliability": 4.54,
+          "language_diversity": 3.98
+        }
+      },
+      "shopping_money": {
+        "total_records": 100,
+        "approved": 83,
+        "rejected": 0,
+        "needs_revision": 17,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 5.0,
+          "coherence": 5.0,
+          "relevance": 5.0,
+          "helpfulness": 4.72,
+          "factual_reliability": 4.37,
+          "language_diversity": 4.0
+        }
+      },
+      "tech_programming": {
+        "total_records": 100,
+        "approved": 93,
+        "rejected": 0,
+        "needs_revision": 7,
+        "pending": 0,
+        "average_scores": {
+          "natural_hinglish": 4.99,
+          "coherence": 5.0,
+          "relevance": 5.0,
+          "helpfulness": 4.79,
+          "factual_reliability": 4.78,
+          "language_diversity": 4.0
+        }
+      }
+    },
+    "categories_with_insufficient_samples_lt_20": [
+      "code_switching"
+    ],
+    "objective_flags": {
+      "decided": {
+        "devanagari": 0,
+        "pii": 0
+      },
+      "pending": {
+        "devanagari": 0,
+        "pii": 0
+      },
+      "total": {
+        "devanagari_flagged": 0,
+        "pii_flagged": 0
+      }
+    },
+    "consistency_checks": {
+      "exact_duplicate_assistant_groups_count": 0,
+      "exact_duplicate_assistant_groups": [],
+      "similar_assistant_pairs_count": 0,
+      "similar_assistant_pairs_sample": [],
+      "contradictory_decisions_count": 0,
+      "contradictory_decisions": []
+    }
+  },
+  "corpus_readiness_audit": {
+    "commercially_approved_hinglish_records": 743,
+    "commercially_approved_hinglish_words": 21302,
+    "gutenberg_total_books": 23,
+    "gutenberg_total_cleaned_words": 2253611,
+    "gutenberg_approved_books": 0,
+    "gutenberg_approved_words": 0,
+    "gutenberg_pending_books": 23,
+    "total_commercially_approved_words": 21302,
+    "bilingual_staging": {
+      "bilingual_metadata.json": {
+        "schema_version": 1,
+        "staging_only": true,
+        "approved_for_commercial_training": false,
+        "seed": 42,
+        "input_english_paragraphs": 35364,
+        "input_hinglish_records": 500,
+        "duplicate_records_removed": 2,
+        "rejected_counts": {
+          "invalid_empty": 6
+        },
+        "unique_records_total": 35856,
+        "total_words": 2245769,
+        "language_record_counts": {
+          "english": 35274,
+          "roman_hinglish": 489,
+          "mixed": 93
+        },
+        "language_word_counts": {
+          "english": 2224308,
+          "roman_hinglish": 15290,
+          "mixed": 6171
+        },
+        "measured_language_word_pct": {
+          "english": 99.04,
+          "roman_hinglish": 0.68,
+          "mixed": 0.27
+        },
+        "target_note": "Provisional target is ~70% English / ~30% Roman Hinglish (actual measured above).",
+        "splits": {
+          "train": {
+            "records": 28684,
+            "words": 1798695
+          },
+          "val": {
+            "records": 3586,
+            "words": 219625
+          },
+          "test": {
+            "records": 3586,
+            "words": 227449
+          }
+        },
+        "overlap_check": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        }
+      }
+    },
+    "bilingual_staging_split_leakage": {},
+    "bilingual_balanced_metadata_keys": [],
+    "tokenizer": {
+      "exists": true,
+      "size_bytes": 15583,
+      "keys": [
+        "config",
+        "format_version",
+        "learned_tokens_hex",
+        "merges",
+        "special_tokens",
+        "tokenizer_type"
+      ]
+    },
+    "ready_for_training": false,
+    "blocking_gates": [
+      "Hinglish human review incomplete: 100/999 records still pending.",
+      "Gutenberg legal review incomplete: 23/23 books still pending.",
+      "Commercially approved corpus too small for training: 21302 approved words."
+    ]
+  }
+}

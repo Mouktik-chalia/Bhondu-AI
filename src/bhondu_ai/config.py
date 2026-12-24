@@ -14,6 +14,8 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
+from bhondu_ai.tokenizer.tokenizer_config import DEFAULT_SPECIAL_TOKENS
+
 try:
     import yaml
 except ImportError:  # pragma: no cover - handled gracefully when PyYAML is not yet installed
@@ -38,28 +40,21 @@ class PathsConfig:
 
 @dataclass
 class TokenizerConfig:
-    """Settings for the custom BPE tokenizer (to be trained from scratch)."""
+    """Settings for the custom BPE tokenizer (trained from scratch)."""
 
     type: str = "bpe"
-    vocab_size: int = 8192
+    vocab_size: int = 8000
     min_frequency: int = 2
-    special_tokens: list[str] = field(
-        default_factory=lambda: [
-            "<|endoftext|>",
-            "<|pad|>",
-            "<|unk|>",
-            "<|user|>",
-            "<|assistant|>",
-        ]
-    )
+    special_tokens: list[str] = field(default_factory=lambda: list(DEFAULT_SPECIAL_TOKENS))
 
 
 @dataclass
 class DataConfig:
     """Dataset splitting and batching configuration."""
 
-    train_split: float = 0.9
+    train_split: float = 0.8
     val_split: float = 0.1
+    test_split: float = 0.1
     block_size: int = 256
     num_workers: int = 0
 
@@ -68,7 +63,7 @@ class DataConfig:
 class ModelConfig:
     """Decoder-only Transformer architecture hyperparameters."""
 
-    vocab_size: int = 8192
+    vocab_size: int = 8000
     context_length: int = 256
     n_layers: int = 6
     n_heads: int = 6
@@ -76,6 +71,17 @@ class ModelConfig:
     dropout: float = 0.1
     bias: bool = False
     use_weight_tying: bool = True
+
+    def validate(self) -> None:
+        dimensions = (
+            self.vocab_size, self.context_length, self.n_layers, self.n_heads, self.d_model
+        )
+        if any(value <= 0 for value in dimensions):
+            raise ValueError("model dimensions and vocabulary size must be positive")
+        if self.d_model % self.n_heads != 0:
+            raise ValueError("d_model must be divisible by n_heads")
+        if not 0 <= self.dropout < 1:
+            raise ValueError("dropout must be in [0, 1)")
 
 
 @dataclass
@@ -133,6 +139,7 @@ class ProjectConfig:
                 f"model.d_model ({self.model.d_model}) must be divisible by "
                 f"model.n_heads ({self.model.n_heads})."
             )
+        self.model.validate()
         if self.model.vocab_size != self.tokenizer.vocab_size:
             raise ValueError(
                 f"model.vocab_size ({self.model.vocab_size}) must match "
@@ -145,8 +152,29 @@ class ProjectConfig:
             )
         if not (0.0 <= self.model.dropout < 1.0):
             raise ValueError(f"model.dropout ({self.model.dropout}) must be in [0.0, 1.0).")
-        if abs((self.data.train_split + self.data.val_split) - 1.0) > 1e-6:
-            raise ValueError("data.train_split + data.val_split must equal 1.0.")
+        if not self.tokenizer.special_tokens:
+            raise ValueError("tokenizer.special_tokens must be a non-empty list.")
+        if len(set(self.tokenizer.special_tokens)) != len(self.tokenizer.special_tokens):
+            raise ValueError("tokenizer.special_tokens must not contain duplicates.")
+        for required_tok in DEFAULT_SPECIAL_TOKENS:
+            if required_tok not in self.tokenizer.special_tokens:
+                raise ValueError(
+                    f"tokenizer.special_tokens is missing required token {required_tok!r}."
+                )
+        if (
+            self.data.train_split <= 0.0
+            or self.data.val_split < 0.0
+            or self.data.test_split < 0.0
+        ):
+            raise ValueError(
+                "data.train_split must be > 0 and val_split/test_split must be >= 0."
+            )
+        split_sum = self.data.train_split + self.data.val_split + self.data.test_split
+        if abs(split_sum - 1.0) > 1e-6:
+            raise ValueError(
+                f"data.train_split + data.val_split + data.test_split must equal 1.0 "
+                f"(got {split_sum:.6f})."
+            )
         if self.training.precision not in VALID_PRECISIONS:
             raise ValueError(
                 f"Invalid training.precision '{self.training.precision}'. "

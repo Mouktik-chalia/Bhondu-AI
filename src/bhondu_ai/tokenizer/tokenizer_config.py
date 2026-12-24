@@ -5,12 +5,18 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from typing import Any
 
-# Default special tokens used across pretraining and future instruction tuning.
+# Canonical special tokens shared across tokenizer, model config, and generation.
 DEFAULT_SPECIAL_TOKENS: tuple[str, ...] = (
     "<|pad|>",
     "<|unk|>",
     "<|bos|>",
     "<|eos|>",
+)
+
+# Optional conversational tokens reserved for future SFT tokenizer retraining.
+CONVERSATIONAL_SPECIAL_TOKENS: tuple[str, ...] = (
+    "<|user|>",
+    "<|assistant|>",
 )
 
 

@@ -1,0 +1,8 @@
+{
+  "schema_version": 39,
+  "generated_at": "2026-12-24T06:36:45.164492+00:00",
+  "packets_created": 23,
+  "all_pending_legal_review": true,
+  "approved_books": 0,
+  "output_dir": "data/reviews/phase39/gutenberg_evidence_packets"
+}

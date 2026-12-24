@@ -1,0 +1,82 @@
+{
+  "tiny": {
+    "parameters": 134784,
+    "embedding_parameters": 36160,
+    "attention_parameters_estimate": 32768,
+    "feed_forward_parameters_estimate": 65536,
+    "checkpoint_mb_estimate_fp32": 0.51416015625,
+    "memory_estimate_mb": {
+      "parameters": 0.51416015625,
+      "gradients": 0.51416015625,
+      "optimizer_fp32": 1.0283203125,
+      "activations_estimate": 0.25,
+      "total": 2.306640625
+    },
+    "inputs": {
+      "batch_size": 1,
+      "sequence_length": 64,
+      "precision": "fp32",
+      "gradient_accumulation": 1
+    }
+  },
+  "small": {
+    "parameters": 868096,
+    "embedding_parameters": 80512,
+    "attention_parameters_estimate": 262144,
+    "feed_forward_parameters_estimate": 524288,
+    "checkpoint_mb_estimate_fp32": 3.3115234375,
+    "memory_estimate_mb": {
+      "parameters": 3.3115234375,
+      "gradients": 3.3115234375,
+      "optimizer_fp32": 6.623046875,
+      "activations_estimate": 2.0,
+      "total": 15.24609375
+    },
+    "inputs": {
+      "batch_size": 1,
+      "sequence_length": 128,
+      "precision": "fp32",
+      "gradient_accumulation": 1
+    }
+  },
+  "medium": {
+    "parameters": 6489600,
+    "embedding_parameters": 193792,
+    "attention_parameters_estimate": 2097152,
+    "feed_forward_parameters_estimate": 4194304,
+    "checkpoint_mb_estimate_fp32": 24.755859375,
+    "memory_estimate_mb": {
+      "parameters": 24.755859375,
+      "gradients": 24.755859375,
+      "optimizer_fp32": 49.51171875,
+      "activations_estimate": 8.0,
+      "total": 107.0234375
+    },
+    "inputs": {
+      "batch_size": 1,
+      "sequence_length": 128,
+      "precision": "fp32",
+      "gradient_accumulation": 1
+    }
+  },
+  "large": {
+    "parameters": 21632256,
+    "embedding_parameters": 388992,
+    "attention_parameters_estimate": 7077888,
+    "feed_forward_parameters_estimate": 14155776,
+    "checkpoint_mb_estimate_fp32": 82.5205078125,
+    "memory_estimate_mb": {
+      "parameters": 82.5205078125,
+      "gradients": 82.5205078125,
+      "optimizer_fp32": 165.041015625,
+      "activations_estimate": 18.0,
+      "total": 348.08203125
+    },
+    "inputs": {
+      "batch_size": 1,
+      "sequence_length": 128,
+      "precision": "fp32",
+      "gradient_accumulation": 1
+    }
+  }
+}

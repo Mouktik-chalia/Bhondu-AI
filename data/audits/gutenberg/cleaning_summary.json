@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "mode": "execute",
+  "raw_dir": "data\\raw\\gutenberg",
+  "output_dir": "data\\processed\\gutenberg",
+  "total_books": 3,
+  "books": [
+    {
+      "gutenberg_id": 11,
+      "title": "Alice's Adventures in Wonderland",
+      "filename": "pg11_alice_in_wonderland.txt",
+      "status": "cleaned",
+      "input_path": "data\\raw\\gutenberg\\pg11_alice_in_wonderland.txt",
+      "output_path": "data\\processed\\gutenberg\\pg11_alice_in_wonderland.txt",
+      "input_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "output_sha256": "a4c81ef23eb99f8b14be2474be0410b708cc99293ce6d88cf6799335926639b9",
+      "copyright_review_status": "human_legal_review_required",
+      "approved_for_training": false,
+      "before_chars": 167712,
+      "after_chars": 144530,
+      "before_words": 30478,
+      "after_words": 27427,
+      "chars_removed": 23182,
+      "words_removed": 3051,
+      "removals": {
+        "gutenberg_header_chars": 882,
+        "gutenberg_footer_chars": 18464,
+        "copyright_caption_lines": 0
+      },
+      "warnings": []
+    },
+    {
+      "gutenberg_id": 84,
+      "title": "Frankenstein; Or, The Modern Prometheus",
+      "filename": "pg84_frankenstein.txt",
+      "status": "cleaned",
+      "input_path": "data\\raw\\gutenberg\\pg84_frankenstein.txt",
+      "output_path": "data\\processed\\gutenberg\\pg84_frankenstein.txt",
+      "input_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "output_sha256": "3fef5c99657c90b1ba1ada7453d8800c5a7d2ebe9899b9ff01f0022dab682bd2",
+      "copyright_review_status": "human_legal_review_required",
+      "approved_for_training": false,
+      "before_chars": 446582,
+      "after_chars": 419189,
+      "before_words": 78399,
+      "after_words": 75328,
+      "chars_removed": 27393,
+      "words_removed": 3071,
+      "removals": {
+        "gutenberg_header_chars": 1028,
+        "gutenberg_footer_chars": 18471,
+        "copyright_caption_lines": 0
+      },
+      "warnings": []
+    },
+    {
+      "gutenberg_id": 1342,
+      "title": "Pride and Prejudice",
+      "filename": "pg1342_pride_and_prejudice.txt",
+      "status": "cleaned",
+      "input_path": "data\\raw\\gutenberg\\pg1342_pride_and_prejudice.txt",
+      "output_path": "data\\processed\\gutenberg\\pg1342_pride_and_prejudice.txt",
+      "input_sha256": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+      "output_sha256": "279273cf7bd66523d638bd967bbbe8bae89fb045957bfeaba1f8a005206b2807",
+      "copyright_review_status": "human_legal_review_required",
+      "approved_for_training": false,
+      "before_chars": 763177,
+      "after_chars": 726931,
+      "before_words": 131642,
+      "after_words": 128425,
+      "chars_removed": 36246,
+      "words_removed": 3217,
+      "removals": {
+        "gutenberg_header_chars": 1001,
+        "gutenberg_footer_chars": 18512,
+        "copyright_caption_lines": 35
+      },
+      "warnings": []
+    }
+  ]
+}

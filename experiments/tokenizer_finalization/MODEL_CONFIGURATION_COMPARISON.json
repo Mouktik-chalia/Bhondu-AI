@@ -1,0 +1,9 @@
+{
+  "parameter_counts_tied_embeddings": {
+    "cpu_debug_2x64_context64": {"501": 134784, "512": 135488, "768": 151872, "1024": 168256, "1536": 201024, "8000": 614720},
+    "small_gpu_4x128_context128": {"501": 868096, "512": 869504, "768": 902272, "1024": 935040, "1536": 1000576, "8000": 1827968},
+    "medium_gpu_8x256_context256": {"501": 6489600, "512": 6492416, "768": 6557952, "1024": 6623488, "1536": 6754560, "8000": 8409344}
+  },
+  "recommendations": {"cpu": "cpu_debug_2x64", "colab_t4": "small_gpu_4x128_then_profile_medium", "larger_gpu": "medium_gpu_8x256_after_data_gate"},
+  "memory_note": "Approximate fp32 parameter storage is parameter_count*4; optimizer states and activations add substantially. Profile on the target device before training."
+}

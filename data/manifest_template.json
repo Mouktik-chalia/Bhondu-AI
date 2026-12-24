@@ -1,0 +1,23 @@
+{
+  "manifest_version": 1,
+  "project_name": "bhondu-ai",
+  "pretraining_text": [
+    {
+      "name": "REPLACE_WITH_PRETRAINING_DATASET_NAME",
+      "source_url": "https://example.org/dataset",
+      "publisher": "REPLACE_WITH_ORIGINAL_PUBLISHER",
+      "license_name": "UNVERIFIED",
+      "commercial_use": "unknown",
+      "ai_ml_training": "unknown",
+      "attribution_requirements": "UNVERIFIED",
+      "share_alike_requirements": "UNVERIFIED",
+      "restrictions": "UNVERIFIED",
+      "verification_date": "2026-12-24",
+      "provenance_notes": "Template placeholder. Do not approve until license terms and upstream source are independently verified.",
+      "approval_status": "pending_review"
+    }
+  ],
+  "sft_conversations": [],
+  "validation_data": [],
+  "test_data": []
+}

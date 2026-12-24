@@ -1,0 +1,82 @@
+{
+  "subset": "stories",
+  "input_file": "data\\audits\\cosmopedia\\stories_sample.jsonl",
+  "total_rows": 1000,
+  "accepted_rows": 995,
+  "rejected_rows": 5,
+  "retention_pct": 99.5,
+  "rejection_reasons": {
+    "mid_sentence_truncation": 3,
+    "excessive_boilerplate": 2,
+    "broken_year_citation": 1,
+    "garbled_multilingual": 1
+  },
+  "repeated_opening_templates_not_rejected": [
+    {
+      "prefix": "once upon a time in the bustling city of new york there",
+      "count": 8
+    },
+    {
+      "prefix": "once upon a time in a small town named harmonyville lived two",
+      "count": 7
+    },
+    {
+      "prefix": "a few years ago i found myself deeply immersed in the world",
+      "count": 4
+    },
+    {
+      "prefix": "once upon a time in a small town named greenville lived two",
+      "count": 4
+    },
+    {
+      "prefix": "a couple of months ago i found myself scrolling through reddit late",
+      "count": 4
+    },
+    {
+      "prefix": "once upon a time in a small village nestled between two mountains",
+      "count": 3
+    },
+    {
+      "prefix": "once upon a time in a small town named harmonyville lived four",
+      "count": 3
+    },
+    {
+      "prefix": "in the heart of bustling new york city there was a small",
+      "count": 3
+    },
+    {
+      "prefix": "once upon a time in a small town named harmonyville there lived",
+      "count": 3
+    },
+    {
+      "prefix": "once upon a time in the small town of harmonyville there was",
+      "count": 3
+    },
+    {
+      "prefix": "once upon a time in a small town named harmonyville there was",
+      "count": 3
+    },
+    {
+      "prefix": "a couple of months ago i found myself scrolling through an online",
+      "count": 2
+    },
+    {
+      "prefix": "once upon a time in a small town named healthville lived two",
+      "count": 2
+    },
+    {
+      "prefix": "in the bustling city of dataville there was a small but ambitious",
+      "count": 2
+    },
+    {
+      "prefix": "a few months ago i found myself scrolling through reddit looking for",
+      "count": 2
+    }
+  ],
+  "outputs": {
+    "cleaned": "data\\audits\\cosmopedia\\cleaned\\stories\\cleaned.jsonl",
+    "rejected": "data\\audits\\cosmopedia\\cleaned\\stories\\rejected.jsonl",
+    "stats": "data\\audits\\cosmopedia\\cleaned\\stories\\stats.json",
+    "config": "data\\audits\\cosmopedia\\cleaned\\stories\\cleaning_config.json"
+  }
+}

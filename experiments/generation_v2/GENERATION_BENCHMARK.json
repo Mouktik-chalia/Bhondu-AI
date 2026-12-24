@@ -1,0 +1,7 @@
+{
+  "device": "cpu",
+  "status": "pipeline benchmark pending trained-model comparison",
+  "controls": ["greedy", "temperature", "top_k", "top_p", "repetition_penalty", "no_repeat_ngram", "eos", "stop_sequences"],
+  "kv_cache": {"implemented": false, "reason": "current Transformer API lacks per-layer cache contract; preserving compatibility is safer"},
+  "note": "No language-quality or production-performance claim is made."
+}

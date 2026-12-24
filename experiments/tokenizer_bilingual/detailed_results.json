@@ -1,0 +1,1568 @@
+{
+  "tokenizer_audit": {
+    "existing_501": {
+      "actual_vocab_size": 501,
+      "configured_target_vocab_size": 8000,
+      "merge_count": 241,
+      "special_token_ids": {
+        "<|pad|>": 256,
+        "<|unk|>": 257,
+        "<|bos|>": 258,
+        "<|eos|>": 259
+      }
+    },
+    "candidate_512": {
+      "actual_vocab_size": 512,
+      "configured_target_vocab_size": 512,
+      "merge_count": 252,
+      "special_token_ids": {
+        "<|pad|>": 256,
+        "<|unk|>": 257,
+        "<|bos|>": 258,
+        "<|eos|>": 259
+      }
+    },
+    "candidate_768": {
+      "actual_vocab_size": 768,
+      "configured_target_vocab_size": 768,
+      "merge_count": 508,
+      "special_token_ids": {
+        "<|pad|>": 256,
+        "<|unk|>": 257,
+        "<|bos|>": 258,
+        "<|eos|>": 259
+      }
+    },
+    "candidate_1024": {
+      "actual_vocab_size": 1024,
+      "configured_target_vocab_size": 1024,
+      "merge_count": 764,
+      "special_token_ids": {
+        "<|pad|>": 256,
+        "<|unk|>": 257,
+        "<|bos|>": 258,
+        "<|eos|>": 259
+      }
+    },
+    "candidate_1536": {
+      "actual_vocab_size": 1536,
+      "configured_target_vocab_size": 1536,
+      "merge_count": 1276,
+      "special_token_ids": {
+        "<|pad|>": 256,
+        "<|unk|>": 257,
+        "<|bos|>": 258,
+        "<|eos|>": 259
+      }
+    }
+  },
+  "phase42_data_audit": {
+    "split_counts": {
+      "train": 583,
+      "val": 71,
+      "test": 71
+    },
+    "unique_record_ids": {
+      "train": 583,
+      "val": 71,
+      "test": 71
+    },
+    "record_id_overlaps": {
+      "train_validation": [],
+      "train_test": [],
+      "validation_test": []
+    },
+    "evaluation_provenance_missing_counts": {
+      "origin": 0,
+      "human_written": 0,
+      "approval_status": 0,
+      "reviewer_id": 0,
+      "decision_date": 0
+    },
+    "evaluation_origin_counts": {
+      "synthetic": 142
+    },
+    "all_evaluation_rows_not_human_written": true
+  },
+  "categories": {
+    "existing_501": {
+      "everyday_english": {
+        "examples": 50,
+        "total_characters": 5395,
+        "total_words": 925,
+        "total_tokens": 3850,
+        "tokens_per_word": 4.162162162162162,
+        "characters_per_token": 1.4012987012987013,
+        "average_tokens_per_example": 77,
+        "median_tokens_per_example": 76.5,
+        "maximum_tokens_per_example": 89,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_english": {
+        "examples": 50,
+        "total_characters": 6235,
+        "total_words": 1000,
+        "total_tokens": 4430,
+        "tokens_per_word": 4.43,
+        "characters_per_token": 1.40744920993228,
+        "average_tokens_per_example": 88.6,
+        "median_tokens_per_example": 88.0,
+        "maximum_tokens_per_example": 105,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_english": {
+        "examples": 50,
+        "total_characters": 6475,
+        "total_words": 1040,
+        "total_tokens": 4630,
+        "tokens_per_word": 4.451923076923077,
+        "characters_per_token": 1.398488120950324,
+        "average_tokens_per_example": 92.6,
+        "median_tokens_per_example": 93.0,
+        "maximum_tokens_per_example": 105,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "indian_context_english": {
+        "examples": 50,
+        "total_characters": 5915,
+        "total_words": 935,
+        "total_tokens": 4250,
+        "tokens_per_word": 4.545454545454546,
+        "characters_per_token": 1.391764705882353,
+        "average_tokens_per_example": 85,
+        "median_tokens_per_example": 85.0,
+        "maximum_tokens_per_example": 94,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "everyday_roman_hinglish": {
+        "examples": 28,
+        "total_characters": 3955,
+        "total_words": 689,
+        "total_tokens": 3256,
+        "tokens_per_word": 4.725689404934688,
+        "characters_per_token": 1.2146805896805897,
+        "average_tokens_per_example": 116.28571428571429,
+        "median_tokens_per_example": 115.0,
+        "maximum_tokens_per_example": 138,
+        "round_trip_pass_count": 28,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 85.71428571428571,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_roman_hinglish": {
+        "examples": 30,
+        "total_characters": 5409,
+        "total_words": 856,
+        "total_tokens": 4371,
+        "tokens_per_word": 5.106308411214953,
+        "characters_per_token": 1.237474262182567,
+        "average_tokens_per_example": 145.7,
+        "median_tokens_per_example": 148.0,
+        "maximum_tokens_per_example": 203,
+        "round_trip_pass_count": 30,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 16.666666666666668,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_roman_hinglish": {
+        "examples": 36,
+        "total_characters": 6451,
+        "total_words": 995,
+        "total_tokens": 5198,
+        "tokens_per_word": 5.224120603015075,
+        "characters_per_token": 1.2410542516352443,
+        "average_tokens_per_example": 144.38888888888889,
+        "median_tokens_per_example": 142.5,
+        "maximum_tokens_per_example": 185,
+        "round_trip_pass_count": 36,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 19.444444444444443,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "mixed_conversation": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 7417,
+        "tokens_per_word": 5.136426592797784,
+        "characters_per_token": 1.2333827693137387,
+        "average_tokens_per_example": 154.52083333333334,
+        "median_tokens_per_example": 153.5,
+        "maximum_tokens_per_example": 215,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 10.416666666666666,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_512": {
+      "everyday_english": {
+        "examples": 50,
+        "total_characters": 5395,
+        "total_words": 925,
+        "total_tokens": 3500,
+        "tokens_per_word": 3.7837837837837838,
+        "characters_per_token": 1.5414285714285714,
+        "average_tokens_per_example": 70,
+        "median_tokens_per_example": 70.0,
+        "maximum_tokens_per_example": 79,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_english": {
+        "examples": 50,
+        "total_characters": 6235,
+        "total_words": 1000,
+        "total_tokens": 3890,
+        "tokens_per_word": 3.89,
+        "characters_per_token": 1.6028277634961439,
+        "average_tokens_per_example": 77.8,
+        "median_tokens_per_example": 77.5,
+        "maximum_tokens_per_example": 87,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_english": {
+        "examples": 50,
+        "total_characters": 6475,
+        "total_words": 1040,
+        "total_tokens": 4080,
+        "tokens_per_word": 3.923076923076923,
+        "characters_per_token": 1.5870098039215685,
+        "average_tokens_per_example": 81.6,
+        "median_tokens_per_example": 81.0,
+        "maximum_tokens_per_example": 93,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "indian_context_english": {
+        "examples": 50,
+        "total_characters": 5915,
+        "total_words": 935,
+        "total_tokens": 3725,
+        "tokens_per_word": 3.983957219251337,
+        "characters_per_token": 1.5879194630872484,
+        "average_tokens_per_example": 74.5,
+        "median_tokens_per_example": 74.0,
+        "maximum_tokens_per_example": 82,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "everyday_roman_hinglish": {
+        "examples": 28,
+        "total_characters": 3955,
+        "total_words": 689,
+        "total_tokens": 2339,
+        "tokens_per_word": 3.39477503628447,
+        "characters_per_token": 1.6908935442496793,
+        "average_tokens_per_example": 83.53571428571429,
+        "median_tokens_per_example": 82.0,
+        "maximum_tokens_per_example": 102,
+        "round_trip_pass_count": 28,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_roman_hinglish": {
+        "examples": 30,
+        "total_characters": 5409,
+        "total_words": 856,
+        "total_tokens": 3147,
+        "tokens_per_word": 3.6764018691588785,
+        "characters_per_token": 1.7187797902764537,
+        "average_tokens_per_example": 104.9,
+        "median_tokens_per_example": 104.5,
+        "maximum_tokens_per_example": 139,
+        "round_trip_pass_count": 30,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 96.66666666666667,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_roman_hinglish": {
+        "examples": 36,
+        "total_characters": 6451,
+        "total_words": 995,
+        "total_tokens": 3847,
+        "tokens_per_word": 3.866331658291457,
+        "characters_per_token": 1.6768910839615285,
+        "average_tokens_per_example": 106.86111111111111,
+        "median_tokens_per_example": 109.0,
+        "maximum_tokens_per_example": 150,
+        "round_trip_pass_count": 36,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 94.44444444444444,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "mixed_conversation": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 5362,
+        "tokens_per_word": 3.7132963988919667,
+        "characters_per_token": 1.7060798209623276,
+        "average_tokens_per_example": 111.70833333333333,
+        "median_tokens_per_example": 109.0,
+        "maximum_tokens_per_example": 158,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 83.33333333333333,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_768": {
+      "everyday_english": {
+        "examples": 50,
+        "total_characters": 5395,
+        "total_words": 925,
+        "total_tokens": 3070,
+        "tokens_per_word": 3.3189189189189188,
+        "characters_per_token": 1.757328990228013,
+        "average_tokens_per_example": 61.4,
+        "median_tokens_per_example": 61.5,
+        "maximum_tokens_per_example": 69,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_english": {
+        "examples": 50,
+        "total_characters": 6235,
+        "total_words": 1000,
+        "total_tokens": 3580,
+        "tokens_per_word": 3.58,
+        "characters_per_token": 1.7416201117318435,
+        "average_tokens_per_example": 71.6,
+        "median_tokens_per_example": 72.0,
+        "maximum_tokens_per_example": 80,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_english": {
+        "examples": 50,
+        "total_characters": 6475,
+        "total_words": 1040,
+        "total_tokens": 3675,
+        "tokens_per_word": 3.5336538461538463,
+        "characters_per_token": 1.7619047619047619,
+        "average_tokens_per_example": 73.5,
+        "median_tokens_per_example": 73.0,
+        "maximum_tokens_per_example": 86,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "indian_context_english": {
+        "examples": 50,
+        "total_characters": 5915,
+        "total_words": 935,
+        "total_tokens": 3375,
+        "tokens_per_word": 3.609625668449198,
+        "characters_per_token": 1.7525925925925927,
+        "average_tokens_per_example": 67.5,
+        "median_tokens_per_example": 67.0,
+        "maximum_tokens_per_example": 77,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "everyday_roman_hinglish": {
+        "examples": 28,
+        "total_characters": 3955,
+        "total_words": 689,
+        "total_tokens": 2149,
+        "tokens_per_word": 3.1190130624092887,
+        "characters_per_token": 1.8403908794788273,
+        "average_tokens_per_example": 76.75,
+        "median_tokens_per_example": 75.0,
+        "maximum_tokens_per_example": 95,
+        "round_trip_pass_count": 28,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_roman_hinglish": {
+        "examples": 30,
+        "total_characters": 5409,
+        "total_words": 856,
+        "total_tokens": 2916,
+        "tokens_per_word": 3.4065420560747666,
+        "characters_per_token": 1.8549382716049383,
+        "average_tokens_per_example": 97.2,
+        "median_tokens_per_example": 97.5,
+        "maximum_tokens_per_example": 131,
+        "round_trip_pass_count": 30,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 96.66666666666667,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_roman_hinglish": {
+        "examples": 36,
+        "total_characters": 6451,
+        "total_words": 995,
+        "total_tokens": 3538,
+        "tokens_per_word": 3.5557788944723616,
+        "characters_per_token": 1.8233465234595816,
+        "average_tokens_per_example": 98.27777777777777,
+        "median_tokens_per_example": 99.5,
+        "maximum_tokens_per_example": 131,
+        "round_trip_pass_count": 36,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 97.22222222222223,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "mixed_conversation": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 4938,
+        "tokens_per_word": 3.419667590027701,
+        "characters_per_token": 1.85257189145403,
+        "average_tokens_per_example": 102.875,
+        "median_tokens_per_example": 103.0,
+        "maximum_tokens_per_example": 150,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 95.83333333333333,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_1024": {
+      "everyday_english": {
+        "examples": 50,
+        "total_characters": 5395,
+        "total_words": 925,
+        "total_tokens": 2895,
+        "tokens_per_word": 3.1297297297297297,
+        "characters_per_token": 1.8635578583765113,
+        "average_tokens_per_example": 57.9,
+        "median_tokens_per_example": 57.0,
+        "maximum_tokens_per_example": 65,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_english": {
+        "examples": 50,
+        "total_characters": 6235,
+        "total_words": 1000,
+        "total_tokens": 3360,
+        "tokens_per_word": 3.36,
+        "characters_per_token": 1.8556547619047619,
+        "average_tokens_per_example": 67.2,
+        "median_tokens_per_example": 67.0,
+        "maximum_tokens_per_example": 76,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_english": {
+        "examples": 50,
+        "total_characters": 6475,
+        "total_words": 1040,
+        "total_tokens": 3505,
+        "tokens_per_word": 3.3701923076923075,
+        "characters_per_token": 1.847360912981455,
+        "average_tokens_per_example": 70.1,
+        "median_tokens_per_example": 69.5,
+        "maximum_tokens_per_example": 81,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "indian_context_english": {
+        "examples": 50,
+        "total_characters": 5915,
+        "total_words": 935,
+        "total_tokens": 3180,
+        "tokens_per_word": 3.4010695187165774,
+        "characters_per_token": 1.860062893081761,
+        "average_tokens_per_example": 63.6,
+        "median_tokens_per_example": 63.0,
+        "maximum_tokens_per_example": 72,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "everyday_roman_hinglish": {
+        "examples": 28,
+        "total_characters": 3955,
+        "total_words": 689,
+        "total_tokens": 2040,
+        "tokens_per_word": 2.9608127721335267,
+        "characters_per_token": 1.9387254901960784,
+        "average_tokens_per_example": 72.85714285714286,
+        "median_tokens_per_example": 72.0,
+        "maximum_tokens_per_example": 89,
+        "round_trip_pass_count": 28,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_roman_hinglish": {
+        "examples": 30,
+        "total_characters": 5409,
+        "total_words": 856,
+        "total_tokens": 2777,
+        "tokens_per_word": 3.244158878504673,
+        "characters_per_token": 1.9477853799063738,
+        "average_tokens_per_example": 92.56666666666666,
+        "median_tokens_per_example": 93.0,
+        "maximum_tokens_per_example": 123,
+        "round_trip_pass_count": 30,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_roman_hinglish": {
+        "examples": 36,
+        "total_characters": 6451,
+        "total_words": 995,
+        "total_tokens": 3372,
+        "tokens_per_word": 3.3889447236180903,
+        "characters_per_token": 1.9131079478054567,
+        "average_tokens_per_example": 93.66666666666667,
+        "median_tokens_per_example": 94.0,
+        "maximum_tokens_per_example": 125,
+        "round_trip_pass_count": 36,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "mixed_conversation": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 4719,
+        "tokens_per_word": 3.268005540166205,
+        "characters_per_token": 1.9385463021826659,
+        "average_tokens_per_example": 98.3125,
+        "median_tokens_per_example": 97.0,
+        "maximum_tokens_per_example": 143,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 95.83333333333333,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_1536": {
+      "everyday_english": {
+        "examples": 50,
+        "total_characters": 5395,
+        "total_words": 925,
+        "total_tokens": 2725,
+        "tokens_per_word": 2.945945945945946,
+        "characters_per_token": 1.9798165137614678,
+        "average_tokens_per_example": 54.5,
+        "median_tokens_per_example": 54.0,
+        "maximum_tokens_per_example": 62,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_english": {
+        "examples": 50,
+        "total_characters": 6235,
+        "total_words": 1000,
+        "total_tokens": 3095,
+        "tokens_per_word": 3.095,
+        "characters_per_token": 2.01453957996769,
+        "average_tokens_per_example": 61.9,
+        "median_tokens_per_example": 62.0,
+        "maximum_tokens_per_example": 71,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_english": {
+        "examples": 50,
+        "total_characters": 6475,
+        "total_words": 1040,
+        "total_tokens": 3260,
+        "tokens_per_word": 3.1346153846153846,
+        "characters_per_token": 1.9861963190184049,
+        "average_tokens_per_example": 65.2,
+        "median_tokens_per_example": 65.0,
+        "maximum_tokens_per_example": 80,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "indian_context_english": {
+        "examples": 50,
+        "total_characters": 5915,
+        "total_words": 935,
+        "total_tokens": 2990,
+        "tokens_per_word": 3.197860962566845,
+        "characters_per_token": 1.9782608695652173,
+        "average_tokens_per_example": 59.8,
+        "median_tokens_per_example": 59.0,
+        "maximum_tokens_per_example": 69,
+        "round_trip_pass_count": 50,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "everyday_roman_hinglish": {
+        "examples": 28,
+        "total_characters": 3955,
+        "total_words": 689,
+        "total_tokens": 1928,
+        "tokens_per_word": 2.798258345428157,
+        "characters_per_token": 2.051348547717842,
+        "average_tokens_per_example": 68.85714285714286,
+        "median_tokens_per_example": 67.5,
+        "maximum_tokens_per_example": 84,
+        "round_trip_pass_count": 28,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "educational_roman_hinglish": {
+        "examples": 30,
+        "total_characters": 5409,
+        "total_words": 856,
+        "total_tokens": 2579,
+        "tokens_per_word": 3.0128504672897196,
+        "characters_per_token": 2.097324544397053,
+        "average_tokens_per_example": 85.96666666666667,
+        "median_tokens_per_example": 89.0,
+        "maximum_tokens_per_example": 111,
+        "round_trip_pass_count": 30,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "technical_roman_hinglish": {
+        "examples": 36,
+        "total_characters": 6451,
+        "total_words": 995,
+        "total_tokens": 3170,
+        "tokens_per_word": 3.185929648241206,
+        "characters_per_token": 2.0350157728706626,
+        "average_tokens_per_example": 88.05555555555556,
+        "median_tokens_per_example": 88.5,
+        "maximum_tokens_per_example": 120,
+        "round_trip_pass_count": 36,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "mixed_conversation": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 4413,
+        "tokens_per_word": 3.056094182825485,
+        "characters_per_token": 2.072966236120553,
+        "average_tokens_per_example": 91.9375,
+        "median_tokens_per_example": 90.0,
+        "maximum_tokens_per_example": 135,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 97.91666666666667,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    }
+  },
+  "groups": {
+    "existing_501": {
+      "overall_english": {
+        "examples": 200,
+        "total_characters": 24020,
+        "total_words": 3900,
+        "total_tokens": 17160,
+        "tokens_per_word": 4.4,
+        "characters_per_token": 1.3997668997668997,
+        "average_tokens_per_example": 85.8,
+        "median_tokens_per_example": 85.0,
+        "maximum_tokens_per_example": 105,
+        "round_trip_pass_count": 200,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_roman_hinglish": {
+        "examples": 94,
+        "total_characters": 15815,
+        "total_words": 2540,
+        "total_tokens": 12825,
+        "tokens_per_word": 5.049212598425197,
+        "characters_per_token": 1.2331384015594542,
+        "average_tokens_per_example": 136.43617021276594,
+        "median_tokens_per_example": 136.0,
+        "maximum_tokens_per_example": 203,
+        "round_trip_pass_count": 94,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 38.297872340425535,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_mixed_language": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 7417,
+        "tokens_per_word": 5.136426592797784,
+        "characters_per_token": 1.2333827693137387,
+        "average_tokens_per_example": 154.52083333333334,
+        "median_tokens_per_example": 153.5,
+        "maximum_tokens_per_example": 215,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 10.416666666666666,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "combined_bilingual": {
+        "examples": 342,
+        "total_characters": 48983,
+        "total_words": 7884,
+        "total_tokens": 37402,
+        "tokens_per_word": 4.744038559107052,
+        "characters_per_token": 1.3096358483503556,
+        "average_tokens_per_example": 109.3625730994152,
+        "median_tokens_per_example": 94.0,
+        "maximum_tokens_per_example": 215,
+        "round_trip_pass_count": 342,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 70.46783625730994,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_512": {
+      "overall_english": {
+        "examples": 200,
+        "total_characters": 24020,
+        "total_words": 3900,
+        "total_tokens": 15195,
+        "tokens_per_word": 3.896153846153846,
+        "characters_per_token": 1.5807831523527476,
+        "average_tokens_per_example": 75.975,
+        "median_tokens_per_example": 75.0,
+        "maximum_tokens_per_example": 93,
+        "round_trip_pass_count": 200,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_roman_hinglish": {
+        "examples": 94,
+        "total_characters": 15815,
+        "total_words": 2540,
+        "total_tokens": 9333,
+        "tokens_per_word": 3.6744094488188974,
+        "characters_per_token": 1.694524804457302,
+        "average_tokens_per_example": 99.2872340425532,
+        "median_tokens_per_example": 100.0,
+        "maximum_tokens_per_example": 150,
+        "round_trip_pass_count": 94,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 96.80851063829788,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_mixed_language": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 5362,
+        "tokens_per_word": 3.7132963988919667,
+        "characters_per_token": 1.7060798209623276,
+        "average_tokens_per_example": 111.70833333333333,
+        "median_tokens_per_example": 109.0,
+        "maximum_tokens_per_example": 158,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 83.33333333333333,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "combined_bilingual": {
+        "examples": 342,
+        "total_characters": 48983,
+        "total_words": 7884,
+        "total_tokens": 29890,
+        "tokens_per_word": 3.791222729578894,
+        "characters_per_token": 1.6387755102040817,
+        "average_tokens_per_example": 87.39766081871345,
+        "median_tokens_per_example": 80.0,
+        "maximum_tokens_per_example": 158,
+        "round_trip_pass_count": 342,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 96.78362573099415,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_768": {
+      "overall_english": {
+        "examples": 200,
+        "total_characters": 24020,
+        "total_words": 3900,
+        "total_tokens": 13700,
+        "tokens_per_word": 3.5128205128205128,
+        "characters_per_token": 1.7532846715328467,
+        "average_tokens_per_example": 68.5,
+        "median_tokens_per_example": 68.0,
+        "maximum_tokens_per_example": 86,
+        "round_trip_pass_count": 200,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_roman_hinglish": {
+        "examples": 94,
+        "total_characters": 15815,
+        "total_words": 2540,
+        "total_tokens": 8603,
+        "tokens_per_word": 3.387007874015748,
+        "characters_per_token": 1.838312216668604,
+        "average_tokens_per_example": 91.52127659574468,
+        "median_tokens_per_example": 92.0,
+        "maximum_tokens_per_example": 131,
+        "round_trip_pass_count": 94,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 97.87234042553192,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_mixed_language": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 4938,
+        "tokens_per_word": 3.419667590027701,
+        "characters_per_token": 1.85257189145403,
+        "average_tokens_per_example": 102.875,
+        "median_tokens_per_example": 103.0,
+        "maximum_tokens_per_example": 150,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 95.83333333333333,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "combined_bilingual": {
+        "examples": 342,
+        "total_characters": 48983,
+        "total_words": 7884,
+        "total_tokens": 27241,
+        "tokens_per_word": 3.4552257737189245,
+        "characters_per_token": 1.7981351639073455,
+        "average_tokens_per_example": 79.65204678362574,
+        "median_tokens_per_example": 73.0,
+        "maximum_tokens_per_example": 150,
+        "round_trip_pass_count": 342,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 98.83040935672514,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_1024": {
+      "overall_english": {
+        "examples": 200,
+        "total_characters": 24020,
+        "total_words": 3900,
+        "total_tokens": 12940,
+        "tokens_per_word": 3.317948717948718,
+        "characters_per_token": 1.8562596599690881,
+        "average_tokens_per_example": 64.7,
+        "median_tokens_per_example": 65.0,
+        "maximum_tokens_per_example": 81,
+        "round_trip_pass_count": 200,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_roman_hinglish": {
+        "examples": 94,
+        "total_characters": 15815,
+        "total_words": 2540,
+        "total_tokens": 8189,
+        "tokens_per_word": 3.224015748031496,
+        "characters_per_token": 1.9312492367810477,
+        "average_tokens_per_example": 87.11702127659575,
+        "median_tokens_per_example": 87.5,
+        "maximum_tokens_per_example": 125,
+        "round_trip_pass_count": 94,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_mixed_language": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 4719,
+        "tokens_per_word": 3.268005540166205,
+        "characters_per_token": 1.9385463021826659,
+        "average_tokens_per_example": 98.3125,
+        "median_tokens_per_example": 97.0,
+        "maximum_tokens_per_example": 143,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 95.83333333333333,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "combined_bilingual": {
+        "examples": 342,
+        "total_characters": 48983,
+        "total_words": 7884,
+        "total_tokens": 25848,
+        "tokens_per_word": 3.278538812785388,
+        "characters_per_token": 1.8950402352212936,
+        "average_tokens_per_example": 75.57894736842105,
+        "median_tokens_per_example": 69.0,
+        "maximum_tokens_per_example": 143,
+        "round_trip_pass_count": 342,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 99.41520467836257,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    },
+    "candidate_1536": {
+      "overall_english": {
+        "examples": 200,
+        "total_characters": 24020,
+        "total_words": 3900,
+        "total_tokens": 12070,
+        "tokens_per_word": 3.094871794871795,
+        "characters_per_token": 1.9900579950289976,
+        "average_tokens_per_example": 60.35,
+        "median_tokens_per_example": 60.0,
+        "maximum_tokens_per_example": 80,
+        "round_trip_pass_count": 200,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_roman_hinglish": {
+        "examples": 94,
+        "total_characters": 15815,
+        "total_words": 2540,
+        "total_tokens": 7677,
+        "tokens_per_word": 3.0224409448818896,
+        "characters_per_token": 2.060049498502019,
+        "average_tokens_per_example": 81.67021276595744,
+        "median_tokens_per_example": 80.0,
+        "maximum_tokens_per_example": 120,
+        "round_trip_pass_count": 94,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "overall_mixed_language": {
+        "examples": 48,
+        "total_characters": 9148,
+        "total_words": 1444,
+        "total_tokens": 4413,
+        "tokens_per_word": 3.056094182825485,
+        "characters_per_token": 2.072966236120553,
+        "average_tokens_per_example": 91.9375,
+        "median_tokens_per_example": 90.0,
+        "maximum_tokens_per_example": 135,
+        "round_trip_pass_count": 48,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 97.91666666666667,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "combined_bilingual": {
+        "examples": 342,
+        "total_characters": 48983,
+        "total_words": 7884,
+        "total_tokens": 24160,
+        "tokens_per_word": 3.0644342973110095,
+        "characters_per_token": 2.0274420529801325,
+        "average_tokens_per_example": 70.64327485380117,
+        "median_tokens_per_example": 65.0,
+        "maximum_tokens_per_example": 135,
+        "round_trip_pass_count": 342,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 99.70760233918129,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      }
+    }
+  },
+  "phase42_train_validation_test_compression": {
+    "existing_501": {
+      "train": {
+        "examples": 583,
+        "total_characters": 102993,
+        "total_words": 16437,
+        "total_tokens": 83514,
+        "tokens_per_word": 5.080854170469063,
+        "characters_per_token": 1.2332423306272002,
+        "average_tokens_per_example": 143.24871355060034,
+        "median_tokens_per_example": 142,
+        "maximum_tokens_per_example": 220,
+        "round_trip_pass_count": 583,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 26.92967409948542,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "val": {
+        "examples": 71,
+        "total_characters": 12680,
+        "total_words": 2032,
+        "total_tokens": 10308,
+        "tokens_per_word": 5.072834645669292,
+        "characters_per_token": 1.2301125339542103,
+        "average_tokens_per_example": 145.18309859154928,
+        "median_tokens_per_example": 144,
+        "maximum_tokens_per_example": 215,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 23.943661971830984,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "test": {
+        "examples": 71,
+        "total_characters": 12283,
+        "total_words": 1952,
+        "total_tokens": 9934,
+        "tokens_per_word": 5.089139344262295,
+        "characters_per_token": 1.2364606402254883,
+        "average_tokens_per_example": 139.91549295774647,
+        "median_tokens_per_example": 137,
+        "maximum_tokens_per_example": 187,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 33.80281690140845,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "heldout_vs_train_tpw_gap": {
+        "val": -0.008019524799771638,
+        "test": 0.008285173793232126
+      }
+    },
+    "candidate_512": {
+      "train": {
+        "examples": 583,
+        "total_characters": 102993,
+        "total_words": 16437,
+        "total_tokens": 60209,
+        "tokens_per_word": 3.663016365516822,
+        "characters_per_token": 1.7105914398179674,
+        "average_tokens_per_example": 103.27444253859348,
+        "median_tokens_per_example": 102,
+        "maximum_tokens_per_example": 156,
+        "round_trip_pass_count": 583,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 91.76672384219555,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "val": {
+        "examples": 71,
+        "total_characters": 12680,
+        "total_words": 2032,
+        "total_tokens": 7450,
+        "tokens_per_word": 3.6663385826771653,
+        "characters_per_token": 1.702013422818792,
+        "average_tokens_per_example": 104.92957746478874,
+        "median_tokens_per_example": 105,
+        "maximum_tokens_per_example": 158,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 91.54929577464789,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "test": {
+        "examples": 71,
+        "total_characters": 12283,
+        "total_words": 1952,
+        "total_tokens": 7245,
+        "tokens_per_word": 3.711577868852459,
+        "characters_per_token": 1.695376121463078,
+        "average_tokens_per_example": 102.04225352112677,
+        "median_tokens_per_example": 102,
+        "maximum_tokens_per_example": 150,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 92.95774647887323,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "heldout_vs_train_tpw_gap": {
+        "val": 0.0033222171603433104,
+        "test": 0.048561503335637024
+      }
+    },
+    "candidate_768": {
+      "train": {
+        "examples": 583,
+        "total_characters": 102993,
+        "total_words": 16437,
+        "total_tokens": 54894,
+        "tokens_per_word": 3.3396605219930646,
+        "characters_per_token": 1.8762159798885123,
+        "average_tokens_per_example": 94.15780445969125,
+        "median_tokens_per_example": 93,
+        "maximum_tokens_per_example": 143,
+        "round_trip_pass_count": 583,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 97.42710120068611,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "val": {
+        "examples": 71,
+        "total_characters": 12680,
+        "total_words": 2032,
+        "total_tokens": 6883,
+        "tokens_per_word": 3.387303149606299,
+        "characters_per_token": 1.8422199622257736,
+        "average_tokens_per_example": 96.94366197183099,
+        "median_tokens_per_example": 97,
+        "maximum_tokens_per_example": 150,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 95.77464788732394,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "test": {
+        "examples": 71,
+        "total_characters": 12283,
+        "total_words": 1952,
+        "total_tokens": 6658,
+        "tokens_per_word": 3.410860655737705,
+        "characters_per_token": 1.8448483027936318,
+        "average_tokens_per_example": 93.77464788732394,
+        "median_tokens_per_example": 94,
+        "maximum_tokens_per_example": 131,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 98.59154929577464,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "heldout_vs_train_tpw_gap": {
+        "val": 0.047642627613234456,
+        "test": 0.0712001337446404
+      }
+    },
+    "candidate_1024": {
+      "train": {
+        "examples": 583,
+        "total_characters": 102993,
+        "total_words": 16437,
+        "total_tokens": 51917,
+        "tokens_per_word": 3.158544746608262,
+        "characters_per_token": 1.9838010670878519,
+        "average_tokens_per_example": 89.05145797598628,
+        "median_tokens_per_example": 88,
+        "maximum_tokens_per_example": 137,
+        "round_trip_pass_count": 583,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 98.79931389365352,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "val": {
+        "examples": 71,
+        "total_characters": 12680,
+        "total_words": 2032,
+        "total_tokens": 6529,
+        "tokens_per_word": 3.2130905511811023,
+        "characters_per_token": 1.9421044570378312,
+        "average_tokens_per_example": 91.95774647887323,
+        "median_tokens_per_example": 92,
+        "maximum_tokens_per_example": 143,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 97.1830985915493,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "test": {
+        "examples": 71,
+        "total_characters": 12283,
+        "total_words": 1952,
+        "total_tokens": 6379,
+        "tokens_per_word": 3.2679303278688523,
+        "characters_per_token": 1.9255369180122277,
+        "average_tokens_per_example": 89.84507042253522,
+        "median_tokens_per_example": 89,
+        "maximum_tokens_per_example": 125,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "heldout_vs_train_tpw_gap": {
+        "val": 0.05454580457284042,
+        "test": 0.10938558126059039
+      }
+    },
+    "candidate_1536": {
+      "train": {
+        "examples": 583,
+        "total_characters": 102993,
+        "total_words": 16437,
+        "total_tokens": 48151,
+        "tokens_per_word": 2.9294275111029995,
+        "characters_per_token": 2.1389586924466784,
+        "average_tokens_per_example": 82.5917667238422,
+        "median_tokens_per_example": 81,
+        "maximum_tokens_per_example": 125,
+        "round_trip_pass_count": 583,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "val": {
+        "examples": 71,
+        "total_characters": 12680,
+        "total_words": 2032,
+        "total_tokens": 6124,
+        "tokens_per_word": 3.013779527559055,
+        "characters_per_token": 2.070542129327237,
+        "average_tokens_per_example": 86.25352112676056,
+        "median_tokens_per_example": 86,
+        "maximum_tokens_per_example": 135,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 98.59154929577464,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "test": {
+        "examples": 71,
+        "total_characters": 12283,
+        "total_words": 1952,
+        "total_tokens": 5966,
+        "tokens_per_word": 3.0563524590163933,
+        "characters_per_token": 2.058833389205498,
+        "average_tokens_per_example": 84.02816901408451,
+        "median_tokens_per_example": 82,
+        "maximum_tokens_per_example": 120,
+        "round_trip_pass_count": 71,
+        "unknown_token_count": 0,
+        "context_fit_percent": {
+          "128": 100.0,
+          "256": 100.0,
+          "512": 100.0,
+          "1024": 100.0
+        }
+      },
+      "heldout_vs_train_tpw_gap": {
+        "val": 0.08435201645605561,
+        "test": 0.12692494791339382
+      }
+    }
+  }
+}

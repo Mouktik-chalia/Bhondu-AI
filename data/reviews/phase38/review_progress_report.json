@@ -1,0 +1,29 @@
+{
+  "schema_version": 38,
+  "generated_at": "2026-12-24T06:34:58.712012+00:00",
+  "hinglish_review": {
+    "total_records": 999,
+    "status_counts": {
+      "PENDING_HUMAN_REVIEW": 999
+    },
+    "decision_counts": {
+      "NEEDS_REVIEW": 999
+    },
+    "invalid_records": 0,
+    "approved_records": 0,
+    "approved_word_count": 0,
+    "total_pending_word_count": 28361
+  },
+  "gutenberg_legal_review": {
+    "total_books": 23,
+    "status_counts": {
+      "PENDING_LEGAL_REVIEW": 23
+    },
+    "invalid_records": 0,
+    "approved_books": 0,
+    "approved_word_count": 0,
+    "total_pending_word_count": 2253611
+  },
+  "total_approved_word_count": 0,
+  "approved_for_commercial_training": false
+}

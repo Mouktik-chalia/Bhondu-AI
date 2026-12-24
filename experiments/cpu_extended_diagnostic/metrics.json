@@ -1,0 +1,174 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "torch": "2.16.0+cpu",
+  "device": "cpu",
+  "seed": 42,
+  "config": {
+    "project_name": "bhondu-ai-cpu-debug",
+    "seed": 42,
+    "device": "cpu",
+    "paths": {
+      "raw_data_dir": "data/raw",
+      "processed_data_dir": "data/processed",
+      "tokenizer_dir": "data/tokenizer",
+      "checkpoint_dir": "checkpoints",
+      "log_dir": "logs"
+    },
+    "tokenizer": {
+      "type": "bpe",
+      "vocab_size": 501,
+      "min_frequency": 2,
+      "special_tokens": [
+        "<|pad|>",
+        "<|unk|>",
+        "<|bos|>",
+        "<|eos|>"
+      ]
+    },
+    "data": {
+      "train_split": 0.8,
+      "val_split": 0.1,
+      "test_split": 0.1,
+      "block_size": 64,
+      "num_workers": 0
+    },
+    "model": {
+      "vocab_size": 501,
+      "context_length": 64,
+      "n_layers": 2,
+      "n_heads": 2,
+      "d_model": 64,
+      "dropout": 0.1,
+      "bias": false,
+      "use_weight_tying": true
+    },
+    "training": {
+      "batch_size": 2,
+      "grad_accum_steps": 1,
+      "max_steps": 120,
+      "learning_rate": 0.0003,
+      "min_learning_rate": 3e-05,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "grad_clip": 1.0,
+      "warmup_steps": 2,
+      "lr_schedule": "cosine",
+      "precision": "fp32",
+      "eval_interval": 20,
+      "eval_steps": 5,
+      "checkpoint_interval": 60,
+      "log_interval": 10
+    },
+    "generation": {
+      "max_new_tokens": 128,
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.95
+    }
+  },
+  "tokenizer_vocab_size": 501,
+  "special_token_ids": {
+    "pad": 256,
+    "unk": 257,
+    "bos": 258,
+    "eos": 259
+  },
+  "model_parameters": 134784,
+  "train_records": 583,
+  "validation_records": 71,
+  "train_tokens": 84097,
+  "validation_tokens": 10379,
+  "train_validation_overlap": 0,
+  "steps_completed": 120,
+  "initial_train_loss": 6.243325233459473,
+  "initial_validation_loss": 5.568455219268799,
+  "final_train_loss": 4.707334518432617,
+  "final_validation_loss": 4.581287097930908,
+  "train_validation_gap": -0.1260474205017088,
+  "initial_perplexity": 262.02900906886515,
+  "final_perplexity": 97.63998558893746,
+  "losses_finite": true,
+  "runtime_seconds": 0.7718185999983689,
+  "tokens_per_second": 29851.5739320725,
+  "intermediate_checkpoint": "experiments\\cpu_extended_diagnostic\\checkpoints\\checkpoint_step_60.pt",
+  "final_checkpoint": "experiments\\cpu_extended_diagnostic\\checkpoints\\checkpoint_step_120.pt",
+  "checkpoint_size_bytes": 1652697,
+  "resume_metadata": {
+    "format_version": 1,
+    "step": 60,
+    "epoch": 0,
+    "config": {
+      "project_name": "bhondu-ai-cpu-debug",
+      "seed": 42,
+      "device": "cpu",
+      "paths": {
+        "raw_data_dir": "data/raw",
+        "processed_data_dir": "data/processed",
+        "tokenizer_dir": "data/tokenizer",
+        "checkpoint_dir": "checkpoints",
+        "log_dir": "logs"
+      },
+      "tokenizer": {
+        "type": "bpe",
+        "vocab_size": 501,
+        "min_frequency": 2,
+        "special_tokens": [
+          "<|pad|>",
+          "<|unk|>",
+          "<|bos|>",
+          "<|eos|>"
+        ]
+      },
+      "data": {
+        "train_split": 0.8,
+        "val_split": 0.1,
+        "test_split": 0.1,
+        "block_size": 64,
+        "num_workers": 0
+      },
+      "model": {
+        "vocab_size": 501,
+        "context_length": 64,
+        "n_layers": 2,
+        "n_heads": 2,
+        "d_model": 64,
+        "dropout": 0.1,
+        "bias": false,
+        "use_weight_tying": true
+      },
+      "training": {
+        "batch_size": 2,
+        "grad_accum_steps": 1,
+        "max_steps": 120,
+        "learning_rate": 0.0003,
+        "min_learning_rate": 3e-05,
+        "weight_decay": 0.1,
+        "beta1": 0.9,
+        "beta2": 0.95,
+        "grad_clip": 1.0,
+        "warmup_steps": 2,
+        "lr_schedule": "cosine",
+        "precision": "fp32",
+        "eval_interval": 20,
+        "eval_steps": 5,
+        "checkpoint_interval": 60,
+        "log_interval": 10
+      },
+      "generation": {
+        "max_new_tokens": 128,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.95
+      }
+    },
+    "extra_metadata": {
+      "total_tokens_seen": 7680,
+      "precision": "fp32",
+      "device": "cpu",
+      "last_train_loss": 4.903250694274902
+    },
+    "rng_state_restored": true
+  },
+  "provenance": "Phase 42 approved train/validation records are synthetic-origin, human-reviewed, and not human-authored."
+}

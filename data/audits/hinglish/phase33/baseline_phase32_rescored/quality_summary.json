@@ -1,0 +1,247 @@
+{
+  "schema_version": 3,
+  "honesty_note": "Automated heuristics only; do NOT prove human-level naturalness.",
+  "total_records": 5500,
+  "empty_records": 0,
+  "malformed_records": 0,
+  "exact_duplicate_rows": 0,
+  "normalized_duplicate_rows": 0,
+  "near_duplicate_rows_jaccard_075": 4912,
+  "near_duplicate_threshold": 0.55,
+  "repeated_12word_prefix_rows": 0,
+  "total_words": 254573,
+  "unique_vocabulary_words": 1147,
+  "type_token_ratio": 0.00451,
+  "avg_sentence_words": 14.43,
+  "sentence_words_range": [
+    1,
+    28
+  ],
+  "avg_hinglish_marker_ratio": 0.3129,
+  "devanagari_contaminated_rows": 0,
+  "non_ascii_rows": 2401,
+  "roman_script_compliant_pct": 100.0,
+  "pii_pattern_rows": 0,
+  "avg_heuristic_quality_score": 0.0,
+  "top_repeated_openings": [
+    {
+      "prefix": "agar time sirf 15 minutes ho",
+      "count": 200
+    },
+    {
+      "prefix": "tera favorite movie genre kaunsa hai",
+      "count": 15
+    },
+    {
+      "prefix": "mujhe lag raha hai time bohot",
+      "count": 15
+    },
+    {
+      "prefix": "aaj mood thoda off lag raha",
+      "count": 15
+    },
+    {
+      "prefix": "dinner mein kya plan hai aaj",
+      "count": 15
+    },
+    {
+      "prefix": "this concept samajhna kaafi easy hai",
+      "count": 15
+    },
+    {
+      "prefix": "aaj se follow karne ke liye",
+      "count": 10
+    },
+    {
+      "prefix": "real life example ke saath weekend",
+      "count": 4
+    },
+    {
+      "prefix": "friends ko explain karna hai weekend",
+      "count": 4
+    },
+    {
+      "prefix": "friends ko explain karna hai budget",
+      "count": 3
+    }
+  ],
+  "top_repeated_endings": [
+    {
+      "suffix": "quality turant upar chali jaati hai",
+      "count": 500
+    },
+    {
+      "suffix": "tension wahin khatam ho jaati hai",
+      "count": 473
+    },
+    {
+      "suffix": "hamesha long term jeet ti hai",
+      "count": 467
+    },
+    {
+      "suffix": "ek line mein seekh likh lena",
+      "count": 461
+    },
+    {
+      "suffix": "raha hai usse trim kar de",
+      "count": 459
+    },
+    {
+      "suffix": "aur apna progress note karta reh",
+      "count": 458
+    },
+    {
+      "suffix": "plans se zyada kaam karti hai",
+      "count": 456
+    },
+    {
+      "suffix": "aur agli baar slightly improve kar",
+      "count": 453
+    },
+    {
+      "suffix": "ya experiment karke confirm kar le",
+      "count": 451
+    },
+    {
+      "suffix": "aaram se add ho sakti hai",
+      "count": 422
+    }
+  ],
+  "top_repeated_assistant_endings": [
+    {
+      "suffix": "long term jeet ti hai",
+      "count": 525
+    },
+    {
+      "suffix": "wahin khatam ho jaati hai",
+      "count": 519
+    },
+    {
+      "suffix": "hai usse trim kar de",
+      "count": 509
+    },
+    {
+      "suffix": "line mein seekh likh lena",
+      "count": 505
+    },
+    {
+      "suffix": "apna progress note karta reh",
+      "count": 505
+    },
+    {
+      "suffix": "experiment karke confirm kar le",
+      "count": 505
+    },
+    {
+      "suffix": "se zyada kaam karti hai",
+      "count": 502
+    },
+    {
+      "suffix": "agli baar slightly improve kar",
+      "count": 498
+    },
+    {
+      "suffix": "se add ho sakti hai",
+      "count": 474
+    },
+    {
+      "suffix": "agle turn pe focus rakh",
+      "count": 458
+    }
+  ],
+  "top_repeated_skeletons": [
+    {
+      "skeleton": "<W> <W> <W> <W> <W> <W> kar <W> <W> ek",
+      "count": 376
+    },
+    {
+      "skeleton": "<W> ke liye <W> <W> ka <W> <W> <W> on",
+      "count": 374
+    },
+    {
+      "skeleton": "<W> <W> <W> <W> mein <W> <W> <W> hai roz",
+      "count": 372
+    },
+    {
+      "skeleton": "ek <W> <W> le <W> <W> <W> <W> <W> <W>",
+      "count": 370
+    },
+    {
+      "skeleton": "<W> <W> <W> hai ki <W> <W> mein <W> <W>",
+      "count": 368
+    },
+    {
+      "skeleton": "<W> <W> hai <W> <W> tab <W> <W> hai jab",
+      "count": 362
+    },
+    {
+      "skeleton": "dekh <W> <W> ke liye <W> <W> <W> hai <W>",
+      "count": 351
+    },
+    {
+      "skeleton": "<W> <W> <W> mein <W> <W> <W> ka koi <W>",
+      "count": 341
+    },
+    {
+      "skeleton": "bhai <W> <W> ko <W> mat kar <W> <W> <W>",
+      "count": 337
+    },
+    {
+      "skeleton": "agar <W> <W> ho toh <W> <W> ka 80 20",
+      "count": 330
+    }
+  ],
+  "review_sample_size": 100,
+  "objective_metrics": {
+    "total_records": 5500,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exact_duplicate_rows": 0,
+    "normalized_duplicate_rows": 0,
+    "near_duplicate_rows": 4912,
+    "repeated_12word_prefix_rows": 0,
+    "repeated_opening_rows": 350,
+    "repeated_ending_rows": 5424,
+    "repeated_assistant_opening_rows": 4161,
+    "repeated_assistant_ending_rows": 5425,
+    "repeated_skeleton_rows": 5187,
+    "excessive_skeleton_rows": 3915,
+    "repeated_multiturn_structure_rows": 156,
+    "max_opening_repeat": 200,
+    "max_ending_repeat": 500,
+    "max_assistant_ending_repeat": 525,
+    "unique_vocabulary_words": 1147,
+    "total_words": 254573,
+    "type_token_ratio": 0.00451,
+    "unique_trigram_ratio": 0.09684,
+    "unique_skeleton_ratio": 0.05691,
+    "devanagari_contaminated_rows": 0,
+    "pii_pattern_rows": 0,
+    "artificial_marker_rows": 0,
+    "incoherent_turn_rows": 0,
+    "accepted_rows": 588,
+    "rejected_rows": 4912
+  },
+  "component_scores": {
+    "structural_diversity_score": 9.49,
+    "vocabulary_diversity_score": 2.25,
+    "opening_ending_diversity_score": 0.0,
+    "script_compliance_score": 100.0,
+    "readability_score": 92.71,
+    "code_switching_naturalness_score": 81.65,
+    "conversation_coherence_score": 100.0
+  },
+  "penalties": {
+    "template_reuse_penalty": 35.0,
+    "repetition_penalty": 35.0,
+    "near_duplicate_penalty": 40.0,
+    "artificial_marker_penalty": 0.0
+  },
+  "subjective_estimates": {
+    "code_switching_naturalness_score": 81.65,
+    "conversation_coherence_score": 100.0,
+    "overall_quality_score": 0.0,
+    "disclaimer": "Heuristic estimates only. Manual human review is required before claiming naturalness or approving data for training."
+  },
+  "overall_quality_score": 0.0
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bhondu first-party corpus record",
+  "type": "object",
+  "required": ["record_id", "content", "language", "author", "authorship", "created_at", "provenance", "consent", "rights", "review", "quality", "duplicate"],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "content": {"oneOf": [{"type": "string", "minLength": 1}, {"type": "array"}]},
+    "language": {"enum": ["english", "roman_hinglish", "mixed"]},
+    "author": {"type": "object", "required": ["contributor_id"]},
+    "authorship": {"type": "object", "required": ["original_author", "third_party_material"]},
+    "created_at": {"type": "string"}, "provenance": {"type": "object"},
+    "consent": {"type": "object", "required": ["reference"]},
+    "rights": {"type": "object", "required": ["commercial_training", "verified"]},
+    "review": {"type": "object", "required": ["status"]},
+    "quality": {"type": "object"}, "duplicate": {"type": "object"}
+  }
+}

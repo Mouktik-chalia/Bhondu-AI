@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "method": "source/document-level split; cleared corpus is empty until a source receives APPROVED status",
+  "train_documents": 0,
+  "validation_documents": 0,
+  "test_documents": 0,
+  "overlap_checks": {
+    "exact": 0,
+    "normalized": 0,
+    "near_duplicate": "not applicable; no cleared documents"
+  }
+}

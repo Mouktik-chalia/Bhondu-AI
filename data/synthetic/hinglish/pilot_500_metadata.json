@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "total_records": 500,
+  "seed": 42,
+  "origin": "synthetic",
+  "is_human_written": false,
+  "generation_method": "deterministic_template_composer_v1",
+  "approval_status": "pending_review",
+  "category_counts": {
+    "everyday_conversations": 150,
+    "simple_explanations": 100,
+    "questions_and_answers": 100,
+    "indian_everyday_contexts": 75,
+    "technical_educational": 75
+  },
+  "output_file": "data\\synthetic\\hinglish\\pilot_500.jsonl"
+}

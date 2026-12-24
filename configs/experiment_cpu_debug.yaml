@@ -1,0 +1,7 @@
+project_name: bhondu-ai-cpu-debug
+seed: 42
+device: cpu
+tokenizer: {vocab_size: 501, min_frequency: 2}
+data: {block_size: 64, num_workers: 0}
+model: {vocab_size: 501, context_length: 64, n_layers: 2, n_heads: 2, d_model: 64, dropout: 0.1, bias: false, use_weight_tying: true}
+training: {batch_size: 2, grad_accum_steps: 1, max_steps: 20, learning_rate: 0.0003, warmup_steps: 2, eval_interval: 10, eval_steps: 2, checkpoint_interval: 20, log_interval: 1, precision: fp32}

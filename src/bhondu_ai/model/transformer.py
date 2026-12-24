@@ -43,7 +43,7 @@ class CausalSelfAttention(nn.Module):
             persistent=False,
         )
 
-    def forward(self, x: torch.Tensor) -> torch.Tensor:
+    def forward(self, x: torch.Tensor, attention_mask: torch.Tensor | None = None) -> torch.Tensor:
         batch_size, seq_len, embed_dim = x.shape
 
         qkv = self.qkv_proj(x)
@@ -57,6 +57,9 @@ class CausalSelfAttention(nn.Module):
         scores = (q @ k.transpose(-2, -1)) * scale
         causal_slice = self.causal_mask[:, :, :seq_len, :seq_len]
         scores = scores.masked_fill(causal_slice == 0, float("-inf"))
+        if attention_mask is not None:
+            key_mask = attention_mask.to(dtype=torch.bool).view(batch_size, 1, 1, seq_len)
+            scores = scores.masked_fill(~key_mask, float("-inf"))
 
         weights = F.softmax(scores, dim=-1)
         weights = self.attn_dropout(weights)
@@ -94,8 +97,8 @@ class DecoderBlock(nn.Module):
         self.norm2 = nn.LayerNorm(config.d_model, bias=config.bias)
         self.ffn = FeedForward(config)
 
-    def forward(self, x: torch.Tensor) -> torch.Tensor:
-        x = x + self.attn(self.norm1(x))
+    def forward(self, x: torch.Tensor, attention_mask: torch.Tensor | None = None) -> torch.Tensor:
+        x = x + self.attn(self.norm1(x), attention_mask=attention_mask)
         x = x + self.ffn(self.norm2(x))
         return x
 
@@ -150,6 +153,8 @@ class BhonduTransformerLM(nn.Module):
         self,
         input_ids: torch.Tensor,
         targets: torch.Tensor | None = None,
+        attention_mask: torch.Tensor | None = None,
+        pad_token_id: int | None = None,
     ) -> tuple[torch.Tensor, torch.Tensor | None]:
         """Run a forward pass.
 
@@ -164,6 +169,12 @@ class BhonduTransformerLM(nn.Module):
             tensor when ``targets`` is provided, otherwise ``None``.
         """
         batch_size, seq_len = input_ids.shape
+        if input_ids.ndim != 2 or input_ids.dtype != torch.long:
+            raise ValueError("input_ids must be a rank-2 torch.long tensor.")
+        if attention_mask is not None and (
+            attention_mask.shape != input_ids.shape or attention_mask.device != input_ids.device
+        ):
+            raise ValueError("attention_mask must match input_ids shape and device.")
         if seq_len > self.config.context_length:
             raise ValueError(
                 f"Sequence length ({seq_len}) exceeds model context_length "
@@ -175,7 +186,7 @@ class BhonduTransformerLM(nn.Module):
         x = self.embed_dropout(x)
 
         for block in self.blocks:
-            x = block(x)
+            x = block(x, attention_mask=attention_mask)
 
         x = self.final_norm(x)
         logits = self.lm_head(x)
@@ -187,9 +198,11 @@ class BhonduTransformerLM(nn.Module):
                     f"targets shape {tuple(targets.shape)} must match "
                     f"input_ids shape {tuple(input_ids.shape)}."
                 )
+            ignore_index = pad_token_id if pad_token_id is not None else -100
             loss = F.cross_entropy(
                 logits.view(batch_size * seq_len, self.config.vocab_size),
                 targets.view(batch_size * seq_len),
+                ignore_index=ignore_index,
             )
 
         return logits, loss

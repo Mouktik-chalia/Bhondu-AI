@@ -1,0 +1,12 @@
+{
+  "evaluation_results_source": "experiments/evaluation/results/checkpoint_generation_results.json",
+  "checkpoints": ["checkpoint_step_60.pt", "checkpoint_step_120.pt"],
+  "results": 48,
+  "language_distribution": {"english": 20, "roman_hinglish": 16, "mixed": 12},
+  "reference_answers_passed_to_model": false,
+  "invalid_token_ids": 0,
+  "valid_token_ids": true,
+  "decoding_errors": 0,
+  "historical_repetition_ratio": {"value": 24.0, "interpretation": "unbounded duplication factor; one unique token across 24 generated tokens"},
+  "capability_claim": "none"
+}

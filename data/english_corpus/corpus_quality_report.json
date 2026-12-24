@@ -1,0 +1,9 @@
+{
+  "documents_ingested": 0,
+  "words_ingested": 0,
+  "characters_ingested": 0,
+  "rejected_or_quarantined_documents": 1900,
+  "rejection_statistics": {},
+  "quarantine_reason": "legal_status_not_approved",
+  "boilerplate_and_language_filter": "Implemented as a gate in the ingestion design; no unapproved records were promoted."
+}

@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-24",
+  "candidates": {
+    "openassistant_oasst1": {
+      "status": "REQUIRES_QUALIFIED_LEGAL_REVIEW",
+      "sources": [
+        {"url":"https://huggingface.co/datasets/OpenAssistant/oasst1","institution":"OpenAssistant/LAION dataset card","claim":"Dataset card labels the dataset apache-2.0 and describes 161,443 human-generated, human-annotated messages from 13,500+ volunteers collected through 2023-04-12.","retrieval":"2026-12-24","confidence":"primary"},
+        {"url":"https://huggingface.co/datasets/OpenAssistant/oasst1/tree/main/LICENSE","institution":"Hugging Face dataset repository","claim":"Repository contains a LICENSE file and dataset card displays apache-2.0.","retrieval":"2026-12-24","confidence":"primary"},
+        {"url":"https://github.com/LAION-AI/Open-Assistant/blob/main/docs/docs/faq.md","institution":"OpenAssistant project FAQ","claim":"Project FAQ says OpenAssistant data is released under Apache-2.0 and allows a wide range of uses including commercial use.","retrieval":"2026-12-24","confidence":"primary"},
+        {"url":"https://github.com/LAION-AI/Open-Assistant/blob/main/data/datasets/README.md","institution":"OpenAssistant data documentation","claim":"Project data documentation requires UTF-8, permissive licensing and no private individual personal information for contributed datasets.","retrieval":"2026-12-24","confidence":"primary"}
+      ],
+      "unresolved": ["Whether Apache-2.0 was granted by every contributor for every message rather than only repository artifacts", "Whether user messages contain third-party copyrighted text", "Whether personal or sensitive information remains despite project guidance", "Whether redistribution of a processed subset has additional notice or privacy obligations", "Moderation and safety filtering scope"]
+    },
+    "databricks_dolly_15k": {
+      "status": "REQUIRES_QUALIFIED_LEGAL_REVIEW",
+      "sources": [
+        {"url":"https://huggingface.co/datasets/databricks/databricks-dolly-15k","institution":"Databricks dataset card","claim":"Dataset card identifies CC BY-SA 3.0, says the dataset may be used, modified and extended for academic or commercial applications, and identifies employee-generated instruction records.","retrieval":"2026-12-24","confidence":"primary"},
+        {"url":"https://creativecommons.org/licenses/by-sa/3.0/legalcode","institution":"Creative Commons","claim":"CC BY-SA 3.0 grants sharing and adaptation rights subject to attribution and ShareAlike conditions.","retrieval":"2026-12-24","confidence":"primary"},
+        {"url":"https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm","institution":"Databricks","claim":"Publisher states commercial use is permitted under CC BY-SA 3.0 and describes the corpus as employee-authored; the statement does not resolve model-weight obligations.","retrieval":"2026-12-24","confidence":"primary"},
+        {"url":"https://huggingface.co/datasets/databricks/databricks-dolly-15k/blob/main/README.md","institution":"Databricks dataset card","claim":"Card notes some categories contain material from Wikipedia licensed under CC BY-SA 3.0 and states the dataset is subject to CC BY-SA 3.0.","retrieval":"2026-12-24","confidence":"primary"}
+      ],
+      "unresolved": ["Whether every record and embedded source is covered by the stated license", "How ShareAlike applies to transformed datasets and model weights", "Whether commercial API service and weight distribution trigger different obligations", "Attribution and notice format for a deployed system", "Third-party content and privacy review"]
+    }
+  }
+}

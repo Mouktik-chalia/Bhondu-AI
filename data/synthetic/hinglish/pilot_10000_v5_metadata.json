@@ -1,0 +1,14 @@
+{
+  "schema_version": 5,
+  "dataset_file": "data/synthetic/hinglish/pilot_10000_v5.jsonl",
+  "dataset_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "batch_files_assembled": 0,
+  "total_records": 0,
+  "skipped_exact_duplicates": 0,
+  "category_counts": {},
+  "origin": "synthetic",
+  "is_human_written": false,
+  "assembled_at": "2026-12-24T06:20:31.464120+00:00",
+  "approval_status": "pending_review",
+  "approved_for_commercial_training": false
+}

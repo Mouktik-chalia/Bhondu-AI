@@ -1,0 +1,8 @@
+{
+  "status": "blocked",
+  "reason": "No eligible rights-cleared existing training data is available. data/first_party_corpus/approved contains no records, and unresolved or synthetic-origin data cannot be bypassed.",
+  "training_started": false,
+  "post_training_checkpoint": null,
+  "improvement_demonstrated": false,
+  "test_split_used_for_training": false
+}

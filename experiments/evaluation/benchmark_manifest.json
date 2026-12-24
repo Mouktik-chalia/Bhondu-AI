@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "dataset_version": "1.0.0",
+  "inputs_sha256": "1e35fa28abafbe15673c94f34a55b3432f41034b6ea6b379d0e770e22077f2d5",
+  "references_sha256": "bc5b2b8beaf34b61b15f4a691f3f26833ea3abf12785a954ad5699a5af4aaca2",
+  "item_count": 24,
+  "category_distribution": {
+    "comprehension": 3,
+    "context_qa": 3,
+    "grammar": 2,
+    "instruction_following": 4,
+    "multi_turn": 2,
+    "reasoning": 2,
+    "safety_refusal": 2,
+    "summarization": 3,
+    "unknown_answer": 3
+  },
+  "language_distribution": {
+    "english": 10,
+    "mixed": 6,
+    "roman_hinglish": 8
+  },
+  "phase42_overlap_count": 0,
+  "authorship_note": "Original project evaluation items; not copied from benchmark datasets; not claimed to be human-authored.",
+  "training_eligible": false
+}

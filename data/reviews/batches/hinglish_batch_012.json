@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinglish_batch_012",
+  "created_at": "2026-12-24T07:17:32.918759+00:00",
+  "batch_size_requested": 100,
+  "record_count": 100,
+  "category_filter": null,
+  "search_filter": null,
+  "markdown_file": "data\\reviews\\batches\\hinglish_batch_012.md",
+  "manifest_file": "data\\reviews\\batches\\hinglish_batch_012.json",
+  "records": [
+    {
+      "record_id": "hg_v3_college_student_100",
+      "category": "college_student",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_001",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_002",
+      "category": "tech_programming",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 251
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_003",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 206
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_004",
+      "category": "tech_programming",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_005",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_006",
+      "category": "tech_programming",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 149
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_007",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_008",
+      "category": "tech_programming",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_009",
+      "category": "tech_programming",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_010",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 180
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_011",
+      "category": "tech_programming",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 157
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_012",
+      "category": "tech_programming",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 238
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_013",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_014",
+      "category": "tech_programming",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 197
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_015",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_016",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_017",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 199
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_018",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_019",
+      "category": "tech_programming",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 196
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_020",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 205
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_021",
+      "category": "tech_programming",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 156
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_022",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 190
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_023",
+      "category": "tech_programming",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 223
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_024",
+      "category": "tech_programming",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_025",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_026",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 206
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_027",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_028",
+      "category": "tech_programming",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 208
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_029",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_030",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 164
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_031",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_032",
+      "category": "tech_programming",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 163
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_033",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_034",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_035",
+      "category": "tech_programming",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 160
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_036",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 151
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_037",
+      "category": "tech_programming",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_038",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_039",
+      "category": "tech_programming",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 204
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_040",
+      "category": "tech_programming",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_041",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_042",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 213
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_043",
+      "category": "tech_programming",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 232
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_044",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 207
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_045",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_046",
+      "category": "tech_programming",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 231
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_047",
+      "category": "tech_programming",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 223
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_048",
+      "category": "tech_programming",
+      "word_count": 21,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 142
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_049",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_050",
+      "category": "tech_programming",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 192
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_051",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_052",
+      "category": "tech_programming",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 147
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_053",
+      "category": "tech_programming",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_054",
+      "category": "tech_programming",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_055",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_056",
+      "category": "tech_programming",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_057",
+      "category": "tech_programming",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 165
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_058",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 181
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_059",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 158
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_060",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_061",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 182
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_062",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 197
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_063",
+      "category": "tech_programming",
+      "word_count": 22,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 139
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_064",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 170
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_065",
+      "category": "tech_programming",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 147
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_066",
+      "category": "tech_programming",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 152
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_067",
+      "category": "tech_programming",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_068",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_069",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_070",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 176
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_071",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 174
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_072",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_073",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_074",
+      "category": "tech_programming",
+      "word_count": 29,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_075",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_076",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_077",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 206
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_078",
+      "category": "tech_programming",
+      "word_count": 23,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 162
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_079",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 160
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_080",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 183
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_081",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_082",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_083",
+      "category": "tech_programming",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 204
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_084",
+      "category": "tech_programming",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 166
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_085",
+      "category": "tech_programming",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_086",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 168
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_087",
+      "category": "tech_programming",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 189
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_088",
+      "category": "tech_programming",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_089",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_090",
+      "category": "tech_programming",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 191
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_091",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 187
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_092",
+      "category": "tech_programming",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 208
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_093",
+      "category": "tech_programming",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 185
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_094",
+      "category": "tech_programming",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 188
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_095",
+      "category": "tech_programming",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 173
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_096",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 167
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_097",
+      "category": "tech_programming",
+      "word_count": 25,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 157
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_098",
+      "category": "tech_programming",
+      "word_count": 24,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_tech_programming_099",
+      "category": "tech_programming",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 161
+      }
+    }
+  ]
+}

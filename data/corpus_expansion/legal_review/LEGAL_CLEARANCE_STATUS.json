@@ -1,0 +1,4 @@
+{
+  "openassistant_oasst1": {"status":"REQUIRES_QUALIFIED_LEGAL_REVIEW","commercially_cleared":false,"downloaded":false,"ingested":false},
+  "databricks_dolly_15k": {"status":"REQUIRES_QUALIFIED_LEGAL_REVIEW","commercially_cleared":false,"downloaded":false,"ingested":false}
+}

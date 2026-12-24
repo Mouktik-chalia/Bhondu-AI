@@ -1,0 +1,14 @@
+{
+  "min_chars": 200,
+  "min_words": 30,
+  "max_repeated_line_count": 3,
+  "base64_min_run": 64,
+  "reject_mid_sentence_truncation": true,
+  "reject_broken_year_citation": true,
+  "reject_broken_latex": true,
+  "reject_html_clutter": true,
+  "reject_garbled_multilingual": true,
+  "reject_excessive_boilerplate": true,
+  "html_tag_threshold": 3,
+  "template_prefix_words": 12
+}

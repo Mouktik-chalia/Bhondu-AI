@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "dataset_file": "data/synthetic/hinglish/pilot_1000_v3.jsonl",
+  "dataset_sha256": "abf18b7959c07ac1eef8d56ef0c81fee0f183448c2922e9c9d367bb84146bf04",
+  "total_records": 1000,
+  "unique_exact_texts": 1000,
+  "total_words": 28402,
+  "category_counts": {
+    "casual_daily": 100,
+    "friend_to_friend": 100,
+    "qa_detailed": 100,
+    "explanations_teaching": 100,
+    "college_student": 100,
+    "tech_programming": 100,
+    "shopping_money": 100,
+    "problem_solving": 100,
+    "multi_turn": 100,
+    "code_switching": 100
+  },
+  "turn_counts": {
+    "1": 900,
+    "2": 100
+  },
+  "origin": "synthetic",
+  "is_human_written": false,
+  "generation_method": "model_assisted_authoring_v3",
+  "honesty_note": "All records are AI-generated synthetic data authored for Bhondu AI Phase 33. They are NOT human-written conversations and are NOT approved for commercial training.",
+  "seed": 42,
+  "created_at": "2026-12-24T06:11:51.501833+00:00",
+  "approval_status": "pending_review",
+  "approved_for_commercial_training": false
+}

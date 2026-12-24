@@ -1,0 +1,37 @@
+{
+  "schema_version": 39,
+  "generated_at": "2026-12-24T06:36:45.164492+00:00",
+  "gutenberg_id": 236,
+  "pool": "expansion",
+  "title": "The Jungle Book",
+  "author": "Rudyard Kipling",
+  "author_death_year": 1936,
+  "original_publication_year": 1894,
+  "translation_status": "original_english_work_verify_edition",
+  "edition_info": "Original English story collection; check illustration captions.",
+  "source_url": "https://www.gutenberg.org/ebooks/236.txt.utf-8",
+  "sha256": "571353c4c69d127020fb16cd6a566f1d80101bc0fc3cf2b0c2ea5678bf4c769f",
+  "cleaned_word_count": 52347,
+  "cleaning_audit": {
+    "validation_found": true,
+    "overall_passed": null,
+    "word_retention_pct": null,
+    "boilerplate_removed": null
+  },
+  "india_copyright_checklist": [
+    "Confirm author death year + 60 years elapsed under Indian Copyright Act 1957.",
+    "Confirm no separate translator/editor copyright subsists in this edition.",
+    "Confirm Project Gutenberg trademarks/headers removed from training copy.",
+    "Confirm no jurisdiction-specific commercial AI training restriction applies."
+  ],
+  "missing_evidence": [
+    "Formal confirmation of public-domain status in India (not just US).",
+    "Verification that no modern copyrighted introduction, notes, or illustrations remain in the acquired edition."
+  ],
+  "approval_status": "PENDING_LEGAL_REVIEW",
+  "final_legal_decision": "PENDING",
+  "approved_for_commercial_training": false,
+  "reviewer_id": "",
+  "decision_date": "",
+  "decision_reason": ""
+}

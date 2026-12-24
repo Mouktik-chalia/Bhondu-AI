@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-12-24T08:48:53.583583+00:00",
+  "downloads_performed": [],
+  "quarantined_sources": [
+    "databricks_dolly_15k",
+    "openassistant_oasst1",
+    "common_pile_v01",
+    "wikimedia_enwiki",
+    "openstax_textbooks"
+  ],
+  "rights_gate": "Only APPROVED_CC0 and APPROVED_CC_BY_4 may be acquired; none of the English candidates qualifies in this run."
+}

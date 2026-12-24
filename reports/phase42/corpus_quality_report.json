@@ -1,0 +1,131 @@
+{
+  "total_approved_records": 725,
+  "total_approved_words": 20421,
+  "synthetic_origin_disclosure": "All approved records originate from synthetic generation (origin='synthetic') and were human-reviewed; they are NOT human-authored conversations.",
+  "gutenberg_excluded": true,
+  "language_distribution": {
+    "record_counts": {
+      "roman_hinglish": 660,
+      "mixed": 60,
+      "english": 5
+    },
+    "word_counts": {
+      "roman_hinglish": 18733,
+      "mixed": 1562,
+      "english": 126
+    },
+    "word_percentages": {
+      "roman_hinglish": 91.73,
+      "mixed": 7.65,
+      "english": 0.62
+    }
+  },
+  "category_balance": {
+    "casual_daily": 63,
+    "college_student": 81,
+    "explanations_teaching": 72,
+    "friend_to_friend": 81,
+    "multi_turn": 77,
+    "problem_solving": 91,
+    "qa_detailed": 84,
+    "shopping_money": 83,
+    "tech_programming": 93
+  },
+  "vocabulary_diversity": {
+    "total_alpha_tokens": 20453,
+    "unique_alpha_types": 4471,
+    "type_token_ratio": 0.2186
+  },
+  "length_statistics": {
+    "conversation_words": {
+      "min": 15,
+      "p50": 27.0,
+      "mean": 28.17,
+      "p90": 34.0,
+      "max": 44
+    },
+    "conversation_chars": {
+      "min": 106,
+      "p50": 176.0,
+      "mean": 176.49,
+      "p90": 215.0,
+      "max": 271
+    },
+    "user_mean_words": 8.5,
+    "assistant_mean_words": 17.67
+  },
+  "average_rubric_scores": {
+    "natural_hinglish": 4.99,
+    "coherence": 5.0,
+    "relevance": 5.0,
+    "helpfulness": 4.75,
+    "factual_reliability": 4.84,
+    "language_diversity": 4.06
+  },
+  "integrity_checks": {
+    "exact_duplicates": 0,
+    "normalized_duplicates": 0,
+    "near_duplicates_ge_088": 0,
+    "near_duplicate_pairs": [],
+    "malformed_records": 0,
+    "devanagari_records": 0,
+    "pii_flagged_records": 0,
+    "safety_fail_records": 0
+  },
+  "splits": {
+    "train": {
+      "records": 583,
+      "words": 16437
+    },
+    "val": {
+      "records": 71,
+      "words": 2032
+    },
+    "test": {
+      "records": 71,
+      "words": 1952
+    }
+  },
+  "split_leakage": {
+    "id_overlap_train_val": 0,
+    "id_overlap_train_test": 0,
+    "id_overlap_val_test": 0,
+    "exact_text_overlap_train_val": 0,
+    "exact_text_overlap_train_test": 0,
+    "exact_text_overlap_val_test": 0,
+    "normalized_text_overlap_train_val": 0,
+    "normalized_text_overlap_train_test": 0,
+    "normalized_text_overlap_val_test": 0
+  },
+  "extraction_summary": {
+    "total_ledger_records": 999,
+    "total_unique_decisions": 899,
+    "pending_unreviewed_count": 100,
+    "approved_rubric_complete_extracted": 725,
+    "excluded_counts": {
+      "legacy_unscored_missing_rubric": 18,
+      "decision_needs_revision": 156
+    },
+    "excluded_legacy_approve_ids": [
+      "hg_v3_casual_daily_001",
+      "hg_v3_casual_daily_002",
+      "hg_v3_casual_daily_003",
+      "hg_v3_casual_daily_006",
+      "hg_v3_casual_daily_004",
+      "hg_v3_casual_daily_005",
+      "hg_v3_casual_daily_008",
+      "hg_v3_casual_daily_009",
+      "hg_v3_casual_daily_010",
+      "hg_v3_casual_daily_011",
+      "hg_v3_casual_daily_012",
+      "hg_v3_casual_daily_013",
+      "hg_v3_casual_daily_014",
+      "hg_v3_casual_daily_015",
+      "hg_v3_casual_daily_016",
+      "hg_v3_casual_daily_017",
+      "hg_v3_casual_daily_018",
+      "hg_v3_casual_daily_019"
+    ]
+  },
+  "generated_at": "2026-12-24T07:31:30.261124+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 39,
+  "generated_at": "2026-12-24T06:36:45.164492+00:00",
+  "gutenberg_id": 205,
+  "pool": "expansion",
+  "title": "Walden",
+  "author": "Henry David Thoreau",
+  "author_death_year": 1862,
+  "original_publication_year": 1854,
+  "translation_status": "original_english_work_verify_edition",
+  "edition_info": "Original English nonfiction essays.",
+  "source_url": "https://www.gutenberg.org/ebooks/205.txt.utf-8",
+  "sha256": "2d9a76a2e3e8195c69430516ebd33c4d0757a53ad432ff6186b7b794e6fe99f9",
+  "cleaned_word_count": 117435,
+  "cleaning_audit": {
+    "validation_found": true,
+    "overall_passed": null,
+    "word_retention_pct": null,
+    "boilerplate_removed": null
+  },
+  "india_copyright_checklist": [
+    "Confirm author death year + 60 years elapsed under Indian Copyright Act 1957.",
+    "Confirm no separate translator/editor copyright subsists in this edition.",
+    "Confirm Project Gutenberg trademarks/headers removed from training copy.",
+    "Confirm no jurisdiction-specific commercial AI training restriction applies."
+  ],
+  "missing_evidence": [
+    "Formal confirmation of public-domain status in India (not just US).",
+    "Verification that no modern copyrighted introduction, notes, or illustrations remain in the acquired edition."
+  ],
+  "approval_status": "PENDING_LEGAL_REVIEW",
+  "final_legal_decision": "PENDING",
+  "approved_for_commercial_training": false,
+  "reviewer_id": "",
+  "decision_date": "",
+  "decision_reason": ""
+}

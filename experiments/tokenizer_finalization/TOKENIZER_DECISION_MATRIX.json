@@ -1,0 +1,13 @@
+{
+  "production_status": "retain_501_unchanged",
+  "preferred_experimental": "candidate_1024",
+  "backup_experimental": "candidate_768",
+  "candidates": {
+    "501": {"combined_tokens_per_word": 4.355, "roundtrip": "342/342", "unknown_tokens": 0, "status": "production_read_only"},
+    "512": {"combined_tokens_per_word": 3.455, "test_gap_tokens_per_word": 0.0486, "status": "backup_only"},
+    "768": {"combined_tokens_per_word": 3.278, "test_gap_tokens_per_word": 0.0712, "status": "preferred_backup"},
+    "1024": {"combined_tokens_per_word": 3.279, "test_gap_tokens_per_word": 0.1094, "status": "preferred_experimental"},
+    "1536": {"combined_tokens_per_word": 3.064, "test_gap_tokens_per_word": 0.1269, "status": "not_promoted_best_compression_limited_generalization"}
+  },
+  "promotion_conditions": ["larger legally cleared bilingual training corpus", "independent English and Hinglish holdout", "fresh model training and loss comparison", "special-token and round-trip regression pass"]
+}

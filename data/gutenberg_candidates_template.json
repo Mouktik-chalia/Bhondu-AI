@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "project_name": "bhondu-ai",
+  "jurisdiction_reference": "India Copyright Act, 1957 (Section 22: life + 60 years from calendar year following death) + US Public Domain",
+  "note": "Metadata independently cross-checked (Phase 26). No book contents downloaded. No book is approved for commercial training.",
+  "books": [
+    {
+      "gutenberg_id": 11,
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll (Charles Lutwidge Dodgson)",
+      "author_death_year": 1898,
+      "original_publication_year": 1865,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/11",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/11",
+        "https://www.britannica.com/biography/Lewis-Carroll",
+        "https://www.loc.gov/"
+      ],
+      "verification_notes": "Confirmed pen name Lewis Carroll = Charles Lutwidge Dodgson (1832-1898); first published 1865. Text only (do not include modern editorial notes or third-party illustrations)."
+    },
+    {
+      "gutenberg_id": 35,
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "author_death_year": 1946,
+      "original_publication_year": 1895,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/35",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/35",
+        "https://www.britannica.com/biography/H-G-Wells"
+      ],
+      "verification_notes": "Confirmed H. G. Wells (1866-1946). Serialized in 1894; book edition published 1895. India Sec. 22 PD started 2007; verify exact Gutenberg edition has no modern introduction."
+    },
+    {
+      "gutenberg_id": 43,
+      "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+      "author": "Robert Louis Stevenson",
+      "author_death_year": 1894,
+      "original_publication_year": 1886,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/43",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/43",
+        "https://www.britannica.com/biography/Robert-Louis-Stevenson"
+      ],
+      "verification_notes": "Confirmed Robert Louis Stevenson (1850-1894); published 1886. No translation."
+    },
+    {
+      "gutenberg_id": 84,
+      "title": "Frankenstein; Or, The Modern Prometheus",
+      "author": "Mary Wollstonecraft Shelley",
+      "author_death_year": 1851,
+      "original_publication_year": 1818,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/84",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/84",
+        "https://www.britannica.com/biography/Mary-Wollstonecraft-Shelley"
+      ],
+      "verification_notes": "Confirmed Mary Wollstonecraft Shelley (1797-1851). First published anonymously 1818; revised standard edition 1831. Both pre-date PD cutoffs; confirm edition inside Gutenberg #84 before ingestion."
+    },
+    {
+      "gutenberg_id": 120,
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "author_death_year": 1894,
+      "original_publication_year": 1883,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/120",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/120",
+        "https://www.britannica.com/topic/Treasure-Island"
+      ],
+      "verification_notes": "Confirmed Robert Louis Stevenson (1850-1894). Serialized 1881-1882 as The Sea-Cook; book edition 1883."
+    },
+    {
+      "gutenberg_id": 174,
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "author_death_year": 1900,
+      "original_publication_year": 1890,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/174",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/174",
+        "https://www.britannica.com/topic/The-Picture-of-Dorian-Gray"
+      ],
+      "verification_notes": "Confirmed Oscar Wilde (death 1900). Magazine novella 1890; expanded 20-chapter book edition with Preface 1891. Both PD in India and US."
+    },
+    {
+      "gutenberg_id": 345,
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "author_death_year": 1912,
+      "original_publication_year": 1897,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/345",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/345",
+        "https://www.britannica.com/biography/Bram-Stoker"
+      ],
+      "verification_notes": "Confirmed Bram Stoker (1847-1912); published 1897. No translation."
+    },
+    {
+      "gutenberg_id": 1342,
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "author_death_year": 1817,
+      "original_publication_year": 1813,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/1342",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/1342",
+        "https://www.britannica.com/biography/Jane-Austen"
+      ],
+      "verification_notes": "Confirmed Jane Austen (1775-1817); published 1813. No translation."
+    },
+    {
+      "gutenberg_id": 1661,
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Sir Arthur Conan Doyle",
+      "author_death_year": 1930,
+      "original_publication_year": 1892,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/1661",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/1661",
+        "https://www.britannica.com/biography/Arthur-Conan-Doyle"
+      ],
+      "verification_notes": "Confirmed full name Sir Arthur Conan Doyle (death 1930). Story collection published 1892 (serialized 1891-1892)."
+    },
+    {
+      "gutenberg_id": 2701,
+      "title": "Moby-Dick; or, The Whale",
+      "author": "Herman Melville",
+      "author_death_year": 1891,
+      "original_publication_year": 1851,
+      "translator_or_editor": null,
+      "source_url": "https://www.gutenberg.org/ebooks/2701",
+      "copyright_review_status": "human_legal_review_required",
+      "acquisition_status": "not_downloaded",
+      "content_sha256": null,
+      "metadata_verification_status": "verified",
+      "metadata_sources": [
+        "https://www.gutenberg.org/ebooks/2701",
+        "https://www.britannica.com/topic/Moby-Dick-novel"
+      ],
+      "verification_notes": "Confirmed Herman Melville (1819-1891); published 1851. No translation."
+    }
+  ]
+}

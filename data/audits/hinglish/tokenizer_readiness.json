@@ -1,0 +1,42 @@
+{
+  "active_vocab_size": 501,
+  "target_vocab_size": 8000,
+  "special_token_ids": {
+    "pad": 256,
+    "unk": 257,
+    "bos": 258,
+    "eos": 259
+  },
+  "probes": [
+    {
+      "text": "Hello, how are you doing today?",
+      "tokens": 23,
+      "chars": 31,
+      "roundtrip_ok": true
+    },
+    {
+      "text": "Bhai kya haal hai? Aaj ka plan kya hai?",
+      "tokens": 35,
+      "chars": 39,
+      "roundtrip_ok": true
+    },
+    {
+      "text": "Mujhe simple words mein explain kar.",
+      "tokens": 29,
+      "chars": 36,
+      "roundtrip_ok": true
+    },
+    {
+      "text": "This concept samajhna kaafi easy hai.",
+      "tokens": 33,
+      "chars": 37,
+      "roundtrip_ok": true
+    },
+    {
+      "text": "SQLite FTS5 & Python 3.11 \u2014 test (100%).",
+      "tokens": 36,
+      "chars": 40,
+      "roundtrip_ok": true
+    }
+  ]
+}

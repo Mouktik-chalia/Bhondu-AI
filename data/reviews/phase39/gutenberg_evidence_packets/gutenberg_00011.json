@@ -1,0 +1,37 @@
+{
+  "schema_version": 39,
+  "generated_at": "2026-12-24T06:36:45.164492+00:00",
+  "gutenberg_id": 11,
+  "pool": "baseline",
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll (Charles Lutwidge Dodgson)",
+  "author_death_year": 1898,
+  "original_publication_year": 1865,
+  "translation_status": "original_english_work_verify_edition",
+  "edition_info": "Confirmed pen name Lewis Carroll = Charles Lutwidge Dodgson (1832-1898); first published 1865. Text only (do not include modern editorial notes or third-party illustrations).",
+  "source_url": "https://www.gutenberg.org/ebooks/11.txt.utf-8",
+  "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+  "cleaned_word_count": 27429,
+  "cleaning_audit": {
+    "validation_found": true,
+    "overall_passed": null,
+    "word_retention_pct": null,
+    "boilerplate_removed": null
+  },
+  "india_copyright_checklist": [
+    "Confirm author death year + 60 years elapsed under Indian Copyright Act 1957.",
+    "Confirm no separate translator/editor copyright subsists in this edition.",
+    "Confirm Project Gutenberg trademarks/headers removed from training copy.",
+    "Confirm no jurisdiction-specific commercial AI training restriction applies."
+  ],
+  "missing_evidence": [
+    "Formal confirmation of public-domain status in India (not just US).",
+    "Verification that no modern copyrighted introduction, notes, or illustrations remain in the acquired edition."
+  ],
+  "approval_status": "PENDING_LEGAL_REVIEW",
+  "final_legal_decision": "PENDING",
+  "approved_for_commercial_training": false,
+  "reviewer_id": "",
+  "decision_date": "",
+  "decision_reason": ""
+}

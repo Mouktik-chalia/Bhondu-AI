@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-12-24T06:16:40.466493+00:00",
+  "providers": [
+    {
+      "provider": "openai",
+      "env_var": "OPENAI_API_KEY",
+      "env_configured": false,
+      "sdk_installed": false,
+      "ready": false
+    },
+    {
+      "provider": "anthropic",
+      "env_var": "ANTHROPIC_API_KEY",
+      "env_configured": false,
+      "sdk_installed": false,
+      "ready": false
+    },
+    {
+      "provider": "gemini",
+      "env_var": "GEMINI_API_KEY",
+      "env_configured": false,
+      "sdk_installed": false,
+      "ready": false
+    },
+    {
+      "provider": "groq",
+      "env_var": "GROQ_API_KEY",
+      "env_configured": false,
+      "sdk_installed": false,
+      "ready": false
+    },
+    {
+      "provider": "mistral",
+      "env_var": "MISTRAL_API_KEY",
+      "env_configured": false,
+      "sdk_installed": false,
+      "ready": false
+    },
+    {
+      "provider": "ollama_local",
+      "env_var": "OLLAMA_HOST",
+      "env_configured": false,
+      "sdk_installed": true,
+      "ready": false
+    }
+  ],
+  "available_providers": [],
+  "any_llm_provider_ready": false,
+  "semantic_embedding_available": false,
+  "honesty_note": "No template multiplication is performed when LLM providers are unavailable."
+}

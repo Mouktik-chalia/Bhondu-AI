@@ -1,0 +1,230 @@
+{
+  "schema_version": 3,
+  "honesty_note": "Automated heuristics only; do NOT prove human-level naturalness.",
+  "total_records": 999,
+  "empty_records": 0,
+  "malformed_records": 0,
+  "exact_duplicate_rows": 0,
+  "normalized_duplicate_rows": 0,
+  "near_duplicate_rows_jaccard_075": 0,
+  "near_duplicate_threshold": 0.55,
+  "repeated_12word_prefix_rows": 0,
+  "total_words": 26165,
+  "unique_vocabulary_words": 5484,
+  "type_token_ratio": 0.20959,
+  "avg_sentence_words": 11.28,
+  "sentence_words_range": [
+    0,
+    30
+  ],
+  "avg_hinglish_marker_ratio": 0.2598,
+  "devanagari_contaminated_rows": 0,
+  "non_ascii_rows": 229,
+  "roman_script_compliant_pct": 100.0,
+  "pii_pattern_rows": 0,
+  "avg_heuristic_quality_score": 97.88,
+  "top_repeated_openings": [],
+  "top_repeated_endings": [],
+  "top_repeated_assistant_endings": [],
+  "top_repeated_skeletons": [
+    {
+      "skeleton": "<W> <W> <W> <W> <W> <W> <W> <W> <W> <W>",
+      "count": 6
+    },
+    {
+      "skeleton": "<W> <W> <W> <W> <W> <W> <W> aur <W> <W>",
+      "count": 5
+    },
+    {
+      "skeleton": "<W> <W> <W> hai",
+      "count": 5
+    },
+    {
+      "skeleton": "<W> <W> <W> <W> <W> <W> <W>",
+      "count": 5
+    },
+    {
+      "skeleton": "<W> <W> <W> <W> <W> <W> <W> <W> aur <W>",
+      "count": 4
+    },
+    {
+      "skeleton": "<W> <W> hai ya <W> <W>",
+      "count": 4
+    },
+    {
+      "skeleton": "<W> <W> hai",
+      "count": 4
+    },
+    {
+      "skeleton": "<W> <W> hai kya",
+      "count": 3
+    },
+    {
+      "skeleton": "<W> <W> <W> <W> <W> <W> <W> <W>",
+      "count": 2
+    },
+    {
+      "skeleton": "<W> <W> <W> thoda <W> <W> aur <W> <W> <W>",
+      "count": 2
+    }
+  ],
+  "review_sample_size": 100,
+  "objective_metrics": {
+    "total_records": 999,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exact_duplicate_rows": 0,
+    "normalized_duplicate_rows": 0,
+    "near_duplicate_rows": 0,
+    "repeated_12word_prefix_rows": 0,
+    "repeated_opening_rows": 0,
+    "repeated_ending_rows": 0,
+    "repeated_assistant_opening_rows": 0,
+    "repeated_assistant_ending_rows": 0,
+    "repeated_skeleton_rows": 44,
+    "excessive_skeleton_rows": 0,
+    "repeated_multiturn_structure_rows": 0,
+    "max_opening_repeat": 1,
+    "max_ending_repeat": 1,
+    "max_assistant_ending_repeat": 1,
+    "unique_vocabulary_words": 5484,
+    "total_words": 26165,
+    "type_token_ratio": 0.20959,
+    "unique_trigram_ratio": 0.96872,
+    "unique_skeleton_ratio": 0.95596,
+    "devanagari_contaminated_rows": 0,
+    "pii_pattern_rows": 0,
+    "artificial_marker_rows": 0,
+    "incoherent_turn_rows": 0,
+    "accepted_rows": 999,
+    "rejected_rows": 0
+  },
+  "component_scores": {
+    "structural_diversity_score": 100.0,
+    "vocabulary_diversity_score": 100.0,
+    "opening_ending_diversity_score": 100.0,
+    "script_compliance_score": 100.0,
+    "readability_score": 97.84,
+    "code_switching_naturalness_score": 88.02,
+    "conversation_coherence_score": 100.0
+  },
+  "penalties": {
+    "template_reuse_penalty": 1.76,
+    "repetition_penalty": 0.0,
+    "near_duplicate_penalty": 0.0,
+    "artificial_marker_penalty": 0.0
+  },
+  "subjective_estimates": {
+    "code_switching_naturalness_score": 88.02,
+    "conversation_coherence_score": 100.0,
+    "conversation_quality_heuristic": 94.01,
+    "overall_quality_score": 97.88,
+    "disclaimer": "Heuristic estimates only. Manual human review is required before claiming naturalness or approving data for training."
+  },
+  "scores_v4": {
+    "objective_compliance_score": 100.0,
+    "structural_diversity_score": 100.0,
+    "vocabulary_diversity_score": 100.0,
+    "conversation_quality_heuristic": 94.01,
+    "overall_heuristic_score": 97.88
+  },
+  "category_diversity": {
+    "category_count": 10,
+    "normalized_entropy_score": 100.0,
+    "counts": {
+      "casual_daily": 100,
+      "friend_to_friend": 100,
+      "qa_detailed": 100,
+      "explanations_teaching": 100,
+      "college_student": 100,
+      "tech_programming": 100,
+      "shopping_money": 100,
+      "problem_solving": 100,
+      "multi_turn": 99,
+      "code_switching": 100
+    }
+  },
+  "response_length_diversity": {
+    "medium": 927,
+    "short": 72
+  },
+  "top_repeated_3grams": [
+    {
+      "ngram": "lag raha hai",
+      "count": 21
+    },
+    {
+      "ngram": "ho jaate hain",
+      "count": 21
+    },
+    {
+      "ngram": "ho jaata hai",
+      "count": 20
+    },
+    {
+      "ngram": "ho raha hai",
+      "count": 18
+    },
+    {
+      "ngram": "karne ke liye",
+      "count": 15
+    },
+    {
+      "ngram": "aa raha hai",
+      "count": 13
+    },
+    {
+      "ngram": "ho jaati hai",
+      "count": 12
+    },
+    {
+      "ngram": "check kar aur",
+      "count": 11
+    },
+    {
+      "ngram": "kya hota hai",
+      "count": 10
+    },
+    {
+      "ngram": "ho rahi hai",
+      "count": 9
+    }
+  ],
+  "top_repeated_4grams": [
+    {
+      "ngram": "feel ho raha hai",
+      "count": 7
+    },
+    {
+      "ngram": "mein farq kya hai",
+      "count": 4
+    },
+    {
+      "ngram": "samajh nahi aa raha",
+      "count": 4
+    },
+    {
+      "ngram": "mein kyun zaroori hai",
+      "count": 3
+    },
+    {
+      "ngram": "zyada aa raha hai",
+      "count": 3
+    },
+    {
+      "ngram": "ho jaate hain aur",
+      "count": 3
+    },
+    {
+      "ngram": "boring lag raha hai",
+      "count": 3
+    }
+  ],
+  "semantic_embedding_available": false,
+  "semantic_dedup_performed": false,
+  "overall_quality_score": 97.88,
+  "rejection_reason_counts": {},
+  "accepted_count": 999,
+  "rejected_count": 0,
+  "manual_review_sample_size": 100
+}

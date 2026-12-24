@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "candidates_researched_pool": 50,
+  "shortlisted_count": 20,
+  "metadata_verified_count": 20,
+  "downloaded_count": 20,
+  "failed_download_count": 0,
+  "cleaned_count": 20,
+  "validated_passed_count": 20,
+  "total_cleaned_words": 2021937,
+  "estimated_tokens_approx": 2628518,
+  "failed_downloads": [],
+  "copyright_review_status": "human_legal_review_required",
+  "approved_for_training": false,
+  "outputs": {
+    "acquisition_manifest": "data\\raw\\gutenberg\\expansion\\acquisition_manifest.json",
+    "audit_summary": "data\\audits\\gutenberg\\expansion\\audit_summary.json",
+    "cleaning_summary": "data\\audits\\gutenberg\\expansion\\cleaning_summary.json",
+    "validation_summary": "data\\audits\\gutenberg\\expansion\\validation_summary.json"
+  },
+  "audit_total_books": 20
+}

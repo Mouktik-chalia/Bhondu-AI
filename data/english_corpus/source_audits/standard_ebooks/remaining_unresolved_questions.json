@@ -1,0 +1,24 @@
+{
+  "questions": [
+    {
+      "type": "legal",
+      "question": "India-specific copyright term and publication facts remain unresolved for all titles."
+    },
+    {
+      "type": "legal",
+      "question": "US public-domain status remains unresolved for all titles."
+    },
+    {
+      "type": "bibliographic",
+      "question": "Original edition, publisher, author death date, and translator evidence require authoritative external records."
+    },
+    {
+      "type": "content",
+      "question": "Supplementary and third-party content inventory is incomplete for all titles."
+    },
+    {
+      "type": "operational",
+      "question": "Official page failures, if any, are recorded in bibliographic_verification_report.json."
+    }
+  ]
+}

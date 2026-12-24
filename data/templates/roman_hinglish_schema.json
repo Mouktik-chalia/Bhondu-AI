@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "project_name": "bhondu-ai",
+  "description": "Schema for original synthetic Roman-script Hinglish training examples.",
+  "language": "roman_hinglish",
+  "script": "latin",
+  "categories": {
+    "everyday_conversations": 0.30,
+    "simple_explanations": 0.20,
+    "questions_and_answers": 0.20,
+    "indian_everyday_contexts": 0.15,
+    "technical_educational": 0.15
+  },
+  "required_fields": [
+    "id",
+    "category",
+    "user",
+    "assistant",
+    "text",
+    "language",
+    "script",
+    "origin",
+    "is_human_written",
+    "generation_method",
+    "seed",
+    "created_at",
+    "license_name",
+    "approval_status"
+  ],
+  "allowed_origins": ["synthetic", "first_party_human"],
+  "prohibited": [
+    "devanagari_only_hindi",
+    "personal_identifiable_information",
+    "phone_numbers_addresses_credentials",
+    "unsafe_hateful_or_illegal_instructions",
+    "unattributed_scraped_data"
+  ]
+}

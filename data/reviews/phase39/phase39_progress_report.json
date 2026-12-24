@@ -1,0 +1,22 @@
+{
+  "schema_version": 39,
+  "validated_at": "2026-12-24T06:36:45.301016+00:00",
+  "hinglish": {
+    "total_ledger_records": 999,
+    "approved": 0,
+    "rejected": 0,
+    "needs_revision": 0,
+    "pending": 999,
+    "approved_word_count": 0,
+    "duplicate_decisions": [],
+    "invalid_entries": []
+  },
+  "gutenberg": {
+    "total_books": 23,
+    "approved": 0,
+    "pending": 23,
+    "approved_word_count": 0
+  },
+  "total_approved_word_count": 0,
+  "valid": true
+}

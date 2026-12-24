@@ -1,0 +1,10 @@
+{
+  "target_words": 50000,
+  "planned_split": {"english": 20000, "roman_hinglish": 20000, "mixed": 10000},
+  "categories": {"instruction_response": 0.25, "multi_turn": 0.20, "context_qa": 0.15, "summarization": 0.15, "reasoning": 0.15, "grammar_completion": 0.10},
+  "record_guideline_words": {"minimum": 50, "maximum": 250},
+  "quality_gates": {"exact_or_normalized_duplicate_rate_max": 0.01, "rights_review": "100%", "safety_review": "100%"},
+  "status": "planning_only",
+  "actual_records_imported": 0,
+  "actual_approved_words": 0
+}

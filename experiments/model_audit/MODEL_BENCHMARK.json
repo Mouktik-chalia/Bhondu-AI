@@ -1,0 +1,14 @@
+{
+  "device": "cpu",
+  "parameters": 134784,
+  "batch": 2,
+  "sequence_length": 64,
+  "forward_seconds": 0.00166200000239769,
+  "logits_shape": [
+    2,
+    64,
+    501
+  ],
+  "finite": true,
+  "note": "isolated diagnostic timing, not a production estimate"
+}

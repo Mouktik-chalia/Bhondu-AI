@@ -1,0 +1,192 @@
+{
+  "robustness_cases": {
+    "cases": {
+      "punctuation_apostrophes": "Wait—it's ready, isn't it? O'Neill's file: (draft) [v2].",
+      "numbers_urls_abbreviations": "At 09:45, Dr. Rao sent https://example.org/a?x=2 and 3.14 kg.",
+      "newlines_symbols": "first line\nsecond\tline\n₹500 + 12% = $6.00; © #AI",
+      "hinglish_variants": "kal/kaal, accha/achha, nahi/nahin, kya/kyaa; scene sorted hai.",
+      "code_switching": "The server restart kar do, phir logs check karke error ka root cause batao.",
+      "unicode_utf8": "café naïve — 日本語 🙂 é"
+    },
+    "results": {
+      "existing_501": {
+        "punctuation_apostrophes": {
+          "round_trip": true,
+          "token_count": 50,
+          "unknown_token_count": 0
+        },
+        "numbers_urls_abbreviations": {
+          "round_trip": true,
+          "token_count": 54,
+          "unknown_token_count": 0
+        },
+        "newlines_symbols": {
+          "round_trip": true,
+          "token_count": 39,
+          "unknown_token_count": 0
+        },
+        "hinglish_variants": {
+          "round_trip": true,
+          "token_count": 52,
+          "unknown_token_count": 0
+        },
+        "code_switching": {
+          "round_trip": true,
+          "token_count": 62,
+          "unknown_token_count": 0
+        },
+        "unicode_utf8": {
+          "round_trip": true,
+          "token_count": 31,
+          "unknown_token_count": 0
+        }
+      },
+      "candidate_512": {
+        "punctuation_apostrophes": {
+          "round_trip": true,
+          "token_count": 45,
+          "unknown_token_count": 0
+        },
+        "numbers_urls_abbreviations": {
+          "round_trip": true,
+          "token_count": 52,
+          "unknown_token_count": 0
+        },
+        "newlines_symbols": {
+          "round_trip": true,
+          "token_count": 40,
+          "unknown_token_count": 0
+        },
+        "hinglish_variants": {
+          "round_trip": true,
+          "token_count": 39,
+          "unknown_token_count": 0
+        },
+        "code_switching": {
+          "round_trip": true,
+          "token_count": 43,
+          "unknown_token_count": 0
+        },
+        "unicode_utf8": {
+          "round_trip": true,
+          "token_count": 30,
+          "unknown_token_count": 0
+        }
+      },
+      "candidate_768": {
+        "punctuation_apostrophes": {
+          "round_trip": true,
+          "token_count": 42,
+          "unknown_token_count": 0
+        },
+        "numbers_urls_abbreviations": {
+          "round_trip": true,
+          "token_count": 52,
+          "unknown_token_count": 0
+        },
+        "newlines_symbols": {
+          "round_trip": true,
+          "token_count": 39,
+          "unknown_token_count": 0
+        },
+        "hinglish_variants": {
+          "round_trip": true,
+          "token_count": 37,
+          "unknown_token_count": 0
+        },
+        "code_switching": {
+          "round_trip": true,
+          "token_count": 38,
+          "unknown_token_count": 0
+        },
+        "unicode_utf8": {
+          "round_trip": true,
+          "token_count": 30,
+          "unknown_token_count": 0
+        }
+      },
+      "candidate_1024": {
+        "punctuation_apostrophes": {
+          "round_trip": true,
+          "token_count": 41,
+          "unknown_token_count": 0
+        },
+        "numbers_urls_abbreviations": {
+          "round_trip": true,
+          "token_count": 50,
+          "unknown_token_count": 0
+        },
+        "newlines_symbols": {
+          "round_trip": true,
+          "token_count": 38,
+          "unknown_token_count": 0
+        },
+        "hinglish_variants": {
+          "round_trip": true,
+          "token_count": 36,
+          "unknown_token_count": 0
+        },
+        "code_switching": {
+          "round_trip": true,
+          "token_count": 37,
+          "unknown_token_count": 0
+        },
+        "unicode_utf8": {
+          "round_trip": true,
+          "token_count": 30,
+          "unknown_token_count": 0
+        }
+      },
+      "candidate_1536": {
+        "punctuation_apostrophes": {
+          "round_trip": true,
+          "token_count": 40,
+          "unknown_token_count": 0
+        },
+        "numbers_urls_abbreviations": {
+          "round_trip": true,
+          "token_count": 46,
+          "unknown_token_count": 0
+        },
+        "newlines_symbols": {
+          "round_trip": true,
+          "token_count": 33,
+          "unknown_token_count": 0
+        },
+        "hinglish_variants": {
+          "round_trip": true,
+          "token_count": 35,
+          "unknown_token_count": 0
+        },
+        "code_switching": {
+          "round_trip": true,
+          "token_count": 37,
+          "unknown_token_count": 0
+        },
+        "unicode_utf8": {
+          "round_trip": true,
+          "token_count": 30,
+          "unknown_token_count": 0
+        }
+      }
+    },
+    "interpretation": "Byte-level encoding can round-trip unfamiliar Unicode without UNK; this does not establish semantic understanding."
+  },
+  "benchmark_count": 342,
+  "category_counts": {
+    "everyday_english": 50,
+    "educational_english": 50,
+    "technical_english": 50,
+    "indian_context_english": 50,
+    "everyday_roman_hinglish": 28,
+    "educational_roman_hinglish": 30,
+    "mixed_conversation": 48,
+    "technical_roman_hinglish": 36
+  },
+  "provenance": "English items are synthetic benchmark text (not human-written); Hinglish items are synthetic-origin, human-reviewed Phase 42 validation/test records, not human-authored.",
+  "limitations": [
+    "Hinglish coverage is limited to the available 142 validation/test records.",
+    "The approved Hinglish set is synthetic-origin and too small to establish broad language coverage.",
+    "Token efficiency does not measure semantic quality or conversational ability."
+  ]
+}

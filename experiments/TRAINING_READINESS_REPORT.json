@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "production_training_started": false,
+  "technical_readiness": "READY_FOR_CONTROLLED_SMOKE_ONLY",
+  "data_readiness": "NOT_READY_FOR_PRODUCTION_PRETRAINING",
+  "active_tokenizer_vocab_size": 501,
+  "base_config_target_vocab_size": 8000,
+  "vocabulary_compatibility": "MISMATCH_BLOCKED_BY_CLI",
+  "approved_hinglish_records": 725,
+  "approved_hinglish_words": 20421,
+  "approved_data_origin": "synthetic-origin, human-reviewed, not human-authored",
+  "existing_checkpoints_found": 0,
+  "fixes": [
+    "Token-weighted training loss",
+    "Token-weighted validation loss",
+    "Non-finite loss detection",
+    "Non-finite gradient detection",
+    "Exact tokenizer/model vocabulary compatibility check"
+  ],
+  "experimental_configs": [
+    {"path": "configs/experiment_cpu_debug.yaml", "estimated_parameters": 110000},
+    {"path": "configs/experiment_small_gpu.yaml", "estimated_parameters": 520000},
+    {"path": "configs/experiment_medium_gpu.yaml", "estimated_parameters": 3450000}
+  ],
+  "limitations": [
+    "PyTorch is unavailable in the current environment, so runtime model smoke tests could not execute.",
+    "Pytest and Ruff availability was not established because importing the test modules fails at missing torch.",
+    "The approved dataset is too small for production pretraining and cannot establish conversational ability.",
+    "The current tokenizer/configuration mismatch must be resolved by a separately justified tokenizer decision."
+  ],
+  "next_step": "Install the project runtime dependencies in the supported environment, run the CPU debug configuration with a deliberately matching tokenizer, then expand the legally cleared English corpus before any production training."
+}

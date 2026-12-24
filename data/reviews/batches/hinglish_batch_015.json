@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "batch_id": "hinglish_batch_015",
+  "created_at": "2026-12-24T07:22:15.073961+00:00",
+  "batch_size_requested": 100,
+  "record_count": 100,
+  "category_filter": null,
+  "search_filter": null,
+  "markdown_file": "data\\reviews\\batches\\hinglish_batch_015.md",
+  "manifest_file": "data\\reviews\\batches\\hinglish_batch_015.json",
+  "records": [
+    {
+      "record_id": "hg_v3_problem_solving_100",
+      "category": "problem_solving",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 171
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_001",
+      "category": "multi_turn",
+      "word_count": 44,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 240
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_002",
+      "category": "multi_turn",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_003",
+      "category": "multi_turn",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 248
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_004",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 230
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_005",
+      "category": "multi_turn",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 226
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_006",
+      "category": "multi_turn",
+      "word_count": 42,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 230
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_007",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 239
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_008",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 255
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_009",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 254
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_010",
+      "category": "multi_turn",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 225
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_011",
+      "category": "multi_turn",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 203
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_012",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 242
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_013",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 238
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_014",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 265
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_015",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 203
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_016",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 226
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_017",
+      "category": "multi_turn",
+      "word_count": 42,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 224
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_018",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 228
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_019",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_020",
+      "category": "multi_turn",
+      "word_count": 43,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 260
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_021",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 224
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_022",
+      "category": "multi_turn",
+      "word_count": 43,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 250
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_023",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_024",
+      "category": "multi_turn",
+      "word_count": 40,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 247
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_025",
+      "category": "multi_turn",
+      "word_count": 43,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 266
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_026",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_027",
+      "category": "multi_turn",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 217
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_028",
+      "category": "multi_turn",
+      "word_count": 42,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 246
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_029",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 228
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_030",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_031",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_032",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 214
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_033",
+      "category": "multi_turn",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 233
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_034",
+      "category": "multi_turn",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 213
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_035",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 220
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_036",
+      "category": "multi_turn",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 179
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_037",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 223
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_038",
+      "category": "multi_turn",
+      "word_count": 40,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 226
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_039",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 233
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_040",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 231
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_041",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 227
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_042",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 216
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_043",
+      "category": "multi_turn",
+      "word_count": 43,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 235
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_044",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 195
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_045",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 199
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_046",
+      "category": "multi_turn",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 271
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_047",
+      "category": "multi_turn",
+      "word_count": 40,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 264
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_048",
+      "category": "multi_turn",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_049",
+      "category": "multi_turn",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_050",
+      "category": "multi_turn",
+      "word_count": 42,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 246
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_051",
+      "category": "multi_turn",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 199
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_052",
+      "category": "multi_turn",
+      "word_count": 26,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 194
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_053",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 213
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_054",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 214
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_055",
+      "category": "multi_turn",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 257
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_056",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 212
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_057",
+      "category": "multi_turn",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 207
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_058",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 225
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_059",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_060",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 218
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_061",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_062",
+      "category": "multi_turn",
+      "word_count": 46,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 260
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_063",
+      "category": "multi_turn",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 232
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_064",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 229
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_065",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 215
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_066",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 218
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_067",
+      "category": "multi_turn",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 233
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_068",
+      "category": "multi_turn",
+      "word_count": 40,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 235
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_069",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 214
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_070",
+      "category": "multi_turn",
+      "word_count": 32,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 222
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_071",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 215
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_072",
+      "category": "multi_turn",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 190
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_073",
+      "category": "multi_turn",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 196
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_074",
+      "category": "multi_turn",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 235
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_075",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 220
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_076",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 219
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_077",
+      "category": "multi_turn",
+      "word_count": 28,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 169
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_079",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 224
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_080",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 211
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_081",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 229
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_082",
+      "category": "multi_turn",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 210
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_083",
+      "category": "multi_turn",
+      "word_count": 30,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 178
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_084",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 242
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_085",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_086",
+      "category": "multi_turn",
+      "word_count": 41,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 239
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_087",
+      "category": "multi_turn",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 202
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_088",
+      "category": "multi_turn",
+      "word_count": 27,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 184
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_089",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 207
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_090",
+      "category": "multi_turn",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 223
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_091",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 201
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_092",
+      "category": "multi_turn",
+      "word_count": 33,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 209
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_093",
+      "category": "multi_turn",
+      "word_count": 31,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 203
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_094",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 207
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_095",
+      "category": "multi_turn",
+      "word_count": 34,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 216
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_096",
+      "category": "multi_turn",
+      "word_count": 38,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 229
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_097",
+      "category": "multi_turn",
+      "word_count": 36,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 225
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_098",
+      "category": "multi_turn",
+      "word_count": 39,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 216
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_099",
+      "category": "multi_turn",
+      "word_count": 35,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 212
+      }
+    },
+    {
+      "record_id": "hg_v3_multi_turn_100",
+      "category": "multi_turn",
+      "word_count": 37,
+      "objective_checks": {
+        "has_devanagari": false,
+        "has_pii_pattern": false,
+        "char_length": 231
+      }
+    }
+  ]
+}

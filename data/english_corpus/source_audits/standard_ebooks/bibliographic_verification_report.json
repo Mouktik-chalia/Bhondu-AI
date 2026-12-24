@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T08:34:39.535925+00:00",
+  "title_count": 100,
+  "batch_size": 10,
+  "batch_count": 10,
+  "verified_author_identity_count": 100,
+  "verified_author_death_date_count": 0,
+  "verified_original_publication_count": 0,
+  "translation_or_derivative_count": 42,
+  "official_page_fetch_failures": 0,
+  "evidence_confidence_counts": {
+    "high": 200,
+    "medium": 142,
+    "low": 0
+  },
+  "classification_counts": {
+    "CANDIDATE_REQUIRES_LEGAL_REVIEW": 100,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "REJECTED": 0
+  }
+}

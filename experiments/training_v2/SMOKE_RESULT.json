@@ -1,0 +1,52 @@
+{
+  "final_step": 3,
+  "final_epoch": 0,
+  "last_train_loss": 6.145245552062988,
+  "last_val_loss": 6.0901501178741455,
+  "tokens_per_sec": 11528.450354873856,
+  "total_tokens_seen": 384,
+  "elapsed_sec": 0.03330889999779174,
+  "device": "cpu",
+  "precision": "fp32",
+  "interrupted": false,
+  "checkpoints_saved": [
+    "experiments\\training_v2\\checkpoints\\checkpoint_best.pt"
+  ],
+  "history": [
+    {
+      "step": 1,
+      "epoch": 0,
+      "train_loss": 6.214804172515869,
+      "val_loss": null,
+      "lr": 0.00015,
+      "tokens_per_sec": 12073.649261555878,
+      "perplexity": 500.0980529785156,
+      "grad_norm": 1.725494146347046,
+      "tokens_seen": 128
+    },
+    {
+      "step": 2,
+      "epoch": 0,
+      "train_loss": 6.189675807952881,
+      "val_loss": null,
+      "lr": 0.0003,
+      "tokens_per_sec": 15357.20498998038,
+      "perplexity": 487.68798828125,
+      "grad_norm": 1.7268625497817993,
+      "tokens_seen": 256
+    },
+    {
+      "step": 3,
+      "epoch": 0,
+      "train_loss": 6.145245552062988,
+      "val_loss": 6.0901501178741455,
+      "lr": 0.0003,
+      "tokens_per_sec": 15123.349823711435,
+      "perplexity": 466.4941711425781,
+      "grad_norm": 1.9813090562820435,
+      "tokens_seen": 384,
+      "val_perplexity": 441.4875793457031
+    }
+  ],
+  "peak_cuda_memory_mb": null
+}

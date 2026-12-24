@@ -1,0 +1,145 @@
+{
+  "schema_version": 37,
+  "audited_at": "2026-12-24T06:32:04.178079+00:00",
+  "active_manifest_exists": false,
+  "approved_manifest_datasets": 0,
+  "approved_for_commercial_training": false,
+  "english_sources": {
+    "gutenberg_baseline_cleaned": {
+      "exists": true,
+      "files": 3,
+      "words": 231354,
+      "bytes": 1308544,
+      "license_status": "human_legal_review_required",
+      "commercial_status": "india_copyright_edition_review_pending"
+    },
+    "gutenberg_expansion_cleaned": {
+      "exists": true,
+      "files": 20,
+      "words": 2022257,
+      "bytes": 11060835,
+      "license_status": "human_legal_review_required",
+      "commercial_status": "india_copyright_edition_review_pending"
+    },
+    "total_provisional_english_books": 23,
+    "total_provisional_english_words": 2253611
+  },
+  "hinglish_sources": {
+    "pilot_500": {
+      "exists": true,
+      "records": 500,
+      "words": 15635,
+      "bytes": 380395,
+      "origin": "synthetic_template_v1",
+      "recommended_for_training": false,
+      "license_status": "first_party_synthetic_unapproved",
+      "commercial_status": "pending_human_review"
+    },
+    "pilot_5000": {
+      "exists": true,
+      "records": 5000,
+      "words": 250938,
+      "bytes": 4756152,
+      "origin": "synthetic_template_v2",
+      "recommended_for_training": false,
+      "license_status": "first_party_synthetic_unapproved",
+      "commercial_status": "quarantined_template_collapse"
+    },
+    "pilot_1000_v3": {
+      "exists": true,
+      "records": 1000,
+      "words": 28402,
+      "bytes": 1091552,
+      "origin": "model_assisted_authoring_v3",
+      "recommended_for_training": true,
+      "license_status": "first_party_synthetic_unapproved",
+      "commercial_status": "pending_human_review"
+    },
+    "phase33_accepted": {
+      "exists": true,
+      "records": 999,
+      "words": 28361,
+      "bytes": 1090383,
+      "origin": "model_assisted_authoring_v3_filtered",
+      "recommended_for_training": true,
+      "license_status": "first_party_synthetic_unapproved",
+      "commercial_status": "pending_human_review"
+    },
+    "pilot_10000_v5": {
+      "exists": true,
+      "records": 0,
+      "words": 0,
+      "bytes": 0,
+      "origin": "model_assisted_phase35_pending_provider",
+      "recommended_for_training": false,
+      "license_status": "no_records_yet",
+      "commercial_status": "not_generated"
+    }
+  },
+  "summary_counts": {
+    "commercially_approved_words": 0,
+    "provisional_english_words": 2253611,
+    "usable_synthetic_hinglish_words": 28361,
+    "quarantined_template_hinglish_words": 266573,
+    "total_provisional_unapproved_words": 2281972
+  },
+  "staging_v5_snapshot": {
+    "schema_version": 1,
+    "staging_only": true,
+    "approved_for_commercial_training": false,
+    "target_english_word_ratio": 0.7,
+    "use_all_english": false,
+    "seed": 42,
+    "pool_english_records": 35316,
+    "pool_english_words": 2225230,
+    "pool_hinglish_mixed_records": 1039,
+    "pool_hinglish_mixed_words": 33265,
+    "selected_english_records": 1268,
+    "excluded_english_records_saved_separately": 34048,
+    "duplicate_records_removed": 2,
+    "rejected_counts": {
+      "invalid_empty": 6
+    },
+    "total_balanced_records": 2307,
+    "total_balanced_words": 110914,
+    "record_level_counts": {
+      "english": 1268,
+      "roman_hinglish": 780,
+      "mixed": 259
+    },
+    "record_level_pct": {
+      "english": 54.96,
+      "roman_hinglish": 33.81,
+      "mixed": 11.23
+    },
+    "word_level_counts": {
+      "english": 77649,
+      "roman_hinglish": 22607,
+      "mixed": 10658
+    },
+    "word_level_pct": {
+      "english": 70.01,
+      "roman_hinglish": 20.38,
+      "mixed": 9.61
+    },
+    "splits": {
+      "train": {
+        "records": 1845,
+        "words": 89562
+      },
+      "val": {
+        "records": 231,
+        "words": 10592
+      },
+      "test": {
+        "records": 231,
+        "words": 10760
+      }
+    },
+    "overlap_check": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  }
+}

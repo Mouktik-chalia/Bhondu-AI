@@ -1,0 +1,1614 @@
+{
+  "india": {
+    "statute_url": "https://copyright.gov.in/documents/copyright_act_1957.pdf",
+    "analysis": "Literary-work term, anonymous/pseudonymous rules, posthumous rules, and publication facts must be established per title. No Indian conclusion is made."
+  },
+  "united_states": {
+    "statute_url": "https://www.copyright.gov/title17/",
+    "analysis": "US public-domain status requires title-specific publication, renewal/notice and edition evidence. No US conclusion is made."
+  },
+  "title_count": 100,
+  "sufficient_for_preliminary_jurisdictional_analysis": 0,
+  "titles": [
+    {
+      "document_id": "a-a-milne/when-we-were-very-young",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "a-e-w-mason/the-house-of-the-arrow",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "a-e-w-mason/the-prisoner-in-the-opal",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "agatha-christie/partners-in-crime",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "ameen-rihani/the-book-of-khalid",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "ann-radcliffe/the-italian",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "anna-katharine-green/hand-and-ring",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "anton-chekhov/ivanov/constance-garnett",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "aristophanes/the-birds/the-athenian-society",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "arthur-b-reeve/craig-kennedy-stories",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "arthur-conan-doyle/brigadier-gerard-stories",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "arthur-conan-doyle/sir-nigel",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "arthur-ransome/racundras-first-cruise",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "benito-perez-galdos/saragossa/minna-caroline-smith",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "c-h-spurgeon/the-art-of-illustration",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "carolyn-wells/the-gold-bag",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "charles-brockden-brown/wieland",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "charles-dickens/the-mystery-of-edwin-drood",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "charles-kingsley/hypatia",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "charlotte-m-yonge/the-clever-woman-of-the-family",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "confucius/analects/james-legge",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "d-l-moody/the-way-to-god-and-how-to-find-it",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "david-hume/a-treatise-of-human-nature",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "david-hume/an-enquiry-concerning-the-principles-of-morals",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "dorothy-m-richardson/deadlock",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "dorothy-m-richardson/interim",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "dorothy-m-richardson/oberland",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "dorothy-m-richardson/revolving-lights",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "dorothy-m-richardson/the-trap",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "e-nesbit/beautiful-stories-from-shakespeare",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "edgar-rice-burroughs/a-fighting-man-of-mars",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "edgar-rice-burroughs/pirates-of-venus",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "edgar-rice-burroughs/the-cave-girl",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "edgar-saltus/short-fiction",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "edgar-saltus/the-perfume-of-eros",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "edmund-burke/reflections-on-the-revolution-in-france",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "ernst-junger/the-storm-of-steel/basil-creighton",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "fergus-hume/the-green-mummy",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "franklin-w-dixon/the-great-airport-mystery",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "george-eliot/romola",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "george-macdonald/if-i-had-a-father",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "george-macdonald/within-and-without",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "gustave-flaubert/sentimental-education/m-walter-dunne",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "h-c-mcneile/the-black-gang",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "h-c-mcneile/the-final-count",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "h-c-mcneile/the-third-round",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "h-g-wells/the-wheels-of-chance",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "harry-harrison/short-fiction",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "heinrich-kramer/malleus-maleficarum/montague-summers",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "henry-seton-merriman/barlasch-of-the-guard",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "henry-seton-merriman/suspense",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "henry-seton-merriman/the-sowers",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "henry-seton-merriman/the-vultures",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "henry-seton-merriman/with-edged-tools",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "henry-van-dyke-jr/the-house-of-rimmon",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "henry-wade/the-duke-of-yorks-steps",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "herbert-gorman/the-place-called-dagon",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "herman-whitaker/the-mystery-of-the-barranca",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "italo-svevo/confessions-of-zeno/beryl-de-zoete",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "j-j-connington/nemesis-at-raynham-parva",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "j-storer-clouston/the-man-from-the-clouds",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "james-branch-cabell/the-line-of-love",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "jane-c-loudon/the-mummy",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "john-buchan/short-fiction",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "john-donne/poetry",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "john-gay/the-beggars-opera",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "john-meade-falkner/the-lost-stradivarius",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "joseph-conrad/short-fiction",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "joseph-conrad/suspense",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "joseph-conrad/the-rescue",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "kahlil-gibran/jesus-the-son-of-man",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "karel-capek/krakatit/lawrence-hyde",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "l-frank-baum/the-emerald-city-of-oz",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "maria-lowell/poetry",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "marie-belloc-lowndes/the-chink-in-the-armour",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "mourning-dove/cogewea-the-half-blood",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "noel-coward/hay-fever",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "noel-loomis/short-science-fiction",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "pauline-e-hopkins/contending-forces",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "pauline-e-hopkins/of-one-blood",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "ring-lardner/fred-gross-stories",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "robert-hugh-benson/the-necromancers",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "rudyard-kipling/captains-courageous",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "sabine-baring-gould/mehalah",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "seneca/moral-letters-to-lucilius/richard-m-gummere",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "siegfried-sassoon/memoirs-of-an-infantry-officer",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "sutton-e-griggs/overshadowed",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "theodore-roosevelt/outdoor-pastimes-of-an-american-hunter",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "thomas-mann/short-fiction/various-translators",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "w-e-b-du-bois/the-quest-of-the-silver-fleece",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    },
+    {
+      "document_id": "w-h-davies/the-autobiography-of-a-super-tramp",
+      "us_status": "INSUFFICIENT_EVIDENCE",
+      "indian_status": "INSUFFICIENT_EVIDENCE",
+      "required_facts": [
+        "author death date",
+        "original publication date and publisher",
+        "Standard Ebooks release date",
+        "translator identity/death date",
+        "edition/source scan rights",
+        "introductions, notes and editorial additions",
+        "illustration/photograph/map rights",
+        "India-specific copyright status",
+        "US public-domain determination"
+      ]
+    }
+  ]
+}

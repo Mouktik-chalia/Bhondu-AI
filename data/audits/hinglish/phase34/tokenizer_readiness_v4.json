@@ -1,0 +1,81 @@
+{
+  "schema_version": 4,
+  "tokenizer_path": "data/tokenizer/tokenizer.json",
+  "tokenizer_modified": false,
+  "active_vocab_size": 501,
+  "previous_audit_active_vocab_size": 501,
+  "target_vocab_size": 8000,
+  "special_token_ids": {
+    "pad": 256,
+    "unk": 257,
+    "bos": 258,
+    "eos": 259
+  },
+  "total_records_audited": 2307,
+  "total_chars": 609124,
+  "total_tokens": 480206,
+  "unk_token_count": 0,
+  "unk_token_rate": 0.0,
+  "avg_chars_per_token": 1.2685,
+  "avg_tokens_per_record": 208.15,
+  "max_tokens_in_record": 1964,
+  "roundtrip_ok_count": 2307,
+  "roundtrip_fail_count": 0,
+  "roundtrip_ok_pct": 100.0,
+  "by_language_group": {
+    "english": {
+      "records": 1268,
+      "chars": 413980,
+      "tokens": 321474,
+      "unk_tokens": 0,
+      "unk_rate": 0.0,
+      "avg_chars_per_token": 1.2878,
+      "avg_tokens_per_record": 253.53,
+      "roundtrip_ok_pct": 100.0
+    },
+    "mixed": {
+      "records": 259,
+      "chars": 57898,
+      "tokens": 47167,
+      "unk_tokens": 0,
+      "unk_rate": 0.0,
+      "avg_chars_per_token": 1.2275,
+      "avg_tokens_per_record": 182.11,
+      "roundtrip_ok_pct": 100.0
+    },
+    "roman_hinglish": {
+      "records": 780,
+      "chars": 137246,
+      "tokens": 111565,
+      "unk_tokens": 0,
+      "unk_rate": 0.0,
+      "avg_chars_per_token": 1.2302,
+      "avg_tokens_per_record": 143.03,
+      "roundtrip_ok_pct": 100.0
+    }
+  },
+  "context_length_compatibility": {
+    "256": {
+      "records_fitting": 1865,
+      "fit_pct": 80.84,
+      "records_exceeding": 442
+    },
+    "512": {
+      "records_fitting": 2127,
+      "fit_pct": 92.2,
+      "records_exceeding": 180
+    },
+    "1024": {
+      "records_fitting": 2276,
+      "fit_pct": 98.66,
+      "records_exceeding": 31
+    },
+    "2048": {
+      "records_fitting": 2307,
+      "fit_pct": 100.0,
+      "records_exceeding": 0
+    }
+  },
+  "recommended_future_vocab_size": 8000,
+  "recommendation_rationale": "Current tokenizer has only 501 active tokens (1.2685 chars/token, near raw byte-level). Retraining to 8,000 tokens on the approved bilingual corpus improves compression substantially while keeping the embedding table compact for Colab T4 training and matching existing model YAML configs."
+}

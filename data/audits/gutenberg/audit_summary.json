@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "raw_dir": "data\\raw\\gutenberg",
+  "manifest_path": "data\\raw\\gutenberg\\acquisition_manifest.json",
+  "total_books": 3,
+  "books": [
+    {
+      "gutenberg_id": 11,
+      "expected_title": "Alice's Adventures in Wonderland",
+      "detected_title": "Alice's Adventures in Wonderland",
+      "detected_author": "Lewis Carroll",
+      "filename": "pg11_alice_in_wonderland.txt",
+      "source_url": "https://www.gutenberg.org/ebooks/11.txt.utf-8",
+      "file_exists": true,
+      "actual_size_bytes": 174311,
+      "expected_size_bytes": 174311,
+      "size_matches_manifest": true,
+      "actual_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "expected_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "sha256_matches_manifest": true,
+      "utf8_valid": true,
+      "has_gutenberg_start_marker": true,
+      "has_gutenberg_end_marker": true,
+      "header_chars_detected": 910,
+      "footer_chars_detected": 18815,
+      "total_chars": 167712,
+      "body_chars": 147987,
+      "total_words": 30478,
+      "body_words": 27427,
+      "unique_body_words": 2575,
+      "type_token_ratio": 0.0939,
+      "avg_body_word_length": 3.94,
+      "paragraph_count": 817,
+      "duplicate_paragraphs_total": 8,
+      "duplicate_paragraphs_long_60plus": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "nul_char_count": 0,
+      "repeated_long_lines": [
+        [
+          "*      *      *      *      *      *      *",
+          6
+        ],
+        [
+          "Beau—ootiful Soo—oop!",
+          4
+        ],
+        [
+          "*      *      *      *      *      *",
+          3
+        ]
+      ],
+      "copyright_review_status": "human_legal_review_required",
+      "approved_for_training": false
+    },
+    {
+      "gutenberg_id": 84,
+      "expected_title": "Frankenstein; Or, The Modern Prometheus",
+      "detected_title": "Frankenstein; or, The modern Prometheus",
+      "detected_author": "Mary Wollstonecraft Shelley",
+      "filename": "pg84_frankenstein.txt",
+      "source_url": "https://www.gutenberg.org/ebooks/84.txt.utf-8",
+      "file_exists": true,
+      "actual_size_bytes": 448885,
+      "expected_size_bytes": 448885,
+      "size_matches_manifest": true,
+      "actual_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "expected_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "sha256_matches_manifest": true,
+      "utf8_valid": true,
+      "has_gutenberg_start_marker": true,
+      "has_gutenberg_end_marker": true,
+      "header_chars_detected": 1057,
+      "footer_chars_detected": 18822,
+      "total_chars": 446582,
+      "body_chars": 426703,
+      "total_words": 78399,
+      "body_words": 75328,
+      "unique_body_words": 6977,
+      "type_token_ratio": 0.0926,
+      "avg_body_word_length": 4.41,
+      "paragraph_count": 797,
+      "duplicate_paragraphs_total": 4,
+      "duplicate_paragraphs_long_60plus": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "nul_char_count": 0,
+      "repeated_long_lines": [
+        [
+          "_To Mrs. Saville, England._",
+          4
+        ]
+      ],
+      "copyright_review_status": "human_legal_review_required",
+      "approved_for_training": false
+    },
+    {
+      "gutenberg_id": 1342,
+      "expected_title": "Pride and Prejudice",
+      "detected_title": "Pride and Prejudice",
+      "detected_author": "Jane Austen",
+      "filename": "pg1342_pride_and_prejudice.txt",
+      "source_url": "https://www.gutenberg.org/ebooks/1342.txt.utf-8",
+      "file_exists": true,
+      "actual_size_bytes": 772479,
+      "expected_size_bytes": 772479,
+      "size_matches_manifest": true,
+      "actual_sha256": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+      "expected_sha256": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+      "sha256_matches_manifest": true,
+      "utf8_valid": true,
+      "has_gutenberg_start_marker": true,
+      "has_gutenberg_end_marker": true,
+      "header_chars_detected": 1034,
+      "footer_chars_detected": 18863,
+      "total_chars": 763177,
+      "body_chars": 743280,
+      "total_words": 131642,
+      "body_words": 128565,
+      "unique_body_words": 6729,
+      "type_token_ratio": 0.0523,
+      "avg_body_word_length": 4.39,
+      "paragraph_count": 2509,
+      "duplicate_paragraphs_total": 181,
+      "duplicate_paragraphs_long_60plus": 1,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "nul_char_count": 0,
+      "repeated_long_lines": [
+        [
+          "[_Copyright 1894 by George Allen._]]",
+          32
+        ]
+      ],
+      "copyright_review_status": "human_legal_review_required",
+      "approved_for_training": false
+    }
+  ]
+}

@@ -7,8 +7,7 @@ from bhondu_ai.tokenizer import BPETokenizer
 
 def main() -> None:
     tokenizer = BPETokenizer.load("data/tokenizer")
-    print(f"Bhondu AI BPE Tokenizer loaded (vocab_size={tokenizer.get_vocab_size()})")
-    print("Type text to encode/decode, or press Enter / Ctrl+C to exit.\n")
+    print(f"loaded vocab: {tokenizer.get_vocab_size()}\n")
 
     while True:
         try:

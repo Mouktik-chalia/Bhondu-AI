@@ -1,0 +1,128 @@
+{
+  "schema_version": 46,
+  "generated_at": "2026-12-24T09:10:35.542976+00:00",
+  "downloads_executed": false,
+  "downloads_enabled_default": false,
+  "official_license_url": "https://openstax.org/license",
+  "dataset_separation_policy": "OpenStax content is labeled origin_type='licensed_third_party', authoring_type='human_authored', dataset_stream='pretraining_text'. Never mix directly with synthetic Hinglish SFT data.",
+  "summary": {
+    "candidate_books": 3,
+    "approved_books": 0,
+    "pending_books": 3
+  },
+  "gate_checks_dry_run": [
+    {
+      "book_id": "openstax_intro_python",
+      "allowed": false,
+      "mode": "blocked",
+      "reasons": [
+        "approval_status='PENDING_SOURCE_REVIEW' (must be 'APPROVED')",
+        "download_enabled is not True",
+        "edition_verified is not True",
+        "missing reviewer_id",
+        "invalid or missing approval_date (YYYY-MM-DD)"
+      ]
+    },
+    {
+      "book_id": "openstax_university_physics_v1",
+      "allowed": false,
+      "mode": "blocked",
+      "reasons": [
+        "approval_status='PENDING_SOURCE_REVIEW' (must be 'APPROVED')",
+        "download_enabled is not True",
+        "edition_verified is not True",
+        "missing reviewer_id",
+        "invalid or missing approval_date (YYYY-MM-DD)"
+      ]
+    },
+    {
+      "book_id": "openstax_psychology_2e",
+      "allowed": false,
+      "mode": "blocked",
+      "reasons": [
+        "approval_status='PENDING_SOURCE_REVIEW' (must be 'APPROVED')",
+        "download_enabled is not True",
+        "edition_verified is not True",
+        "missing reviewer_id",
+        "invalid or missing approval_date (YYYY-MM-DD)"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "book_id": "openstax_intro_python",
+      "title": "Introduction to Python Programming",
+      "source_url": "https://openstax.org/details/books/introduction-python-programming",
+      "license_url": "https://openstax.org/license",
+      "license_name": "CC-BY-4.0",
+      "edition_info": "Verify exact current edition/revision on OpenStax page before approval.",
+      "edition_verified": false,
+      "origin_type": "licensed_third_party",
+      "authoring_type": "human_authored",
+      "dataset_stream": "pretraining_text",
+      "attribution_text": "Credit OpenStax, 'Introduction to Python Programming', Rice University, licensed under CC BY 4.0 (https://openstax.org/license).",
+      "third_party_exclusions": [
+        "Third-party figures, screenshots, and images marked with non-CC-BY credits",
+        "Trademarked logos/branding (OpenStax/Rice University)",
+        "External linked websites and third-party sidebars"
+      ],
+      "estimated_words": null,
+      "estimated_words_note": "Unverified prior to download (do not fabricate estimates).",
+      "why_useful_for_bhondu": "Clear, structured English programming explanations, examples, and step-by-step problem solving aligned with Bhondu AI's tech/coding capabilities.",
+      "approval_status": "PENDING_SOURCE_REVIEW",
+      "download_enabled": false,
+      "reviewer_id": "",
+      "approval_date": ""
+    },
+    {
+      "book_id": "openstax_university_physics_v1",
+      "title": "University Physics Volume 1",
+      "source_url": "https://openstax.org/details/books/university-physics-volume-1",
+      "license_url": "https://openstax.org/license",
+      "license_name": "CC-BY-4.0",
+      "edition_info": "Verify exact current edition/revision on OpenStax page before approval.",
+      "edition_verified": false,
+      "origin_type": "licensed_third_party",
+      "authoring_type": "human_authored",
+      "dataset_stream": "pretraining_text",
+      "attribution_text": "Credit OpenStax, 'University Physics Volume 1', Rice University, licensed under CC BY 4.0 (https://openstax.org/license).",
+      "third_party_exclusions": [
+        "Third-party photographs, diagrams, and figures with separate credits",
+        "Trademarked logos/branding",
+        "Separately credited quotes, simulations, or external links"
+      ],
+      "estimated_words": null,
+      "estimated_words_note": "Unverified prior to download (do not fabricate estimates).",
+      "why_useful_for_bhondu": "High-quality scientific reasoning, cause-and-effect explanations, and mathematical prose supporting general factual reliability.",
+      "approval_status": "PENDING_SOURCE_REVIEW",
+      "download_enabled": false,
+      "reviewer_id": "",
+      "approval_date": ""
+    },
+    {
+      "book_id": "openstax_psychology_2e",
+      "title": "Psychology 2e",
+      "source_url": "https://openstax.org/details/books/psychology-2e",
+      "license_url": "https://openstax.org/license",
+      "license_name": "CC-BY-4.0",
+      "edition_info": "2e (verify exact revision hash/date on OpenStax page before approval).",
+      "edition_verified": false,
+      "origin_type": "licensed_third_party",
+      "authoring_type": "human_authored",
+      "dataset_stream": "pretraining_text",
+      "attribution_text": "Credit OpenStax, 'Psychology 2e', Rice University, licensed under CC BY 4.0 (https://openstax.org/license).",
+      "third_party_exclusions": [
+        "Third-party images, figures, and clinical illustrations with separate credits",
+        "Separately copyrighted excerpts or case-study media",
+        "Trademarked logos/branding"
+      ],
+      "estimated_words": null,
+      "estimated_words_note": "Unverified prior to download (do not fabricate estimates).",
+      "why_useful_for_bhondu": "Accessible, everyday explanatory English covering human behavior, learning, communication, and practical concepts.",
+      "approval_status": "PENDING_SOURCE_REVIEW",
+      "download_enabled": false,
+      "reviewer_id": "",
+      "approval_date": ""
+    }
+  ]
+}

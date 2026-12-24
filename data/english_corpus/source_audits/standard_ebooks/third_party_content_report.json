@@ -1,0 +1,560 @@
+{
+  "title_count": 100,
+  "translation_or_derivative_titles": [
+    "a-a-milne/when-we-were-very-young",
+    "agatha-christie/partners-in-crime",
+    "ann-radcliffe/the-italian",
+    "arthur-conan-doyle/sir-nigel",
+    "benito-perez-galdos/saragossa/minna-caroline-smith",
+    "charles-brockden-brown/wieland",
+    "confucius/analects/james-legge",
+    "david-hume/a-treatise-of-human-nature",
+    "dorothy-m-richardson/deadlock",
+    "dorothy-m-richardson/interim",
+    "edgar-saltus/the-perfume-of-eros",
+    "edmund-burke/reflections-on-the-revolution-in-france",
+    "fergus-hume/the-green-mummy",
+    "george-eliot/romola",
+    "george-macdonald/if-i-had-a-father",
+    "gustave-flaubert/sentimental-education/m-walter-dunne",
+    "h-g-wells/the-wheels-of-chance",
+    "harry-harrison/short-fiction",
+    "henry-seton-merriman/barlasch-of-the-guard",
+    "henry-seton-merriman/the-sowers",
+    "henry-seton-merriman/the-vultures",
+    "henry-van-dyke-jr/the-house-of-rimmon",
+    "j-storer-clouston/the-man-from-the-clouds",
+    "john-buchan/short-fiction",
+    "john-donne/poetry",
+    "john-gay/the-beggars-opera",
+    "joseph-conrad/suspense",
+    "joseph-conrad/the-rescue",
+    "maria-lowell/poetry",
+    "mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+    "noel-coward/hay-fever",
+    "noel-loomis/short-science-fiction",
+    "pauline-e-hopkins/contending-forces",
+    "pauline-e-hopkins/of-one-blood",
+    "rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+    "ring-lardner/fred-gross-stories",
+    "rudyard-kipling/captains-courageous",
+    "sabine-baring-gould/mehalah",
+    "selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard",
+    "siegfried-sassoon/memoirs-of-an-infantry-officer",
+    "thomas-mann/short-fiction/various-translators",
+    "w-e-b-du-bois/the-quest-of-the-silver-fleece"
+  ],
+  "all_titles_require_component_review": true,
+  "component_categories": [
+    "translations",
+    "introductions",
+    "annotations",
+    "notes",
+    "editorial additions",
+    "illustrations",
+    "photographs",
+    "maps"
+  ],
+  "titles": [
+    {
+      "document_id": "a-a-milne/when-we-were-very-young",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "a-e-w-mason/the-house-of-the-arrow",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "a-e-w-mason/the-prisoner-in-the-opal",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "agatha-christie/partners-in-crime",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "ameen-rihani/the-book-of-khalid",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "ann-radcliffe/the-italian",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "anna-katharine-green/hand-and-ring",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "anton-chekhov/ivanov/constance-garnett",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "aristophanes/the-birds/the-athenian-society",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "arthur-b-reeve/craig-kennedy-stories",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "arthur-conan-doyle/brigadier-gerard-stories",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "arthur-conan-doyle/sir-nigel",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "arthur-ransome/racundras-first-cruise",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "benito-perez-galdos/saragossa/minna-caroline-smith",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "c-h-spurgeon/the-art-of-illustration",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "carolyn-wells/the-gold-bag",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "charles-brockden-brown/wieland",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "charles-dickens/the-mystery-of-edwin-drood",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "charles-kingsley/hypatia",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "charlotte-m-yonge/the-clever-woman-of-the-family",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "confucius/analects/james-legge",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "d-l-moody/the-way-to-god-and-how-to-find-it",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "david-hume/a-treatise-of-human-nature",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "david-hume/an-enquiry-concerning-the-principles-of-morals",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "dorothy-m-richardson/deadlock",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "dorothy-m-richardson/interim",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "dorothy-m-richardson/oberland",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "dorothy-m-richardson/revolving-lights",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "dorothy-m-richardson/the-trap",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "e-nesbit/beautiful-stories-from-shakespeare",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "edgar-rice-burroughs/a-fighting-man-of-mars",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "edgar-rice-burroughs/pirates-of-venus",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "edgar-rice-burroughs/the-cave-girl",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "edgar-saltus/short-fiction",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "edgar-saltus/the-perfume-of-eros",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "edmund-burke/reflections-on-the-revolution-in-france",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "ernst-junger/the-storm-of-steel/basil-creighton",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "fergus-hume/the-green-mummy",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "franklin-w-dixon/the-great-airport-mystery",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "george-eliot/romola",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "george-macdonald/if-i-had-a-father",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "george-macdonald/within-and-without",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "gustave-flaubert/sentimental-education/m-walter-dunne",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "h-c-mcneile/the-black-gang",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "h-c-mcneile/the-final-count",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "h-c-mcneile/the-third-round",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "h-g-wells/the-wheels-of-chance",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "harry-harrison/short-fiction",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "heinrich-kramer/malleus-maleficarum/montague-summers",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "henry-seton-merriman/barlasch-of-the-guard",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "henry-seton-merriman/suspense",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "henry-seton-merriman/the-sowers",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "henry-seton-merriman/the-vultures",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "henry-seton-merriman/with-edged-tools",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "henry-van-dyke-jr/the-house-of-rimmon",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "henry-wade/the-duke-of-yorks-steps",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "herbert-gorman/the-place-called-dagon",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "herman-whitaker/the-mystery-of-the-barranca",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "italo-svevo/confessions-of-zeno/beryl-de-zoete",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "j-j-connington/nemesis-at-raynham-parva",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "j-storer-clouston/the-man-from-the-clouds",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "james-branch-cabell/the-line-of-love",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "jane-c-loudon/the-mummy",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "john-buchan/short-fiction",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "john-donne/poetry",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "john-gay/the-beggars-opera",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "john-meade-falkner/the-lost-stradivarius",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "joseph-conrad/short-fiction",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "joseph-conrad/suspense",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "joseph-conrad/the-rescue",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "kahlil-gibran/jesus-the-son-of-man",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "karel-capek/krakatit/lawrence-hyde",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "l-frank-baum/the-emerald-city-of-oz",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "maria-lowell/poetry",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "marie-belloc-lowndes/the-chink-in-the-armour",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "mourning-dove/cogewea-the-half-blood",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "noel-coward/hay-fever",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "noel-loomis/short-science-fiction",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "pauline-e-hopkins/contending-forces",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "pauline-e-hopkins/of-one-blood",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "ring-lardner/fred-gross-stories",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "robert-hugh-benson/the-necromancers",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "rudyard-kipling/captains-courageous",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "sabine-baring-gould/mehalah",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "selma-lagerlof/the-emperor-of-portugallia/velma-swanston-howard",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "seneca/moral-letters-to-lucilius/richard-m-gummere",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "siegfried-sassoon/memoirs-of-an-infantry-officer",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "sutton-e-griggs/overshadowed",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "theodore-roosevelt/outdoor-pastimes-of-an-american-hunter",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "thomas-mann/short-fiction/various-translators",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "w-e-b-du-bois/the-quest-of-the-silver-fleece",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    },
+    {
+      "document_id": "w-h-davies/the-autobiography-of-a-super-tramp",
+      "potentially_protected_supplementary_content": true,
+      "evidence": "Official page metadata was insufficient to clear supplementary components."
+    }
+  ]
+}
