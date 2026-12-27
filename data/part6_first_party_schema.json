@@ -1,0 +1,71 @@
+{
+  "schema_version": "6.0",
+  "purpose": "Reusable first-party data ingestion schema for Bhondu AI Part 6+ (English & Roman Hinglish, text-only).",
+  "required_fields": [
+    "record_id",
+    "conversation_id",
+    "category",
+    "language",
+    "messages",
+    "source_name",
+    "source_url",
+    "source_revision",
+    "license",
+    "rights_status",
+    "provenance_type",
+    "synthetic_or_human",
+    "quality_status",
+    "reviewer_id",
+    "creation_timestamp",
+    "split_group_id"
+  ],
+  "allowed_categories": [
+    "A_everyday_conversation",
+    "B_emotional_empathy",
+    "C_multi_turn_context",
+    "D_instruction_following",
+    "E_factual_qa",
+    "F_unknown_hallucination",
+    "G_humor_jokes_puns",
+    "H_playful_flirting",
+    "I_boundaries_respectful",
+    "J_lists_formatting"
+  ],
+  "allowed_languages": ["en", "roman_hinglish"],
+  "allowed_rights_statuses": ["APPROVED", "QUARANTINED", "REJECTED"],
+  "allowed_provenance_types": [
+    "first_party_human_written",
+    "first_party_human_reviewed",
+    "synthetic_generated",
+    "third_party_verified",
+    "third_party_unverified"
+  ],
+  "part6_unique_targets": {
+    "A_everyday_conversation": 2000,
+    "B_emotional_empathy": 1000,
+    "C_multi_turn_context": 1500,
+    "D_instruction_following": 2000,
+    "E_factual_qa": 2000,
+    "F_unknown_hallucination": 500,
+    "G_humor_jokes_puns": 500,
+    "H_playful_flirting": 500,
+    "I_boundaries_respectful": 500,
+    "J_lists_formatting": 1000
+  },
+  "flirting_and_boundary_collection_spec": {
+    "no_copyrighted_media_dialogue": true,
+    "no_nsfw_or_explicit_content": true,
+    "label_synthetic_honestly": true,
+    "require_human_review_before_approval": true,
+    "scenario_buckets": [
+      "light_compliments_english",
+      "light_compliments_roman_hinglish",
+      "playful_teasing_friends",
+      "date_and_vibe_banter",
+      "smooth_reply_to_compliment",
+      "graceful_rejection_acceptance",
+      "strict_friendly_pivot",
+      "no_jokes_serious_pivot"
+    ]
+  }
+}

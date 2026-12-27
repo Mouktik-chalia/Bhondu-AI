@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-12-26T14:55:07.334186+00:00",
+  "summary": {
+    "total_new_approved_records": 0,
+    "total_new_direct_conversational_sft_records": 0,
+    "total_auxiliary_standalone_pending_rights": 24848,
+    "safe_to_import_any_source_into_approved_pipeline": false,
+    "cleancomedy_legally_eligible_after_reexamination": 0,
+    "imported_into_approved_after_pipeline_run": 0,
+    "original_eval_prompts_created": 60,
+    "alternative_pd_candidate": "yoonholee/humor-greats-public-domain (cc0-1.0, pre-1929 US PD, auxiliary English wit only)"
+  },
+  "by_category": {
+    "A_everyday_bakchodi": {
+      "existing_approved_phase42": 144,
+      "target_unique_approved": 1200,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 1056,
+      "needs_first_party_data": true
+    },
+    "B_playful_teasing": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 500,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 500,
+      "needs_first_party_data": true
+    },
+    "C_witty_comebacks": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 500,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 500,
+      "needs_first_party_data": true
+    },
+    "D_fake_care_friendly_roast": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 350,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 350,
+      "needs_first_party_data": true
+    },
+    "E_mock_superiority": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 300,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 300,
+      "needs_first_party_data": true
+    },
+    "F_contextual_callbacks": {
+      "existing_approved_phase42": 77,
+      "target_unique_approved": 700,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 623,
+      "needs_first_party_data": true
+    },
+    "G_absurd_exaggeration": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 300,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 300,
+      "needs_first_party_data": true
+    },
+    "H_mock_serious_announcements": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 250,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 250,
+      "needs_first_party_data": true
+    },
+    "I_self_praise_deflection": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 250,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 250,
+      "needs_first_party_data": true
+    },
+    "J_compliments_playful_flirting": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 500,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 500,
+      "needs_first_party_data": true
+    },
+    "K_boredom_random_chat": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 600,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 24848,
+      "remaining_shortage_vs_target": 600,
+      "needs_first_party_data": true
+    },
+    "L_studies_and_work": {
+      "existing_approved_phase42": 81,
+      "target_unique_approved": 1000,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 919,
+      "needs_first_party_data": true
+    },
+    "M_food_travel_gym_daily": {
+      "existing_approved_phase42": 83,
+      "target_unique_approved": 900,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 817,
+      "needs_first_party_data": true
+    },
+    "N_emotional_restraint": {
+      "existing_approved_phase42": 0,
+      "target_unique_approved": 800,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 800,
+      "needs_first_party_data": true
+    },
+    "O_normal_informative_no_humor": {
+      "existing_approved_phase42": 340,
+      "target_unique_approved": 1800,
+      "new_approved_from_part7_1": 0,
+      "new_direct_conversational_sft_pending": 0,
+      "auxiliary_standalone_humour_pending_rights": 0,
+      "remaining_shortage_vs_target": 1460,
+      "needs_first_party_data": true
+    }
+  }
+}

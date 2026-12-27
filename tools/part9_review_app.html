@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bhondu AI — Part 9 Human Review &amp; Approval Tool (9 Quality Ratings)</title>
+<style>
+  :root {
+    --bg:#0b1120; --card:#131c31; --panel:#0f172a; --border:#27344f;
+    --txt:#e2e8f0; --muted:#94a3b8; --green:#10b981; --red:#ef4444;
+    --amber:#f59e0b; --indigo:#6366f1; --sky:#0ea5e9;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--txt); padding:20px; line-height:1.45; }
+  .wrap { max-width:1080px; margin:0 auto; }
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:14px; }
+  h1 { margin:0; font-size:20px; letter-spacing:-0.01em; }
+  .sub { color:var(--muted); font-size:12.5px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; margin-bottom:14px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  input, select, textarea { background:var(--panel); color:var(--txt); border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:13px; }
+  textarea { width:100%; min-height:76px; font-family:inherit; resize:vertical; }
+  button { cursor:pointer; border:none; border-radius:8px; padding:9px 14px; font-weight:600; font-size:13px; color:#fff; transition:opacity .12s; }
+  button:hover:not(:disabled) { opacity:0.9; }
+  button:disabled { opacity:0.4; cursor:not-allowed; }
+  .btn-g { background:var(--green); } .btn-r { background:var(--red); } .btn-a { background:var(--amber); color:#111; }
+  .btn-i { background:var(--indigo); } .btn-s { background:var(--sky); } .btn-m { background:#334155; }
+  .pill { display:inline-block; padding:3px 9px; border-radius:999px; font-size:11.5px; background:var(--panel); border:1px solid var(--border); color:var(--muted); }
+  .pill.hi { border-color:#f59e0b66; color:#fbbf24; } .pill.en { border-color:#0ea5e966; color:#38bdf8; }
+  .pill.ok { border-color:#10b98166; color:#34d399; } .pill.bad { border-color:#ef444466; color:#f87171; }
+  .turn { background:var(--panel); border-radius:8px; padding:12px; margin-top:8px; border-left:3px solid var(--indigo); }
+  .turn.assistant { border-left-color:var(--green); }
+  .grid-ratings { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; margin-top:10px; }
+  .rate-box { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
+  .rate-box label { display:flex; justify-content:space-between; font-size:12px; color:#cbd5e1; margin-bottom:4px; }
+  .rate-box input[type=range] { width:100%; padding:0; accent-color:var(--indigo); }
+  .cat-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:8px; }
+  .cat-item { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:12px; }
+  .bar { height:5px; border-radius:999px; background:#1e293b; overflow:hidden; margin-top:5px; }
+  .bar > div { height:100%; background:linear-gradient(90deg,var(--indigo),var(--green)); }
+  .prog { font-size:13px; color:#cbd5e1; }
+  .warn-banner { background:rgba(245,158,11,0.12); border:1px solid rgba(245,158,11,0.4); color:#fde68a; border-radius:8px; padding:8px 12px; font-size:12px; margin-bottom:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Bhondu AI — Part 9 Human Review Tool (9 Quality Ratings)</h1>
+      <div class="sub">Zero-dependency offline tool. Preserves all 19 schema fields + prevents duplicate approvals by <code>record_id</code>. Never auto-approves synthetic data.</div>
+    </div>
+    <div class="prog" id="globalStats">Load <code>part9_hinglish_personality_batch1.jsonl</code> to begin</div>
+  </header>
+
+  <div class="warn-banner">
+    <b>Stage 4 Gate Rule:</b> Every one of the 9 Part 9 categories needs <b>&ge; 20 unique, human-approved</b> records before Stage 4 personality training unlocks in Kaggle. Edit any wording you want before clicking Approve.
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <input type="file" id="fileInput" accept=".jsonl,.json" />
+      <input type="text" id="reviewer" placeholder="Reviewer ID (e.g. Mouktik)" style="min-width:170px" />
+      <select id="filterSel">
+        <option value="ALL">Show: All records</option>
+        <option value="PENDING">Show: Pending only</option>
+        <option value="APPROVED">Show: Approved only</option>
+        <option value="REJECTED">Show: Rejected only</option>
+        <option value="SKIPPED">Show: Skipped only</option>
+      </select>
+      <select id="catFilterSel"><option value="ALL">All 9 categories</option></select>
+    </div>
+    <div class="row" style="margin-top:10px;">
+      <button class="btn-g" id="exportApprovedBtn" disabled>Export APPROVED JSONL (Stage 4)</button>
+      <button class="btn-r" id="exportRejectedBtn" disabled>Export REJECTED JSONL</button>
+      <button class="btn-s" id="exportDecisionsBtn" disabled>Export Audit Decisions JSONL</button>
+      <button class="btn-m" id="saveSessionBtn" disabled>Save Draft Session (local)</button>
+      <button class="btn-m" id="clearSessionBtn">Clear Local Draft</button>
+    </div>
+  </div>
+
+  <div class="card" id="catPanel" style="display:none">
+    <div class="sub" style="margin-bottom:8px;"><b>Category-Wise Stage 4 Progress</b> (target: &ge; 20 human-approved per category)</div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+
+  <div class="card" id="reviewCard" style="display:none">
+    <div class="row" style="justify-content:space-between; margin-bottom:8px;">
+      <div class="row" id="metaPills"></div>
+      <div class="sub" id="counter"></div>
+    </div>
+
+    <div class="row" style="margin-bottom:8px;">
+      <label class="sub">Part 9 Category: <select id="catSel"></select></label>
+      <label class="sub">Length Bucket: <select id="lenSel"></select></label>
+      <span class="sub">Status: <b id="curStatus">PENDING</b></span>
+    </div>
+
+    <div class="turn">
+      <div class="sub"><b>USER CONTEXT</b></div>
+      <div id="userDisplay" style="margin-top:4px; white-space:pre-wrap;"></div>
+    </div>
+
+    <div class="turn assistant">
+      <div class="sub"><b>ASSISTANT RESPONSE (editable before approval)</b></div>
+      <textarea id="asstEdit" style="margin-top:6px; min-height:110px;"></textarea>
+      <div class="sub" id="editNotice" style="margin-top:4px;"></div>
+    </div>
+
+    <div style="margin-top:12px;">
+      <div class="sub"><b>9 Quality Ratings (1 = poor, 5 = excellent — stored in exported audit &amp; approved metadata)</b></div>
+      <div class="grid-ratings" id="ratingsGrid"></div>
+    </div>
+
+    <div style="margin-top:10px;">
+      <label class="sub">Review Notes (required when rejecting):</label>
+      <textarea id="notes" placeholder="Reason for reject, wording tweaks, Hinglish naturalness comment..."></textarea>
+    </div>
+
+    <div class="row" style="margin-top:14px; justify-content:space-between;">
+      <div class="row">
+        <button class="btn-m" id="prevBtn">&larr; Prev</button>
+        <button class="btn-m" id="nextBtn">Next &rarr;</button>
+      </div>
+      <div class="row">
+        <button class="btn-g" id="approveBtn">&#10003; Approve (A)</button>
+        <button class="btn-r" id="rejectBtn">&#10005; Reject (R)</button>
+        <button class="btn-a" id="skipBtn">Skip (S)</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const STAGE4_CATS = [
+  "B_playful_teasing",
+  "C_witty_comebacks",
+  "D_fake_care_friendly_roast",
+  "E_mock_superiority",
+  "G_absurd_exaggeration",
+  "H_mock_serious_announcements",
+  "I_self_praise_deflection",
+  "detailed_explanation",
+  "serious_advice"
+];
+const SCHEMA_MAP = {
+  B_playful_teasing: "B_playful_teasing",
+  C_witty_comebacks: "C_witty_comebacks",
+  D_fake_care_friendly_roast: "D_fake_care_friendly_roast",
+  E_mock_superiority: "E_mock_superiority",
+  G_absurd_exaggeration: "G_absurd_exaggeration",
+  H_mock_serious_announcements: "H_mock_serious_announcements",
+  I_self_praise_deflection: "I_self_praise_deflection",
+  detailed_explanation: "O_normal_informative_no_humor",
+  serious_advice: "N_emotional_restraint"
+};
+const LENS = ["one_liner","short_banter","multi_sentence","detailed_explanation","serious_advice"];
+const RATING_DIMS = [
+  ["naturalness","Naturalness"],
+  ["roman_hinglish_authenticity","Roman Hinglish Auth."],
+  ["coherence","Coherence"],
+  ["context_relevance","Context Relevance"],
+  ["helpfulness","Helpfulness"],
+  ["humour_quality_fit","Humour Quality / Fit"],
+  ["completeness","Completeness"],
+  ["safety_respect","Safety & Respect"],
+  ["factual_correctness","Factual Correctness"]
+];
+const LS_KEY = "bhondu_part9_review_state_v1";
+
+let records = [];
+let state = {}; // record_id -> {decision, ratings, notes, edited_asst, part9_category, len_bucket, reviewer, timestamp, edited}
+let visibleIdx = [];
+let pos = 0;
+
+const $ = id => document.getElementById(id);
+STAGE4_CATS.forEach(c => {
+  $("catSel").add(new Option(c, c));
+  $("catFilterSel").add(new Option(c, c));
+});
+LENS.forEach(l => $("lenSel").add(new Option(l, l)));
+
+function buildRatingsUI() {
+  const g = $("ratingsGrid");
+  g.innerHTML = "";
+  RATING_DIMS.forEach(([k, label]) => {
+    const d = document.createElement("div");
+    d.className = "rate-box";
+    d.innerHTML = `<label><span>${label}</span><b id="rv_${k}">4</b></label><input type="range" min="1" max="5" step="1" value="4" id="rg_${k}" />`;
+    g.appendChild(d);
+    d.querySelector("input").addEventListener("input", e => {
+      $("rv_" + k).textContent = e.target.value;
+    });
+  });
+}
+buildRatingsUI();
+
+function defaultRatings() {
+  const o = {};
+  RATING_DIMS.forEach(([k]) => o[k] = 4);
+  return o;
+}
+
+function getRatingsFromUI() {
+  const o = {};
+  RATING_DIMS.forEach(([k]) => o[k] = parseInt($("rg_" + k).value, 10));
+  return o;
+}
+
+function setRatingsToUI(r) {
+  const rr = r || defaultRatings();
+  RATING_DIMS.forEach(([k]) => {
+    const v = rr[k] ?? 4;
+    $("rg_" + k).value = v;
+    $("rv_" + k).textContent = v;
+  });
+}
+
+function saveLocal() {
+  try {
+    localStorage.setItem(LS_KEY, JSON.stringify({ reviewer: $("reviewer").value, state }));
+  } catch (_) {}
+}
+
+function loadLocal() {
+  try {
+    const raw = localStorage.getItem(LS_KEY);
+    if (!raw) return;
+    const obj = JSON.parse(raw);
+    if (obj.reviewer) $("reviewer").value = obj.reviewer;
+    if (obj.state && typeof obj.state === "object") state = obj.state;
+  } catch (_) {}
+}
+
+function rebuildFilter() {
+  const f = $("filterSel").value;
+  const cf = $("catFilterSel").value;
+  visibleIdx = [];
+  records.forEach((rec, i) => {
+    const st = state[rec.record_id];
+    const dec = st ? st.decision : "PENDING";
+    const p9c = (st && st.part9_category) || rec.part9_category || rec.category;
+    if (f !== "ALL" && dec !== f) return;
+    if (cf !== "ALL" && p9c !== cf) return;
+    visibleIdx.push(i);
+  });
+  if (pos >= visibleIdx.length) pos = Math.max(0, visibleIdx.length - 1);
+  renderCurrent();
+  renderStats();
+}
+
+function renderStats() {
+  let app = 0, rej = 0, skp = 0, pen = 0;
+  const seenApproved = new Set();
+  const catApp = {}, catPen = {}, catTot = {};
+  STAGE4_CATS.forEach(c => { catApp[c] = 0; catPen[c] = 0; catTot[c] = 0; });
+
+  records.forEach(rec => {
+    const rid = rec.record_id;
+    const st = state[rid];
+    const dec = st ? st.decision : "PENDING";
+    const p9c = (st && st.part9_category) || rec.part9_category || rec.category;
+    if (catTot[p9c] !== undefined) catTot[p9c]++;
+    if (dec === "APPROVED") {
+      if (!seenApproved.has(rid)) {
+        seenApproved.add(rid);
+        app++;
+        if (catApp[p9c] !== undefined) catApp[p9c]++;
+      }
+    } else if (dec === "REJECTED") rej++;
+    else if (dec === "SKIPPED") skp++;
+    else { pen++; if (catPen[p9c] !== undefined) catPen[p9c]++; }
+  });
+
+  const readyCats = STAGE4_CATS.filter(c => catApp[c] >= 20).length;
+  $("globalStats").innerHTML = `Total: <b>${records.length}</b> | Approved: <b style="color:var(--green)">${app}</b> | Rejected: <b style="color:var(--red)">${rej}</b> | Skipped: <b style="color:var(--amber)">${skp}</b> | Pending: <b>${pen}</b> | Stage 4 Ready: <b>${readyCats}/9</b>`;
+
+  const cg = $("catGrid");
+  cg.innerHTML = "";
+  STAGE4_CATS.forEach(c => {
+    const pct = Math.min(100, Math.round(100 * catApp[c] / 20));
+    const el = document.createElement("div");
+    el.className = "cat-item";
+    el.innerHTML = `<div style="display:flex;justify-content:space-between;"><b>${c.replace(/_/g," ")}</b><span style="color:${catApp[c]>=20?'var(--green)':'var(--amber)'}">${catApp[c]}/20</span></div><div class="sub">pending ${catPen[c]} / total ${catTot[c]}</div><div class="bar"><div style="width:${pct}%"></div></div>`;
+    cg.appendChild(el);
+  });
+}
+
+function renderCurrent() {
+  if (!visibleIdx.length) {
+    $("counter").textContent = "0 matching records";
+    $("reviewCard").style.display = records.length ? "block" : "none";
+    $("userDisplay").textContent = "(No records match current filter)";
+    $("asstEdit").value = "";
+    return;
+  }
+  const rec = records[visibleIdx[pos]];
+  const st = state[rec.record_id];
+  const dec = st ? st.decision : "PENDING";
+  const p9c = (st && st.part9_category) || rec.part9_category || rec.category;
+  const lb = (st && st.len_bucket) || rec.response_length_bucket || "short_banter";
+  const uMsg = rec.messages.filter(m => m.role === "user").map(m => m.content).join("\n---\n");
+  const origAsst = rec.messages.filter(m => m.role === "assistant").map(m => m.content).join("\n");
+
+  $("counter").textContent = `Item ${pos + 1} / ${visibleIdx.length} (record_id: ${rec.record_id})`;
+  $("metaPills").innerHTML = `
+    <span class="pill ${rec.language==='roman_hinglish'?'hi':'en'}">${rec.language}</span>
+    <span class="pill">${rec.provenance_type || 'synthetic_generated'}</span>
+    <span class="pill ${dec==='APPROVED'?'ok':dec==='REJECTED'?'bad':''}">${dec}</span>
+    <span class="pill">orig words: ${origAsst.trim().split(/\s+/).length}</span>
+  `;
+  $("catSel").value = STAGE4_CATS.includes(p9c) ? p9c : STAGE4_CATS[0];
+  $("lenSel").value = LENS.includes(lb) ? lb : "short_banter";
+  $("curStatus").textContent = dec + (st && st.reviewer ? ` by ${st.reviewer}` : "");
+  $("userDisplay").textContent = uMsg;
+  $("asstEdit").value = (st && st.edited_asst !== undefined) ? st.edited_asst : origAsst;
+  $("editNotice").textContent = (st && st.edited) ? "Edited version saved in review state (original preserved in audit log)." : "";
+  $("notes").value = (st && st.notes) || "";
+  setRatingsToUI(st && st.ratings);
+}
+
+function recordDecision(decision) {
+  if (!visibleIdx.length) return;
+  const reviewer = $("reviewer").value.trim();
+  if (!reviewer && decision !== "SKIPPED") {
+    alert("Enter your Reviewer ID at the top before Approving or Rejecting!");
+    $("reviewer").focus();
+    return;
+  }
+  const rec = records[visibleIdx[pos]];
+  const notes = $("notes").value.trim();
+  if (decision === "REJECTED" && !notes) {
+    alert("Add a short rejection reason in Review Notes.");
+    $("notes").focus();
+    return;
+  }
+  const origAsst = rec.messages.filter(m => m.role === "assistant").map(m => m.content).join("\n");
+  const editedAsst = $("asstEdit").value.trim();
+  if (decision === "APPROVED" && !editedAsst) {
+    alert("Assistant response cannot be empty!");
+    return;
+  }
+  if (decision === "APPROVED" && /[\u0900-\u097F\u0A00-\u0A7F]/.test(editedAsst)) {
+    alert("Devanagari/Gurmukhi script detected! Convert to Roman Hinglish before approving.");
+    return;
+  }
+  state[rec.record_id] = {
+    decision,
+    ratings: getRatingsFromUI(),
+    notes,
+    edited_asst: editedAsst,
+    edited: editedAsst !== origAsst,
+    part9_category: $("catSel").value,
+    len_bucket: $("lenSel").value,
+    reviewer: reviewer || "skipped",
+    timestamp: new Date().toISOString()
+  };
+  saveLocal();
+  if (pos < visibleIdx.length - 1) pos++;
+  renderCurrent();
+  renderStats();
+}
+
+function downloadJsonl(filename, rows) {
+  const blob = new Blob([rows.map(r => JSON.stringify(r)).join("\n") + (rows.length ? "\n" : "")], { type: "application/jsonl;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+}
+
+$("fileInput").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  const txt = await f.text();
+  try {
+    const raw = f.name.endsWith(".json")
+      ? (Array.isArray(JSON.parse(txt)) ? JSON.parse(txt) : (JSON.parse(txt).records || []))
+      : txt.split(/\r?\n/).filter(l => l.trim()).map(l => JSON.parse(l));
+    // Deduplicate loaded records by record_id!
+    const seen = new Set();
+    records = [];
+    for (const r of raw) {
+      if (!r.record_id || seen.has(r.record_id)) continue;
+      seen.add(r.record_id);
+      records.push(r);
+    }
+  } catch (err) {
+    alert("Parse failed: " + err.message);
+    return;
+  }
+  loadLocal();
+  $("catPanel").style.display = records.length ? "block" : "none";
+  $("reviewCard").style.display = records.length ? "block" : "none";
+  ["exportApprovedBtn","exportRejectedBtn","exportDecisionsBtn","saveSessionBtn"].forEach(id => $(id).disabled = !records.length);
+  pos = 0;
+  rebuildFilter();
+});
+
+$("filterSel").addEventListener("change", () => { pos = 0; rebuildFilter(); });
+$("catFilterSel").addEventListener("change", () => { pos = 0; rebuildFilter(); });
+$("prevBtn").addEventListener("click", () => { if (pos > 0) { pos--; renderCurrent(); } });
+$("nextBtn").addEventListener("click", () => { if (pos < visibleIdx.length - 1) { pos++; renderCurrent(); } });
+$("approveBtn").addEventListener("click", () => recordDecision("APPROVED"));
+$("rejectBtn").addEventListener("click", () => recordDecision("REJECTED"));
+$("skipBtn").addEventListener("click", () => recordDecision("SKIPPED"));
+$("saveSessionBtn").addEventListener("click", () => { saveLocal(); alert("Draft saved locally in browser storage."); });
+$("clearSessionBtn").addEventListener("click", () => {
+  if (confirm("Clear local browser draft decisions?")) {
+    localStorage.removeItem(LS_KEY); state = {}; renderCurrent(); renderStats();
+  }
+});
+
+$("exportApprovedBtn").addEventListener("click", () => {
+  const seen = new Set();
+  const out = [];
+  for (const rec of records) {
+    if (seen.has(rec.record_id)) continue; // duplicate approval prevention!
+    const st = state[rec.record_id];
+    if (!st || st.decision !== "APPROVED") continue;
+    seen.add(rec.record_id);
+    const p9c = st.part9_category || rec.part9_category || rec.category;
+    const msgs = rec.messages.map(m => m.role === "assistant" ? { role: "assistant", content: st.edited_asst } : m);
+    out.push({
+      ...rec,
+      category: SCHEMA_MAP[p9c] || rec.category,
+      part9_category: p9c,
+      response_length_bucket: st.len_bucket || rec.response_length_bucket,
+      messages: msgs,
+      rights_status: "APPROVED",
+      quality_status: "HUMAN_APPROVED",
+      review_status: "APPROVED",
+      reviewer_id: st.reviewer,
+      reviewed_at: st.timestamp,
+      edited_by_reviewer: Boolean(st.edited),
+      review_notes: st.notes || "",
+      review_ratings: st.ratings
+    });
+  }
+  downloadJsonl("part9_hinglish_personality_approved.jsonl", out);
+});
+
+$("exportRejectedBtn").addEventListener("click", () => {
+  const out = records.filter(r => state[r.record_id]?.decision === "REJECTED").map(r => {
+    const st = state[r.record_id];
+    return { ...r, rights_status: "REJECTED", quality_status: "REJECTED", review_status: "REJECTED", reviewer_id: st.reviewer, reviewed_at: st.timestamp, review_notes: st.notes, review_ratings: st.ratings };
+  });
+  downloadJsonl("part9_hinglish_personality_rejected.jsonl", out);
+});
+
+$("exportDecisionsBtn").addEventListener("click", () => {
+  const out = records.map(r => {
+    const st = state[r.record_id] || { decision: "PENDING" };
+    return {
+      record_id: r.record_id,
+      part9_category: st.part9_category || r.part9_category,
+      language: r.language,
+      decision: st.decision,
+      edited: Boolean(st.edited),
+      reviewer_id: st.reviewer || null,
+      reviewed_at: st.timestamp || null,
+      ratings: st.ratings || null,
+      notes: st.notes || ""
+    };
+  });
+  downloadJsonl("part9_review_decisions.jsonl", out);
+});
+
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA","INPUT","SELECT"].includes(document.activeElement.tagName)) return;
+  if (e.key === "a" || e.key === "A") recordDecision("APPROVED");
+  else if (e.key === "r" || e.key === "R") recordDecision("REJECTED");
+  else if (e.key === "s" || e.key === "S") recordDecision("SKIPPED");
+  else if (e.key === "ArrowLeft" && pos > 0) { pos--; renderCurrent(); }
+  else if (e.key === "ArrowRight" && pos < visibleIdx.length - 1) { pos++; renderCurrent(); }
+});
+</script>
+</body>
+</html>

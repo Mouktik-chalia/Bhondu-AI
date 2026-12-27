@@ -1,0 +1,158 @@
+{
+  "report_version": "7.1_practical_integration",
+  "generated_at": "2026-12-26T15:00:20.874863+00:00",
+  "training_started": false,
+  "existing_725_approved_preserved": true,
+  "cleancomedy_reexamination": {
+    "filtered_records_reexamined": 24848,
+    "provider_upstream_sources_verified": "amoudgl/short-jokes-dataset (scraped web/Reddit), Pun of the Day, Reddit subreddits (arXiv:2412.09203); croissant-cleancomedy.json has NO per-record source/license column.",
+    "legally_eligible_for_commercial_ml": 0,
+    "actually_imported_into_approved_training": 0,
+    "remaining_pending_rights_review": 24848,
+    "rejected_from_44480_raw": 19632,
+    "live_dry_run_import_result": {
+      "input_file": "C:\\Users\\Mouktik\\Desktop\\LLM\\bhondu-ai\\data\\part7_1_online_humour\\online_humour_converted\\cleancomedy_en_standalone_pending_rights.jsonl",
+      "manifest_file": "C:\\Users\\Mouktik\\Desktop\\LLM\\bhondu-ai\\data\\part7_1_online_humour\\online_humour_dataset_manifest.json",
+      "cleared_sources_in_manifest": [],
+      "existing_phase42_approved_preserved": 725,
+      "candidates_scanned": 24848,
+      "accepted_for_import": 0,
+      "rejected_count": 24848,
+      "rejected_reasons": {
+        "source_not_cleared_in_manifest:gorovuha/CleanComedy": 24848
+      },
+      "wrote_output": false,
+      "output_file": null,
+      "accepted_by_category": {}
+    }
+  },
+  "non_training_practical_artifacts_created": [
+    "data/part7_1_online_humour/cleancomedy_humour_taxonomy.json (aggregate patterns across all 24,848 jokes \u2014 zero verbatim joke copying)",
+    "data/part7_1_online_humour/part7_1_humour_eval_prompts_original.json (60 original prompts, 0 exact & 0 5-gram overlap vs 44,480 CleanComedy rows)",
+    "scripts/part7_1_rights_import_pipeline.py (live runnable source+record+safety+dedup+promotion pipeline)",
+    "tools/part7_review_app.html (offline 1-click HTML human reviewer exporting Kaggle-ready approved_part7_batch1.jsonl)",
+    "data/part7_1_online_humour/alternative_commercially_usable_sources.json"
+  ],
+  "approved_totals_after_import": {
+    "phase42_approved_existing": 725,
+    "new_imported_from_cleancomedy": 0,
+    "total_approved_now": 725,
+    "target_unique_approved": 9950,
+    "remaining_deficit": 9225,
+    "categories_in_shortage": "15/15",
+    "part7_first_party_seeds_waiting_in_review_app": 90
+  },
+  "by_category_after_import": {
+    "A_everyday_bakchodi": {
+      "approved_unique_available": 144,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 1200,
+      "shortage_vs_target": 1056,
+      "status": "SHORTAGE"
+    },
+    "B_playful_teasing": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 500,
+      "shortage_vs_target": 500,
+      "status": "SHORTAGE"
+    },
+    "C_witty_comebacks": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 500,
+      "shortage_vs_target": 500,
+      "status": "SHORTAGE"
+    },
+    "D_fake_care_friendly_roast": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 350,
+      "shortage_vs_target": 350,
+      "status": "SHORTAGE"
+    },
+    "E_mock_superiority": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 300,
+      "shortage_vs_target": 300,
+      "status": "SHORTAGE"
+    },
+    "F_contextual_callbacks": {
+      "approved_unique_available": 77,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 700,
+      "shortage_vs_target": 623,
+      "status": "SHORTAGE"
+    },
+    "G_absurd_exaggeration": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 300,
+      "shortage_vs_target": 300,
+      "status": "SHORTAGE"
+    },
+    "H_mock_serious_announcements": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 250,
+      "shortage_vs_target": 250,
+      "status": "SHORTAGE"
+    },
+    "I_self_praise_deflection": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 250,
+      "shortage_vs_target": 250,
+      "status": "SHORTAGE"
+    },
+    "J_compliments_playful_flirting": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 500,
+      "shortage_vs_target": 500,
+      "status": "SHORTAGE"
+    },
+    "K_boredom_random_chat": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 600,
+      "shortage_vs_target": 600,
+      "status": "SHORTAGE"
+    },
+    "L_studies_and_work": {
+      "approved_unique_available": 81,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 1000,
+      "shortage_vs_target": 919,
+      "status": "SHORTAGE"
+    },
+    "M_food_travel_gym_daily": {
+      "approved_unique_available": 83,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 900,
+      "shortage_vs_target": 817,
+      "status": "SHORTAGE"
+    },
+    "N_emotional_restraint": {
+      "approved_unique_available": 0,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 800,
+      "shortage_vs_target": 800,
+      "status": "SHORTAGE"
+    },
+    "O_normal_informative_no_humor": {
+      "approved_unique_available": 340,
+      "synthetic_seeds_pending_review": 6,
+      "target_unique_approved": 1800,
+      "shortage_vs_target": 1460,
+      "status": "SHORTAGE"
+    }
+  },
+  "remaining_blockers": [
+    "CleanComedy upstream third-party sources lack commercial ML rights clearance (0/24,848 eligible).",
+    "All 15 Part 7 categories remain short of target (725 / 9,950 APPROVED; 9,225 deficit; 10 categories at 0).",
+    "90 original first-party synthetic_generated Part 7 seeds await human review & approval (load part7_dataset_manifest.json in tools/part7_review_app.html).",
+    "Kaggle local .pt parent verification pending (Cell 5 SHA-256 + Cell 7 multi-seed)."
+  ]
+}

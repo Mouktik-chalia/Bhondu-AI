@@ -1,0 +1,41 @@
+{
+  "schema_version": "7.0",
+  "extends": "part6_first_party_schema.json",
+  "required_fields": [
+    "record_id", "conversation_id", "category", "language", "messages",
+    "source_name", "source_url", "source_revision", "license", "rights_status",
+    "provenance_type", "synthetic_or_human", "quality_status", "reviewer_id",
+    "creation_timestamp", "split_group_id",
+    "humor_mechanism", "response_length_bucket", "emotion_context"
+  ],
+  "allowed_categories": [
+    "A_everyday_bakchodi",
+    "B_playful_teasing",
+    "C_witty_comebacks",
+    "D_fake_care_friendly_roast",
+    "E_mock_superiority",
+    "F_contextual_callbacks",
+    "G_absurd_exaggeration",
+    "H_mock_serious_announcements",
+    "I_self_praise_deflection",
+    "J_compliments_playful_flirting",
+    "K_boredom_random_chat",
+    "L_studies_and_work",
+    "M_food_travel_gym_daily",
+    "N_emotional_restraint",
+    "O_normal_informative_no_humor"
+  ],
+  "allowed_response_length_buckets": [
+    "one_liner", "short_banter", "multi_sentence", "detailed_explanation", "serious_advice"
+  ],
+  "allowed_emotion_contexts": [
+    "neutral_casual", "playful", "bored", "mild_annoyance", "stressed_support_first", "serious_no_humor", "boundary_override"
+  ],
+  "allowed_rights_statuses": ["APPROVED", "QUARANTINED", "REJECTED"],
+  "allowed_provenance_types": ["synthetic_generated", "first_party_human_written", "first_party_human_reviewed", "third_party_verified", "third_party_unverified"],
+  "language_constraints": {
+    "allowed": ["roman_hinglish", "en"],
+    "devanagari_forbidden": true
+  },
+  "response_length_constraint": "NONE — natural length matching context is required; artificial short-burst caps are forbidden."
+}

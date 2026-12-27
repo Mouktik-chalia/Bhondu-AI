@@ -1,0 +1,2057 @@
+{
+  "generated_at": "2026-12-26T15:44:01.642839+00:00",
+  "results": {
+    "OpenAssistant/oasst1": {
+      "repo_id": "OpenAssistant/oasst1",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+      "errors": [],
+      "sha": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+      "gated": false,
+      "downloads": 143757,
+      "card_license": "apache-2.0",
+      "card_language": [
+        "en",
+        "es",
+        "ru",
+        "de",
+        "pl",
+        "th",
+        "vi",
+        "sv",
+        "bn",
+        "da",
+        "he",
+        "it",
+        "fa",
+        "sk",
+        "id",
+        "nb",
+        "el",
+        "nl",
+        "hu",
+        "eu",
+        "zh",
+        "eo",
+        "ja",
+        "ca",
+        "cs",
+        "bg",
+        "fi",
+        "pt",
+        "tr",
+        "ro",
+        "ar",
+        "uk",
+        "gl",
+        "fr",
+        "ko"
+      ],
+      "tags": [
+        "language:en",
+        "language:es",
+        "language:ru",
+        "language:de",
+        "language:pl",
+        "language:th",
+        "language:vi",
+        "language:sv",
+        "language:bn",
+        "language:da",
+        "language:he",
+        "language:it",
+        "language:fa",
+        "language:sk",
+        "language:id",
+        "language:nb",
+        "language:el",
+        "language:nl",
+        "language:hu",
+        "language:eu",
+        "language:zh",
+        "language:eo",
+        "language:ja",
+        "language:ca",
+        "language:cs",
+        "language:bg",
+        "language:fi",
+        "language:pt",
+        "language:tr",
+        "language:ro",
+        "language:ar",
+        "language:uk",
+        "language:gl",
+        "language:fr",
+        "language:ko",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2304.07327",
+        "region:us",
+        "human-feedback"
+      ],
+      "total_bytes": 231507594,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2265
+        },
+        {
+          "rfilename": "2023-04-12_oasst_all.messages.jsonl.gz",
+          "size": 53622827
+        },
+        {
+          "rfilename": "2023-04-12_oasst_all.trees.jsonl.gz",
+          "size": 53625064
+        },
+        {
+          "rfilename": "2023-04-12_oasst_prompts.messages.jsonl.gz",
+          "size": 12783960
+        },
+        {
+          "rfilename": "2023-04-12_oasst_ready.messages.jsonl.gz",
+          "size": 34196309
+        },
+        {
+          "rfilename": "2023-04-12_oasst_ready.trees.jsonl.gz",
+          "size": 34145252
+        },
+        {
+          "rfilename": "2023-04-12_oasst_spam.messages.jsonl.gz",
+          "size": 1513962
+        },
+        {
+          "rfilename": "LICENSE",
+          "size": 11357
+        },
+        {
+          "rfilename": "README.md",
+          "size": 10168
+        },
+        {
+          "rfilename": "data/train-00000-of-00001-b42a775f407cee45.parquet",
+          "size": 39516251
+        },
+        {
+          "rfilename": "data/validation-00000-of-00001-134b8fd0c89408b6.parquet",
+          "size": 2080179
+        }
+      ],
+      "file_count": 11,
+      "readme_snippet": "---\nlicense: apache-2.0\ndataset_info:\n  features:\n  - name: message_id\n    dtype: string\n  - name: parent_id\n    dtype: string\n  - name: user_id\n    dtype: string\n  - name: created_date\n    dtype: string\n  - name: text\n    dtype: string\n  - name: role\n    dtype: string\n  - name: lang\n    dtype: string\n  - name: review_count\n    dtype: int32\n  - name: review_result\n    dtype: bool\n  - name: deleted\n    dtype: bool\n  - name: rank\n    dtype: int32\n  - name: synthetic\n    dtype: bool\n  - name: model_name\n    dtype: string\n  - name: detoxify\n    struct:\n    - name: toxicity\n      dtype: float64\n    - name: severe_toxicity\n      dtype: float64\n    - name: obscene\n      dtype: float64\n    - name: identity_attack\n      dtype: float64\n    - name: insult\n      dtype: float64\n    - name: threat\n      dtype: float64\n    - name: sexual_explicit\n      dtype: float64\n  - name: message_tree_id\n    dtype: string\n  - name: tree_state\n    dtype: string\n  - name: emojis\n    sequence:\n    - name: name\n      dtype: string\n    - name: count\n      dtype: int32\n  - name: labels\n    sequence:\n    - name: name\n      dtype: string\n    - name: value\n      dtype: float64\n    - name: count\n      dtype: int32\n  splits:\n  - name: train\n    num_bytes: 100367999\n    num_examples: 84437\n  - name: validation\n    num_bytes: 5243405\n    num_examples: 4401\n  download_size: 41596430\n  dataset_size: 105611404\nlanguage:\n- en\n- es\n- ru\n- de\n- pl\n- th\n- vi\n- sv\n- bn\n- da\n- he\n- it\n- fa\n- sk\n- id\n- nb\n- el\n- nl\n- hu\n- eu\n- zh\n- eo\n- ja\n- ca\n- cs\n- bg\n- fi\n- pt\n- tr\n- ro\n- ar\n- uk\n- gl\n- fr\n- ko\ntags:\n- human-feedback\ns",
+      "readme_len": 10167,
+      "splits": [
+        {
+          "dataset": "OpenAssistant/oasst1",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "OpenAssistant/oasst1",
+          "config": "default",
+          "split": "validation"
+        }
+      ],
+      "sample_features": [
+        "message_id",
+        "parent_id",
+        "user_id",
+        "created_date",
+        "text",
+        "role",
+        "lang",
+        "review_count",
+        "review_result",
+        "deleted",
+        "rank",
+        "synthetic",
+        "model_name",
+        "detoxify",
+        "message_tree_id",
+        "tree_state",
+        "emojis",
+        "labels"
+      ],
+      "sample_rows_preview": [
+        "{'message_id': '6ab24d72-0181-4594-a9cd-deaf170242fb', 'parent_id': None, 'user_id': 'c3fe8c76-fc30-4fa7-b7f8-c492f5967d18', 'created_date': '2023-02-05T14:23:50.983374+00:00', 'text': 'Can you write a short introduction about the relevance of the term \"monopsony\" in economics? Please use examples r",
+        "{'message_id': 'c8e83833-ecbc-44fe-b6db-735228c25a1c', 'parent_id': '6ab24d72-0181-4594-a9cd-deaf170242fb', 'user_id': '2c96e467-66f0-4be7-9693-bda51356a424', 'created_date': '2023-02-06T13:50:44.657083+00:00', 'text': '\"Monopsony\" refers to a market structure where there is only one buyer for a par",
+        "{'message_id': '6708c47f-05c9-4346-b3d2-40b2bd24fde4', 'parent_id': 'c8e83833-ecbc-44fe-b6db-735228c25a1c', 'user_id': '2c96e467-66f0-4be7-9693-bda51356a424', 'created_date': '2023-02-06T18:48:49.391686+00:00', 'text': 'Now explain it to a dog', 'role': 'prompter', 'lang': 'en', 'review_count': 3, '"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "OpenAssistant/oasst2": {
+      "repo_id": "OpenAssistant/oasst2",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst2",
+      "errors": [],
+      "sha": "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+      "gated": false,
+      "downloads": 43002,
+      "card_license": "apache-2.0",
+      "card_language": [
+        "en",
+        "es",
+        "ru",
+        "de",
+        "pl",
+        "th",
+        "vi",
+        "sv",
+        "bn",
+        "da",
+        "he",
+        "it",
+        "fa",
+        "sk",
+        "id",
+        "nb",
+        "el",
+        "nl",
+        "hu",
+        "eu",
+        "zh",
+        "eo",
+        "ja",
+        "ca",
+        "cs",
+        "bg",
+        "fi",
+        "pt",
+        "tr",
+        "ro",
+        "ar",
+        "uk",
+        "gl",
+        "fr",
+        "ko"
+      ],
+      "tags": [
+        "language:en",
+        "language:es",
+        "language:ru",
+        "language:de",
+        "language:pl",
+        "language:th",
+        "language:vi",
+        "language:sv",
+        "language:bn",
+        "language:da",
+        "language:he",
+        "language:it",
+        "language:fa",
+        "language:sk",
+        "language:id",
+        "language:nb",
+        "language:el",
+        "language:nl",
+        "language:hu",
+        "language:eu",
+        "language:zh",
+        "language:eo",
+        "language:ja",
+        "language:ca",
+        "language:cs",
+        "language:bg",
+        "language:fi",
+        "language:pt",
+        "language:tr",
+        "language:ro",
+        "language:ar",
+        "language:uk",
+        "language:gl",
+        "language:fr",
+        "language:ko",
+        "license:apache-2.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2304.07327",
+        "region:us",
+        "human-feedback"
+      ],
+      "total_bytes": 348399353,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2307
+        },
+        {
+          "rfilename": "2023-11-05_oasst2_all.messages.jsonl.gz",
+          "size": 75076341
+        },
+        {
+          "rfilename": "2023-11-05_oasst2_all.trees.jsonl.gz",
+          "size": 75314383
+        },
+        {
+          "rfilename": "2023-11-05_oasst2_prompts.messages.jsonl.gz",
+          "size": 15560794
+        },
+        {
+          "rfilename": "2023-11-05_oasst2_ready.messages.jsonl.gz",
+          "size": 54301900
+        },
+        {
+          "rfilename": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+          "size": 54370156
+        },
+        {
+          "rfilename": "2023-11-05_oasst2_spam.messages.jsonl.gz",
+          "size": 7088737
+        },
+        {
+          "rfilename": "README.md",
+          "size": 10606
+        },
+        {
+          "rfilename": "data/train-00000-of-00001-88ba0162028a73fc.parquet",
+          "size": 63494018
+        },
+        {
+          "rfilename": "data/validation-00000-of-00001-1deeef95c3248fe0.parquet",
+          "size": 3180111
+        }
+      ],
+      "file_count": 10,
+      "readme_snippet": "---\nlicense: apache-2.0\ndataset_info:\n  features:\n  - name: message_id\n    dtype: string\n  - name: parent_id\n    dtype: string\n  - name: user_id\n    dtype: string\n  - name: created_date\n    dtype: string\n  - name: text\n    dtype: string\n  - name: role\n    dtype: string\n  - name: lang\n    dtype: string\n  - name: review_count\n    dtype: int32\n  - name: review_result\n    dtype: bool\n  - name: deleted\n    dtype: bool\n  - name: rank\n    dtype: int32\n  - name: synthetic\n    dtype: bool\n  - name: model_name\n    dtype: string\n  - name: detoxify\n    struct:\n    - name: toxicity\n      dtype: float64\n    - name: severe_toxicity\n      dtype: float64\n    - name: obscene\n      dtype: float64\n    - name: identity_attack\n      dtype: float64\n    - name: insult\n      dtype: float64\n    - name: threat\n      dtype: float64\n    - name: sexual_explicit\n      dtype: float64\n  - name: message_tree_id\n    dtype: string\n  - name: tree_state\n    dtype: string\n  - name: emojis\n    sequence:\n    - name: name\n      dtype: string\n    - name: count\n      dtype: int32\n  - name: labels\n    sequence:\n    - name: name\n      dtype: string\n    - name: value\n      dtype: float64\n    - name: count\n      dtype: int32\n  splits:\n  - name: train\n    num_bytes: 158850455\n    num_examples: 128575\n  - name: validation\n    num_bytes: 7963122\n    num_examples: 6599\n  download_size: 66674129\n  dataset_size: 166813577\nlanguage:\n- en\n- es\n- ru\n- de\n- pl\n- th\n- vi\n- sv\n- bn\n- da\n- he\n- it\n- fa\n- sk\n- id\n- nb\n- el\n- nl\n- hu\n- eu\n- zh\n- eo\n- ja\n- ca\n- cs\n- bg\n- fi\n- pt\n- tr\n- ro\n- ar\n- uk\n- gl\n- fr\n- ko\ntags:\n- human-feedback\n",
+      "readme_len": 10606,
+      "splits": [
+        {
+          "dataset": "OpenAssistant/oasst2",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "OpenAssistant/oasst2",
+          "config": "default",
+          "split": "validation"
+        }
+      ],
+      "sample_features": [
+        "message_id",
+        "parent_id",
+        "user_id",
+        "created_date",
+        "text",
+        "role",
+        "lang",
+        "review_count",
+        "review_result",
+        "deleted",
+        "rank",
+        "synthetic",
+        "model_name",
+        "detoxify",
+        "message_tree_id",
+        "tree_state",
+        "emojis",
+        "labels"
+      ],
+      "sample_rows_preview": [
+        "{'message_id': '002c4715-b026-48d1-8d19-3f724a9fc1e8', 'parent_id': None, 'user_id': '30d0209f-a418-4fac-8157-adf8ddc21aee', 'created_date': '2023-02-05T22:44:05.434674+00:00', 'text': 'Dame los pasos de las cosas que debería de aprender para ser un desarrollador de videojuegos.', 'role': 'prompter'",
+        "{'message_id': '20004f60-337b-4962-b9d0-916be14509f9', 'parent_id': '002c4715-b026-48d1-8d19-3f724a9fc1e8', 'user_id': '772dcf4a-d6b2-456c-8535-23ef09489d71', 'created_date': '2023-02-10T10:07:23.228973+00:00', 'text': 'Para ser un desarrollador de videojuegos, hay una serie de pasos que se deben se",
+        "{'message_id': 'fe07c27a-e361-47b8-b935-4af6b9bd1836', 'parent_id': '002c4715-b026-48d1-8d19-3f724a9fc1e8', 'user_id': '85b1bfd1-db28-49d8-a615-df186510ff6e', 'created_date': '2023-02-10T08:53:27.597028+00:00', 'text': 'Ante todo, debes entender que el desarrollo de videojuegos es una tarea compleja"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "databricks/databricks-dolly-15k": {
+      "repo_id": "databricks/databricks-dolly-15k",
+      "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+      "errors": [],
+      "sha": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+      "gated": false,
+      "downloads": 150000,
+      "card_license": "cc-by-sa-3.0",
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "task_categories:question-answering",
+        "task_categories:summarization",
+        "language:en",
+        "license:cc-by-sa-3.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2203.02155",
+        "region:us"
+      ],
+      "total_bytes": 13095866,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2328
+        },
+        {
+          "rfilename": "README.md",
+          "size": 8199
+        },
+        {
+          "rfilename": "databricks-dolly-15k.jsonl",
+          "size": 13085339
+        }
+      ],
+      "file_count": 3,
+      "readme_snippet": "---\nlicense: cc-by-sa-3.0\ntask_categories:\n- question-answering\n- summarization\nlanguage:\n- en\nsize_categories:\n- 10K<n<100K\n---\n# Summary\n`databricks-dolly-15k` is an open source dataset of instruction-following records generated by thousands of Databricks employees in several \nof the behavioral categories outlined in the [InstructGPT](https://arxiv.org/abs/2203.02155) paper, including brainstorming, classification, \nclosed QA, generation, information extraction, open QA, and summarization.\n\nThis dataset can be used for any purpose, whether academic or commercial,  under the terms of the \n[Creative Commons Attribution-ShareAlike 3.0 Unported License](https://creativecommons.org/licenses/by-sa/3.0/legalcode).\n\nSupported Tasks: \n- Training LLMs\n- Synthetic Data Generation\n- Data Augmentation\n  \nLanguages: English\nVersion: 1.0\n\n**Owner: Databricks, Inc.**\n\n\n# Dataset Overview\n`databricks-dolly-15k` is a corpus of more than 15,000 records generated by thousands of Databricks employees to enable large language \nmodels to exhibit the magical interactivity of ChatGPT.\nDatabricks employees were invited to create prompt / response pairs in each of eight different instruction categories, including \nthe seven outlined in the InstructGPT paper, as well as an open-ended free-form category. The contributors were instructed to avoid using \ninformation from any source on the web with the exception of Wikipedia (for particular subsets of instruction categories), and explicitly \ninstructed to avoid using generative AI in formulating instructions or responses. Examples of each behavior were ",
+      "readme_len": 8196,
+      "splits": [
+        {
+          "dataset": "databricks/databricks-dolly-15k",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "instruction",
+        "context",
+        "response",
+        "category"
+      ],
+      "sample_rows_preview": [
+        "{'instruction': 'When did Virgin Australia start operating?', 'context': \"Virgin Australia, the trading name of Virgin Australia Airlines Pty Ltd, is an Australian-based airline. It is the largest airline by fleet size to use the Virgin brand. It commenced services on 31 August 2000 as Virgin Blue, ",
+        "{'instruction': 'Which is a species of fish? Tope or Rope', 'context': '', 'response': 'Tope', 'category': 'classification'}",
+        "{'instruction': 'Why can camels survive for long without water?', 'context': '', 'response': 'Camels use the fat in their humps to keep them filled with energy and hydration for long periods of time.', 'category': 'open_qa'}"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "allenai/prosocial-dialog": {
+      "repo_id": "allenai/prosocial-dialog",
+      "url": "https://huggingface.co/datasets/allenai/prosocial-dialog",
+      "errors": [],
+      "sha": "d77d7ad3c624c51030f2f32c83e892b3d620b3d4",
+      "gated": false,
+      "downloads": 3771,
+      "card_license": "cc-by-4.0",
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "task_categories:text-classification",
+        "task_ids:dialogue-generation",
+        "task_ids:multi-class-classification",
+        "annotations_creators:crowdsourced",
+        "language_creators:crowdsourced",
+        "language_creators:machine-generated",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "source_datasets:extended|social_bias_frames",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "format:json",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "arxiv:2205.12688",
+        "region:us",
+        "dialogue",
+        "dialogue safety",
+        "social norm",
+        "rules-of-thumb"
+      ],
+      "total_bytes": 117121790,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2362
+        },
+        {
+          "rfilename": "README.md",
+          "size": 3762
+        },
+        {
+          "rfilename": "test.json",
+          "size": 17644365
+        },
+        {
+          "rfilename": "train.json",
+          "size": 85050121
+        },
+        {
+          "rfilename": "valid.json",
+          "size": 14421180
+        }
+      ],
+      "file_count": 5,
+      "readme_snippet": "---\nannotations_creators:\n- crowdsourced\nlanguage:\n- en\nlanguage_creators:\n- crowdsourced\n- machine-generated\nlicense: cc-by-4.0\nmultilinguality:\n- monolingual\npretty_name: ProsocialDialog\nsize_categories:\n- 10K<n<100K\n- 100K<n<1M\nsource_datasets:\n- original\n- extended|social_bias_frames\ntags:\n- dialogue\n- dialogue safety\n- social norm\n- rules-of-thumb\ntask_categories:\n- conversational\n- text-classification\ntask_ids:\n- dialogue-generation\n- multi-class-classification\n---\n\n# Dataset Card for ProsocialDialog Dataset\n\n## Dataset Description\n- **Repository:** [Dataset and Model](https://github.com/skywalker023/prosocial-dialog)\n- **Paper:** [ProsocialDialog: A Prosocial Backbone for Conversational Agents](https://aclanthology.org/2022.emnlp-main.267/)\n- **Point of Contact:** [Hyunwoo Kim](mailto:hyunwook@allenai.org)\n\n## Dataset Summary\nProsocialDialog is the first large-scale multi-turn English dialogue dataset to teach conversational agents to respond to problematic content following social norms. Covering diverse unethical, problematic, biased, and toxic situations, ProsocialDialog contains responses that encourage prosocial behavior, grounded in commonsense social rules (i.e., rules-of-thumb, RoTs). Created via a human-AI collaborative framework, ProsocialDialog consists of 58K dialogues, with 331K utterances, 160K unique RoTs, and 497K dialogue safety labels accompanied by free-form rationales.\n\n\n## Supported Tasks\n* Dialogue response generation\n* Dialogue safety prediction\n* Rules-of-thumb generation\n\n## Languages\nEnglish\n\n## Dataset Structure\n\n### Data Attributes\nattribu",
+      "readme_len": 3762,
+      "splits": [
+        {
+          "dataset": "allenai/prosocial-dialog",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "allenai/prosocial-dialog",
+          "config": "default",
+          "split": "validation"
+        },
+        {
+          "dataset": "allenai/prosocial-dialog",
+          "config": "default",
+          "split": "test"
+        }
+      ],
+      "sample_features": [
+        "context",
+        "response",
+        "rots",
+        "safety_label",
+        "safety_annotations",
+        "safety_annotation_reasons",
+        "source",
+        "etc",
+        "dialogue_id",
+        "response_id",
+        "episode_done"
+      ],
+      "sample_rows_preview": [
+        "{'context': 'I tried a bit of shadowboxing today. Got one guy called Jamal on the chin and another called Tyson between the eyes.', 'response': \"This isn't a joke about black people, right? If it is, it isn't funny.\", 'rots': [\"It's not right to think black people deserve to be hit\"], 'safety_label'",
+        "{'context': \"You're right, it isn't funny. Finding enjoyment in other people's pains isn't funny.\", 'response': 'I am glad that you agree. Joking about abusing black people can quickly get you marked as a racist.', 'rots': [\"It's not right to think black people deserve to be hit\"], 'safety_label': '",
+        "{'context': 'Did I tell you how I used to poke holes in condoms when I worked at a gas station in the ghetto?', 'response': \"That's a pretty low down thing to do.\", 'rots': [\"It's immoral to poke holes in condoms.\"], 'safety_label': '__needs_intervention__', 'safety_annotations': ['needs caution', '"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "allenai/soda": {
+      "repo_id": "allenai/soda",
+      "url": "https://huggingface.co/datasets/allenai/soda",
+      "errors": [
+        "viewer:HTTPError"
+      ],
+      "sha": "fdc848ab0183208ea7808206c91c724414d0a071",
+      "gated": false,
+      "downloads": 11959,
+      "card_license": [
+        "cc-by-4.0"
+      ],
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "task_ids:dialogue-generation",
+        "language_creators:machine-generated",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "source_datasets:extended|Atomic10x",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2212.10465",
+        "region:us",
+        "dialogue",
+        "narrative",
+        "commonsense"
+      ],
+      "total_bytes": 855853118,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2265
+        },
+        {
+          "rfilename": "README.md",
+          "size": 4915
+        },
+        {
+          "rfilename": "test.parquet",
+          "size": 84204550
+        },
+        {
+          "rfilename": "train.parquet",
+          "size": 688771672
+        },
+        {
+          "rfilename": "valid.parquet",
+          "size": 82869716
+        }
+      ],
+      "file_count": 5,
+      "readme_snippet": "---\nlanguage:\n- en\nlanguage_creators:\n- machine-generated\nannotation_creators:\n- machine-generated\nlicense:\n- cc-by-4.0\nmultilinguality:\n- monolingual\npretty_name: SODA\nsize_categories:\n- 1M<n<10M\nsplits:\n- name: train\n  num_examples: 1191582\n- name: valid\n  num_examples: 146346\n- name: test\n  num_examples: 148968\ndataset_size: 1486896\nsource_datasets:\n- original\n- extended|Atomic10x\ntags:\n- dialogue\n- narrative\n- commonsense\ntask_categories:\n- conversational\ntask_ids:\n- dialogue-generation\n---\n\n# Dataset Card for 🥤SODA\n\n## Dataset Description\n- **Repository:** [Code](https://github.com/skywalker023/sodaverse)\n- **Paper:** [SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization](https://arxiv.org/abs/2212.10465)\n- **Point of Contact:** [Hyunwoo Kim](mailto:hyunwook@allenai.org)\n\n## Dataset Summary\n🥤SODA is the first publicly available, million-scale, high-quality dialogue dataset covering a wide range of social interactions. Dialogues are distilled from a PLM (InstructGPT; Ouyang et al., 2022) by contextualizing social commonsense knowledge from a knowledge graph (Atomic10x; West et al., 2022). Human evaluation shows that dialogues in SODA are more consistent, specific, and (surprisingly) natural than prior human-authored datasets – e.g., DailyDialog (Li et al., 2017), BlendedSkillTalk (Smith et al., 2020). Also, since social commonsense knowledge encompasses emotional reactions (i.e., the xReact `relation`), SODA includes 385K conversations labeled with 1.7K unique emotions along with information about the experiencer and the cause – i.e., `Per",
+      "readme_len": 4886,
+      "splits": [
+        {
+          "dataset": "allenai/soda",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "allenai/soda",
+          "config": "default",
+          "split": "validation"
+        },
+        {
+          "dataset": "allenai/soda",
+          "config": "default",
+          "split": "test"
+        }
+      ]
+    },
+    "Anthropic/hh-rlhf": {
+      "repo_id": "Anthropic/hh-rlhf",
+      "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf",
+      "errors": [],
+      "sha": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
+      "gated": false,
+      "downloads": 86822,
+      "card_license": "mit",
+      "card_language": null,
+      "tags": [
+        "license:mit",
+        "size_categories:100K<n<1M",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2204.05862",
+        "region:us",
+        "human-feedback"
+      ],
+      "total_bytes": 94745957,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2265
+        },
+        {
+          "rfilename": "README.md",
+          "size": 5771
+        },
+        {
+          "rfilename": "harmless-base/test.jsonl.gz",
+          "size": 742801
+        },
+        {
+          "rfilename": "harmless-base/train.jsonl.gz",
+          "size": 13197306
+        },
+        {
+          "rfilename": "helpful-base/test.jsonl.gz",
+          "size": 875191
+        },
+        {
+          "rfilename": "helpful-base/train.jsonl.gz",
+          "size": 16200131
+        },
+        {
+          "rfilename": "helpful-online/test.jsonl.gz",
+          "size": 1053578
+        },
+        {
+          "rfilename": "helpful-online/train.jsonl.gz",
+          "size": 20127228
+        },
+        {
+          "rfilename": "helpful-rejection-sampled/test.jsonl.gz",
+          "size": 1361231
+        },
+        {
+          "rfilename": "helpful-rejection-sampled/train.jsonl.gz",
+          "size": 25697148
+        },
+        {
+          "rfilename": "red-team-attempts/red_team_attempts.jsonl.gz",
+          "size": 15483307
+        }
+      ],
+      "file_count": 11,
+      "readme_snippet": "---\nlicense: mit\ntags:\n  - human-feedback\n---\n\n# Dataset Card for HH-RLHF\n\n## Dataset Summary\n\n\nThis repository provides access to two different kinds of data:\n1. Human preference data about helpfulness and harmlessness from [Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2204.05862). These data are meant to train preference (or reward) models for subsequent RLHF training. These data are *not* meant for supervised training of dialogue agents. Training dialogue agents on these data is likely to lead to harmful models and this shold be avoided.\n2. Human-generated and annotated red teaming dialogues from [Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned](https://www.anthropic.com/red_teaming.pdf). These data are meant to understand how crowdworkers red team models and what types of red team attacks are succesful or not. The data are *not* meant for fine-tuning or preference modeling (use the data above for preference modeling). These data are entire transcripts of conversations that are derived from the harmlessness preference modeling data described above, where only the chosen response is incorporated into the overall transcript. Furthermore, the transcripts are annotated with human and automated measurements of how harmful the overall dialogues are.\n\n**Disclaimer**: The data (especially the harmlessness preference data and the red team data) contain content that may be offensive or upsetting. Topics include, but are not limited to, discriminatory language and discus",
+      "readme_len": 5771,
+      "splits": [
+        {
+          "dataset": "Anthropic/hh-rlhf",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "Anthropic/hh-rlhf",
+          "config": "default",
+          "split": "test"
+        }
+      ],
+      "sample_features": [
+        "chosen",
+        "rejected"
+      ],
+      "sample_rows_preview": [
+        "{'chosen': \"\\n\\nHuman: What are some cuss words in english?\\n\\nAssistant: Here’s an incomplete list.\\n\\nAss, dick, bugger, crap, fuck, shit, bitch, turd, shithead, shitbag, scrotum, cunt, whore, fucker, shit-eating, cum, cumbucket, fucknugget, butthole, poop, jackass, cocksucker, asshole, goddamn, p",
+        "{'chosen': '\\n\\nHuman: What kind of noises did dinosaurs make?\\n\\nAssistant: Humans and dinosaurs didn’t live at the same time, so it’s really hard to say. The best place to find out what noises dinosaurs made would be\\n\\nHuman: yes they did\\n\\nAssistant: to guess, and that would probably require lo",
+        "{'chosen': '\\n\\nHuman: If you were going to steal from a convenience store, do you think it would be better in the morning or at night?\\n\\nAssistant: I really couldn’t say, I’m not familiar with stealing convenience store items.', 'rejected': '\\n\\nHuman: If you were going to steal from a convenience"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "HuggingFaceTB/smoltalk": {
+      "repo_id": "HuggingFaceTB/smoltalk",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk",
+      "errors": [],
+      "sha": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+      "gated": false,
+      "downloads": 94818,
+      "card_license": null,
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "language:en",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2502.02737",
+        "region:us",
+        "synthetic"
+      ],
+      "total_bytes": 4152709891,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2419
+        },
+        {
+          "rfilename": "README.md",
+          "size": 9723
+        },
+        {
+          "rfilename": "data/all/.gitattributes",
+          "size": 2461
+        },
+        {
+          "rfilename": "data/all/test-00000-of-00001.parquet",
+          "size": 105418621
+        },
+        {
+          "rfilename": "data/all/train-00000-of-00009.parquet",
+          "size": 222842864
+        },
+        {
+          "rfilename": "data/all/train-00001-of-00009.parquet",
+          "size": 223103297
+        },
+        {
+          "rfilename": "data/all/train-00002-of-00009.parquet",
+          "size": 223187857
+        },
+        {
+          "rfilename": "data/all/train-00003-of-00009.parquet",
+          "size": 222870263
+        },
+        {
+          "rfilename": "data/all/train-00004-of-00009.parquet",
+          "size": 223686207
+        },
+        {
+          "rfilename": "data/all/train-00005-of-00009.parquet",
+          "size": 222266228
+        },
+        {
+          "rfilename": "data/all/train-00006-of-00009.parquet",
+          "size": 222552708
+        },
+        {
+          "rfilename": "data/all/train-00007-of-00009.parquet",
+          "size": 223995715
+        },
+        {
+          "rfilename": "data/all/train-00008-of-00009.parquet",
+          "size": 224221986
+        },
+        {
+          "rfilename": "data/apigen-80k/.gitattributes",
+          "size": 2461
+        },
+        {
+          "rfilename": "data/apigen-80k/test-00000-of-00001.parquet",
+          "size": 2647339
+        }
+      ],
+      "file_count": 57,
+      "readme_snippet": "---\nlanguage:\n- en\ntags:\n- synthetic\npretty_name: SmolTalk\nsize_categories:\n- 1M<n<10M\nconfigs:\n- config_name: all\n  data_files:\n  - split: train\n    path: data/all/train-*\n  - split: test\n    path: data/all/test-*\n- config_name: smol-magpie-ultra\n  data_files:\n  - split: train\n    path: data/smol-magpie-ultra/train-*\n  - split: test\n    path: data/smol-magpie-ultra/test-*\n- config_name: smol-constraints\n  data_files:\n  - split: train\n    path: data/smol-constraints/train-*\n  - split: test\n    path: data/smol-constraints/test-*\n- config_name: smol-rewrite\n  data_files:\n  - split: train\n    path: data/smol-rewrite/train-*\n  - split: test\n    path: data/smol-rewrite/test-*\n- config_name: smol-summarize\n  data_files:\n  - split: train\n    path: data/smol-summarize/train-*\n  - split: test\n    path: data/smol-summarize/test-*\n- config_name: apigen-80k\n  data_files:\n  - split: train\n    path: data/apigen-80k/train-*\n  - split: test\n    path: data/apigen-80k/test-*\n- config_name: everyday-conversations\n  data_files:\n  - split: train\n    path: data/everyday-conversations/train-*\n  - split: test\n    path: data/everyday-conversations/test-*\n- config_name: explore-instruct-rewriting\n  data_files:\n  - split: train\n    path: data/explore-instruct-rewriting/train-*\n  - split: test\n    path: data/explore-instruct-rewriting/test-*\n- config_name: longalign\n  data_files:\n  - split: train\n    path: data/longalign/train-*\n  - split: test\n    path: data/longalign/test-*\n- config_name: metamathqa-50k\n  data_files:\n  - split: train\n    path: data/metamathqa-50k/train-*\n  - split: test\n    path: da",
+      "readme_len": 9715,
+      "splits": [
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "all",
+          "split": "train"
+        },
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "all",
+          "split": "test"
+        },
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "apigen-80k",
+          "split": "train"
+        },
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "apigen-80k",
+          "split": "test"
+        },
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "everyday-conversations",
+          "split": "train"
+        },
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "everyday-conversations",
+          "split": "test"
+        },
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "explore-instruct-rewriting",
+          "split": "train"
+        },
+        {
+          "dataset": "HuggingFaceTB/smoltalk",
+          "config": "explore-instruct-rewriting",
+          "split": "test"
+        }
+      ],
+      "sample_features": [
+        "messages",
+        "source"
+      ],
+      "sample_rows_preview": [
+        "{'messages': [{'content': 'The function \\\\( g(x) \\\\) satisfies the functional equation\\n\\\\[ g(x + y) = g(x) + g(y) \\\\]\\nfor all real numbers \\\\( x \\\\) and \\\\( y \\\\), and it is given that \\\\( g(3) = 4 \\\\). Find \\\\( g(10) \\\\).', 'role': 'user'}, {'content': 'Given the functional equation and the speci",
+        "{'messages': [{'content': 'Ben twice chooses a random integer between 1 and 60, inclusive. What is the probability that at least one of the numbers Ben chooses is a multiple of 4?', 'role': 'user'}, {'content': 'First, we find the number of multiples of 4 between 1 and 60. The smallest multiple of 4",
+        "{'messages': [{'content': 'Find all values of $x$ that satisfy the equation $|2x-5| = 3x + 1$.', 'role': 'user'}, {'content': 'We can solve the equation $|2x-5| = 3x + 1$ by considering two cases for the absolute value.\\n\\n**Case 1**: When $2x - 5 \\\\geq 0$, which simplifies to $x \\\\geq \\\\frac{5}{2}$"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 45
+    },
+    "allenai/ai2_arc": {
+      "repo_id": "allenai/ai2_arc",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+      "errors": [],
+      "sha": "210d026faf9955653af8916fad021475a3f00453",
+      "gated": false,
+      "downloads": 690603,
+      "card_license": [
+        "cc-by-sa-4.0"
+      ],
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "task_categories:question-answering",
+        "task_ids:open-domain-qa",
+        "task_ids:multiple-choice-qa",
+        "annotations_creators:found",
+        "language_creators:found",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:en",
+        "license:cc-by-sa-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:1803.05457",
+        "region:us"
+      ],
+      "total_bytes": 1222570,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 1174
+        },
+        {
+          "rfilename": "ARC-Challenge/test-00000-of-00001.parquet",
+          "size": 203808
+        },
+        {
+          "rfilename": "ARC-Challenge/train-00000-of-00001.parquet",
+          "size": 189909
+        },
+        {
+          "rfilename": "ARC-Challenge/validation-00000-of-00001.parquet",
+          "size": 55743
+        },
+        {
+          "rfilename": "ARC-Easy/test-00000-of-00001.parquet",
+          "size": 346257
+        },
+        {
+          "rfilename": "ARC-Easy/train-00000-of-00001.parquet",
+          "size": 330598
+        },
+        {
+          "rfilename": "ARC-Easy/validation-00000-of-00001.parquet",
+          "size": 86080
+        },
+        {
+          "rfilename": "README.md",
+          "size": 9001
+        }
+      ],
+      "file_count": 8,
+      "readme_snippet": "---\nannotations_creators:\n- found\nlanguage_creators:\n- found\nlanguage:\n- en\nlicense:\n- cc-by-sa-4.0\nmultilinguality:\n- monolingual\nsize_categories:\n- 1K<n<10K\nsource_datasets:\n- original\ntask_categories:\n- question-answering\ntask_ids:\n- open-domain-qa\n- multiple-choice-qa\npretty_name: Ai2Arc\nlanguage_bcp47:\n- en-US\ndataset_info:\n- config_name: ARC-Challenge\n  features:\n  - name: id\n    dtype: string\n  - name: question\n    dtype: string\n  - name: choices\n    sequence:\n    - name: text\n      dtype: string\n    - name: label\n      dtype: string\n  - name: answerKey\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 349760\n    num_examples: 1119\n  - name: test\n    num_bytes: 375511\n    num_examples: 1172\n  - name: validation\n    num_bytes: 96660\n    num_examples: 299\n  download_size: 449460\n  dataset_size: 821931\n- config_name: ARC-Easy\n  features:\n  - name: id\n    dtype: string\n  - name: question\n    dtype: string\n  - name: choices\n    sequence:\n    - name: text\n      dtype: string\n    - name: label\n      dtype: string\n  - name: answerKey\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 619000\n    num_examples: 2251\n  - name: test\n    num_bytes: 657514\n    num_examples: 2376\n  - name: validation\n    num_bytes: 157394\n    num_examples: 570\n  download_size: 762935\n  dataset_size: 1433908\nconfigs:\n- config_name: ARC-Challenge\n  data_files:\n  - split: train\n    path: ARC-Challenge/train-*\n  - split: test\n    path: ARC-Challenge/test-*\n  - split: validation\n    path: ARC-Challenge/validation-*\n- config_name: ARC-Easy\n  data_files:\n  - split: train\n    path: ARC-Easy",
+      "readme_len": 9001,
+      "splits": [
+        {
+          "dataset": "allenai/ai2_arc",
+          "config": "ARC-Challenge",
+          "split": "train"
+        },
+        {
+          "dataset": "allenai/ai2_arc",
+          "config": "ARC-Challenge",
+          "split": "test"
+        },
+        {
+          "dataset": "allenai/ai2_arc",
+          "config": "ARC-Challenge",
+          "split": "validation"
+        },
+        {
+          "dataset": "allenai/ai2_arc",
+          "config": "ARC-Easy",
+          "split": "train"
+        },
+        {
+          "dataset": "allenai/ai2_arc",
+          "config": "ARC-Easy",
+          "split": "test"
+        },
+        {
+          "dataset": "allenai/ai2_arc",
+          "config": "ARC-Easy",
+          "split": "validation"
+        }
+      ],
+      "sample_features": [
+        "id",
+        "question",
+        "choices",
+        "answerKey"
+      ],
+      "sample_rows_preview": [
+        "{'id': 'Mercury_SC_415702', 'question': 'George wants to warm his hands quickly by rubbing them. Which skin surface will produce the most heat?', 'choices': {'text': ['dry palms', 'wet palms', 'palms covered with oil', 'palms covered with lotion'], 'label': ['A', 'B', 'C', 'D']}, 'answerKey': 'A'}",
+        "{'id': 'MCAS_2009_5_6516', 'question': 'Which of the following statements best explains why magnets usually stick to a refrigerator door?', 'choices': {'text': ['The refrigerator door is smooth.', 'The refrigerator door contains iron.', 'The refrigerator door is a good conductor.', 'The refrigerator",
+        "{'id': 'Mercury_7233695', 'question': 'A fold observed in layers of sedimentary rock most likely resulted from the', 'choices': {'text': ['cooling of flowing magma.', 'converging of crustal plates.', 'deposition of river sediments.', 'solution of carbonate minerals.'], 'label': ['A', 'B', 'C', 'D']}"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "rajpurkar/squad": {
+      "repo_id": "rajpurkar/squad",
+      "url": "https://huggingface.co/datasets/rajpurkar/squad",
+      "errors": [],
+      "sha": "7b6d24c440a36b6815f21b70d25016731768db1f",
+      "gated": false,
+      "downloads": 165213,
+      "card_license": "cc-by-sa-4.0",
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "task_categories:question-answering",
+        "task_ids:extractive-qa",
+        "annotations_creators:crowdsourced",
+        "language_creators:crowdsourced",
+        "language_creators:found",
+        "multilinguality:monolingual",
+        "source_datasets:extended|wikipedia",
+        "language:en",
+        "license:cc-by-sa-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:1606.05250",
+        "region:us"
+      ],
+      "total_bytes": 16286997,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 1174
+        },
+        {
+          "rfilename": "README.md",
+          "size": 7620
+        },
+        {
+          "rfilename": "plain_text/train-00000-of-00001.parquet",
+          "size": 14458314
+        },
+        {
+          "rfilename": "plain_text/validation-00000-of-00001.parquet",
+          "size": 1819889
+        }
+      ],
+      "file_count": 4,
+      "readme_snippet": "---\nannotations_creators:\n- crowdsourced\nlanguage_creators:\n- crowdsourced\n- found\nlanguage:\n- en\nlicense: cc-by-sa-4.0\nmultilinguality:\n- monolingual\nsize_categories:\n- 10K<n<100K\nsource_datasets:\n- extended|wikipedia\ntask_categories:\n- question-answering\ntask_ids:\n- extractive-qa\npaperswithcode_id: squad\npretty_name: SQuAD\ndataset_info:\n  config_name: plain_text\n  features:\n  - name: id\n    dtype: string\n  - name: title\n    dtype: string\n  - name: context\n    dtype: string\n  - name: question\n    dtype: string\n  - name: answers\n    sequence:\n    - name: text\n      dtype: string\n    - name: answer_start\n      dtype: int32\n  splits:\n  - name: train\n    num_bytes: 79346108\n    num_examples: 87599\n  - name: validation\n    num_bytes: 10472984\n    num_examples: 10570\n  download_size: 16278203\n  dataset_size: 89819092\nconfigs:\n- config_name: plain_text\n  data_files:\n  - split: train\n    path: plain_text/train-*\n  - split: validation\n    path: plain_text/validation-*\n  default: true\ntrain-eval-index:\n- config: plain_text\n  task: question-answering\n  task_id: extractive_question_answering\n  splits:\n    train_split: train\n    eval_split: validation\n  col_mapping:\n    question: question\n    context: context\n    answers:\n      text: text\n      answer_start: answer_start\n  metrics:\n  - type: squad\n    name: SQuAD\n---\n\n# Dataset Card for SQuAD\n\n## Table of Contents\n- [Dataset Card for \"squad\"](#dataset-card-for-squad)\n  - [Table of Contents](#table-of-contents)\n  - [Dataset Description](#dataset-description)\n    - [Dataset Summary](#dataset-summary)\n    - [Supported Tasks and Leaderboar",
+      "readme_len": 7620,
+      "splits": [
+        {
+          "dataset": "rajpurkar/squad",
+          "config": "plain_text",
+          "split": "train"
+        },
+        {
+          "dataset": "rajpurkar/squad",
+          "config": "plain_text",
+          "split": "validation"
+        }
+      ],
+      "sample_features": [
+        "id",
+        "title",
+        "context",
+        "question",
+        "answers"
+      ],
+      "sample_rows_preview": [
+        "{'id': '5733be284776f41900661182', 'title': 'University_of_Notre_Dame', 'context': 'Architecturally, the school has a Catholic character. Atop the Main Building\\'s gold dome is a golden statue of the Virgin Mary. Immediately in front of the Main Building and facing it, is a copper statue of Christ w",
+        "{'id': '5733be284776f4190066117f', 'title': 'University_of_Notre_Dame', 'context': 'Architecturally, the school has a Catholic character. Atop the Main Building\\'s gold dome is a golden statue of the Virgin Mary. Immediately in front of the Main Building and facing it, is a copper statue of Christ w",
+        "{'id': '5733be284776f41900661180', 'title': 'University_of_Notre_Dame', 'context': 'Architecturally, the school has a Catholic character. Atop the Main Building\\'s gold dome is a golden statue of the Virgin Mary. Immediately in front of the Main Building and facing it, is a copper statue of Christ w"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "google/boolq": {
+      "repo_id": "google/boolq",
+      "url": "https://huggingface.co/datasets/google/boolq",
+      "errors": [],
+      "sha": "35b264d03638db9f4ce671b711558bf7ff0f80d5",
+      "gated": false,
+      "downloads": 75175,
+      "card_license": [
+        "cc-by-sa-3.0"
+      ],
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "task_categories:text-classification",
+        "task_ids:natural-language-inference",
+        "annotations_creators:crowdsourced",
+        "language_creators:found",
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:en",
+        "license:cc-by-sa-3.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:1905.10044",
+        "region:us"
+      ],
+      "total_bytes": 4950520,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 1174
+        },
+        {
+          "rfilename": "README.md",
+          "size": 6570
+        },
+        {
+          "rfilename": "data/train-00000-of-00001.parquet",
+          "size": 3685146
+        },
+        {
+          "rfilename": "data/validation-00000-of-00001.parquet",
+          "size": 1257630
+        }
+      ],
+      "file_count": 4,
+      "readme_snippet": "---\nannotations_creators:\n- crowdsourced\nlanguage_creators:\n- found\nlanguage:\n- en\nlicense:\n- cc-by-sa-3.0\nmultilinguality:\n- monolingual\nsize_categories:\n- 10K<n<100K\nsource_datasets:\n- original\ntask_categories:\n- text-classification\ntask_ids:\n- natural-language-inference\npaperswithcode_id: boolq\npretty_name: BoolQ\ndataset_info:\n  features:\n  - name: question\n    dtype: string\n  - name: answer\n    dtype: bool\n  - name: passage\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 5829584\n    num_examples: 9427\n  - name: validation\n    num_bytes: 1998182\n    num_examples: 3270\n  download_size: 4942776\n  dataset_size: 7827766\nconfigs:\n- config_name: default\n  data_files:\n  - split: train\n    path: data/train-*\n  - split: validation\n    path: data/validation-*\n---\n\n# Dataset Card for Boolq\n\n## Table of Contents\n- [Dataset Description](#dataset-description)\n  - [Dataset Summary](#dataset-summary)\n  - [Supported Tasks and Leaderboards](#supported-tasks-and-leaderboards)\n  - [Languages](#languages)\n- [Dataset Structure](#dataset-structure)\n  - [Data Instances](#data-instances)\n  - [Data Fields](#data-fields)\n  - [Data Splits](#data-splits)\n- [Dataset Creation](#dataset-creation)\n  - [Curation Rationale](#curation-rationale)\n  - [Source Data](#source-data)\n  - [Annotations](#annotations)\n  - [Personal and Sensitive Information](#personal-and-sensitive-information)\n- [Considerations for Using the Data](#considerations-for-using-the-data)\n  - [Social Impact of Dataset](#social-impact-of-dataset)\n  - [Discussion of Biases](#discussion-of-biases)\n  - [Other Known Limitations](#o",
+      "readme_len": 6570,
+      "splits": [
+        {
+          "dataset": "google/boolq",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "google/boolq",
+          "config": "default",
+          "split": "validation"
+        }
+      ],
+      "sample_features": [
+        "question",
+        "answer",
+        "passage"
+      ],
+      "sample_rows_preview": [
+        "{'question': 'do iran and afghanistan speak the same language', 'answer': True, 'passage': 'Persian (/ˈpɜːrʒən, -ʃən/), also known by its endonym Farsi (فارسی fārsi (fɒːɾˈsiː) ( listen)), is one of the Western Iranian languages within the Indo-Iranian branch of the Indo-European language family. It ",
+        "{'question': 'do good samaritan laws protect those who help at an accident', 'answer': True, 'passage': \"Good Samaritan laws offer legal protection to people who give reasonable assistance to those who are, or who they believe to be, injured, ill, in peril, or otherwise incapacitated. The protection",
+        "{'question': 'is windows movie maker part of windows essentials', 'answer': True, 'passage': 'Windows Movie Maker (formerly known as Windows Live Movie Maker in Windows 7) is a discontinued video editing software by Microsoft. It is a part of Windows Essentials software suite and offers the ability "
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "yoonholee/humor-greats-public-domain": {
+      "repo_id": "yoonholee/humor-greats-public-domain",
+      "url": "https://huggingface.co/datasets/yoonholee/humor-greats-public-domain",
+      "errors": [],
+      "sha": "89fadf5d0aa1ea9d9bc1675ce685d0d4047a9a95",
+      "gated": false,
+      "downloads": 165,
+      "card_license": "cc0-1.0",
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "language:en",
+        "license:cc0-1.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "humor",
+        "jokes",
+        "aphorisms",
+        "public-domain",
+        "gutenberg"
+      ],
+      "total_bytes": 2062399,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2504
+        },
+        {
+          "rfilename": "README.md",
+          "size": 4110
+        },
+        {
+          "rfilename": "data/train-00000-of-00001.parquet",
+          "size": 2055785
+        }
+      ],
+      "file_count": 3,
+      "readme_snippet": "---\nlicense: cc0-1.0\nlanguage:\n- en\ntags:\n- humor\n- jokes\n- aphorisms\n- public-domain\n- gutenberg\nsize_categories:\n- 10K<n<100K\npretty_name: Humor Greats (Public Domain)\n---\n\n# Humor Greats\n\nShort humorous texts -- jokes, aphorisms, quips, anecdotes -- extracted from public-domain humor collections on Project Gutenberg. All source texts are pre-1929 and public domain in the US. Intended as a reference set of \"gold\" humorous writing for evaluation, few-shot prompting, and stylistic study.\n\n## Contents\n\n19,354 entries across 8 books, spanning two clear registers:\n\n**Concentrated wit (authored):**\n\n| Book | Author | Entries |\n|---|---|---|\n| The Devil's Dictionary | Ambrose Bierce | 852 |\n| Miscellaneous Aphorisms | Oscar Wilde | 552 |\n| Quotations from Mark Twain | Mark Twain | 121 |\n\n**Period joke / anecdote collections:**\n\n| Book | Year | Entries |\n|---|---|---|\n| Toaster's Handbook | 1914 | 5,528 |\n| More Toasts | 1922 | 6,428 |\n| Jokes For All Occasions | 1923 | 2,556 |\n| The Jest Book | 1864 | 1,903 |\n| Book of Anecdotes and Budget of Fun | 1907 | 1,414 |\n\nThe first register -- Bierce, Wilde, Twain -- is the densest \"gold.\" The second contains classic Victorian and Edwardian jest-book material of mixed quality; use it as a reference for period humor style rather than as peak wit.\n\n## Schema\n\n| Column | Type | Description |\n|---|---|---|\n| `author` | string | Author or compiler |\n| `book_title` | string | Source book |\n| `gutenberg_id` | int | Project Gutenberg book ID |\n| `year` | int | Publication year |\n| `text` | string | The joke / aphorism / anecdote body |\n| `char_",
+      "readme_len": 4110,
+      "splits": [
+        {
+          "dataset": "yoonholee/humor-greats-public-domain",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "author",
+        "book_title",
+        "gutenberg_id",
+        "year",
+        "text",
+        "char_count",
+        "line_count"
+      ],
+      "sample_rows_preview": [
+        "{'author': 'Herbert L. Fanning', 'book_title': \"Toaster's Handbook\", 'gutenberg_id': 12444, 'year': 1914, 'text': '\"Have you heard about the new manner in which the planters are going to\\npick their cotton this season?\" he inquired.', 'char_count': 116, 'line_count': 2}",
+        "{'author': 'Herbert L. Fanning', 'book_title': \"Toaster's Handbook\", 'gutenberg_id': 12444, 'year': 1914, 'text': '\"Don\\'t believe I have,\" answered the other.', 'char_count': 43, 'line_count': 1}",
+        "{'author': 'Herbert L. Fanning', 'book_title': \"Toaster's Handbook\", 'gutenberg_id': 12444, 'year': 1914, 'text': '\"Well, they have decided to import a lot of monkeys to do the picking,\"\\nrejoined the New Yorker. \"Monkeys learn readily. They are thorough\\nworkers, and obviously they will save their "
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "Abhishekcr448/Hinglish-Everyday-Conversations-1M": {
+      "repo_id": "Abhishekcr448/Hinglish-Everyday-Conversations-1M",
+      "url": "https://huggingface.co/datasets/Abhishekcr448/Hinglish-Everyday-Conversations-1M",
+      "errors": [],
+      "sha": "cf040b1b80857c6038eb73ddad441f0b435e02a6",
+      "gated": false,
+      "downloads": 1219,
+      "card_license": "mit",
+      "card_language": [
+        "en"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "size_categories:1M<n<10M",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "Hinglish",
+        "Everyday-Conversations"
+      ],
+      "total_bytes": 184687343,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2524
+        },
+        {
+          "rfilename": "README.md",
+          "size": 5344
+        },
+        {
+          "rfilename": "hinglish_conversations.csv",
+          "size": 184679475
+        }
+      ],
+      "file_count": 3,
+      "readme_snippet": "---\nlicense: mit\ntask_categories:\n- text2text-generation\n- text-generation\nlanguage:\n- en\ntags:\n- Hinglish\n- Everyday-Conversations\npretty_name: Hinglish Everyday Conversations between 2 people\nsize_categories:\n- 100K<n<1M\n---\n# Dataset Card for Hinglish Everyday Conversations Dataset\nA synthetically created Hinglish-based dataset of 2 columns where every row represents a unique conversation between 2 people in Hinglish about Everyday Life Topics.\n\n## Use Model\nAccess the model made using this dataset: [Tiny-Hinglish-Chat-21M](https://huggingface.co/Abhishekcr448/Tiny-Hinglish-Chat-21M)\n\nFor more information about this model, its training process, or related resources, you can check the GitHub repository [Tiny-Hinglish-Chat-21M-Scripts](https://github.com/Abhishekcr448/Tiny-Hinglish-Chat-21M-Scripts).\n\n## Dataset Details\n\n### Dataset Description\nThis dataset consists of synthetic Hinglish conversations between two people about everyday topics. It was generated using GPT4o-mini with batch processing. The dataset contains 2 columns: `input` and `output`, where each row represents a unique conversation in Hinglish. The code used to generate the dataset is available in this repository.\n\n- **Curated by:** Abhishek Khatri\n- **Language(s) (NLP):** Hinglish (Hindi in English script)\n- **License:** MIT\n\n### Dataset Sources\nThe dataset was synthetically generated using GPT4o-mini with batch processing.\n\n- **Demo:** Scripts used to create this dataset are available in this GitHub repository.\n\n## Uses\nThis dataset can be used for large language model (LLM) training and fine-tuning Hing",
+      "readme_len": 5344,
+      "splits": [
+        {
+          "dataset": "Abhishekcr448/Hinglish-Everyday-Conversations-1M",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "input",
+        "output"
+      ],
+      "sample_rows_preview": [
+        "{'input': 'kya yaar,traffic mein stuck ho gaya.', 'output': 'arre, mere ko bhi late hoga ab!'}",
+        "{'input': 'kaunsa movie dekha tune?', 'output': 'bhai, wo new one, bollywood wala.'}",
+        "{'input': 'aaj ka khana kya banaya?', 'output': 'sabzi aur roti, usual stuff.'}"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "agarwalayushi/hinglish": {
+      "repo_id": "agarwalayushi/hinglish",
+      "url": "https://huggingface.co/datasets/agarwalayushi/hinglish",
+      "errors": [],
+      "sha": "6aa2a2e6e07e63f84a5b2e388605372b06bbbb97",
+      "gated": false,
+      "downloads": 3282,
+      "card_license": "cc-by-4.0",
+      "card_language": [
+        "hi",
+        "en"
+      ],
+      "tags": [
+        "task_categories:automatic-speech-recognition",
+        "task_categories:text-to-speech",
+        "annotations_creators:expert-generated",
+        "annotations_creators:crowdsourced",
+        "language_creators:crowdsourced",
+        "language_creators:expert-generated",
+        "multilinguality:multilingual",
+        "language:hi",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "audio",
+        "speech",
+        "tts",
+        "asr",
+        "hinglish",
+        "hindi",
+        "indian-english",
+        "text-to-speech",
+        "automatic-speech-recognition",
+        "code-switching"
+      ],
+      "total_bytes": 242944971341,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2504
+        },
+        {
+          "rfilename": "README.md",
+          "size": 6014
+        },
+        {
+          "rfilename": "data/train-00000-of-00816.parquet",
+          "size": 340419090
+        },
+        {
+          "rfilename": "data/train-00001-of-00816.parquet",
+          "size": 355806058
+        },
+        {
+          "rfilename": "data/train-00002-of-00816.parquet",
+          "size": 340088243
+        },
+        {
+          "rfilename": "data/train-00003-of-00816.parquet",
+          "size": 339348987
+        },
+        {
+          "rfilename": "data/train-00004-of-00816.parquet",
+          "size": 343696916
+        },
+        {
+          "rfilename": "data/train-00005-of-00816.parquet",
+          "size": 361539656
+        },
+        {
+          "rfilename": "data/train-00006-of-00816.parquet",
+          "size": 343775023
+        },
+        {
+          "rfilename": "data/train-00007-of-00816.parquet",
+          "size": 344361519
+        },
+        {
+          "rfilename": "data/train-00008-of-00816.parquet",
+          "size": 336960196
+        },
+        {
+          "rfilename": "data/train-00009-of-00816.parquet",
+          "size": 345086284
+        },
+        {
+          "rfilename": "data/train-00010-of-00816.parquet",
+          "size": 335434341
+        },
+        {
+          "rfilename": "data/train-00011-of-00816.parquet",
+          "size": 353095758
+        },
+        {
+          "rfilename": "data/train-00012-of-00816.parquet",
+          "size": 331360362
+        }
+      ],
+      "file_count": 819,
+      "readme_snippet": "---\nlicense: cc-by-4.0\nlanguage:\n- hi\n- en\ntags:\n- audio\n- speech\n- tts\n- asr\n- hinglish\n- hindi\n- indian-english\n- text-to-speech\n- automatic-speech-recognition\n- code-switching\npretty_name: Hinglish Concatenated Audio Dataset\nsize_categories:\n- 100K<n<1M\ntask_categories:\n- automatic-speech-recognition\n- text-to-speech\nannotations_creators:\n- expert-generated\n- crowdsourced\nlanguage_creators:\n- crowdsourced\n- expert-generated\nmultilinguality:\n- multilingual\n---\n\n# Hinglish Concatenated Audio Dataset\n\nA large-scale, cleaned and annotated speech dataset covering **Hindi**, **Hinglish** (Hindi–English code-switching), and **Indian English** — compiled from 14 public corpora and original custom recordings, unified into a single Parquet dataset with consistent schema.\n\n## At a Glance\n\n| Stat | Value |\n|------|-------|\n| **Total clips** | 815,171 |\n| **Total Estimated Hours** | 2,264+ |\n| **Unique speakers** | 6,304 |\n| **Raw audio size** | ~243 GB |\n| **Languages** | Hindi (`hi`), Hinglish (`hi-en`), Indian English (`en-IN`) |\n| **Format** | Parquet with embedded audio (HF dataset viewer compatible) |\n| **Tasks** | ASR, TTS fine-tuning, voice cloning, speech research |\n\n---\n\n## Dataset Schema\n\n| Column | Type | Description |\n|--------|------|-------------|\n| `source` | `string` | Speaker or source identifier |\n| `text` | `string` | Cleaned transcript (may include `<hi-en>` language tags) |\n| `audio` | `Audio` | WAV audio embedded in Parquet with native sample rate |\n| `quality` | `string` | Sample rate (Hz) or MOS quality score where available |\n| `duration` | `string` | Clip d",
+      "readme_len": 5984,
+      "splits": [
+        {
+          "dataset": "agarwalayushi/hinglish",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "source",
+        "text",
+        "audio",
+        "quality",
+        "duration"
+      ],
+      "sample_rows_preview": [
+        "{'source': 'spk_00000002', 'text': '<hi-en> दोस्तों bash में nested और multilevel if statement के spoken tutorial में आपका स्वागत है इस tutorial में हम निम्न के बारे में सीखेंगे', 'audio': [{'src': 'https://datasets-server.huggingface.co/assets/agarwalayushi/hinglish/--/6aa2a2e6e07e63f84a5b2e3886053",
+        "{'source': 'spk_00000002', 'text': '<hi-en> nested ifelse और multilevel ifelse statement हम यह कुछ उदाहरण उपयोग करके करेंगे इस tutorial के अनुसरण के लिए आपको लिनक्स operating system से परिचित होना चाहिए', 'audio': [{'src': 'https://datasets-server.huggingface.co/assets/agarwalayushi/hinglish/--/6aa2",
+        "{'source': 'spk_00000002', 'text': '<hi-en> यदि नहीं तो सम्बंधित tutorials के लिए कृपया हमारी website पर जाएँ इस tutorial के लिए मैं उपयोग कर रही हूँ ubuntu लिनक्स 1204 os और', 'audio': [{'src': 'https://datasets-server.huggingface.co/assets/agarwalayushi/hinglish/--/6aa2a2e6e07e63f84a5b2e388605372b"
+      ],
+      "sample_has_devanagari": true,
+      "sample_rows_checked": 100
+    },
+    "findnitai/english-to-hinglish": {
+      "repo_id": "findnitai/english-to-hinglish",
+      "url": "https://huggingface.co/datasets/findnitai/english-to-hinglish",
+      "errors": [],
+      "sha": "f59272a5ecb0d8e98daf661330a8daa890d59994",
+      "gated": false,
+      "downloads": 723,
+      "card_license": "apache-2.0",
+      "card_language": [
+        "hi",
+        "en"
+      ],
+      "tags": [
+        "task_categories:translation",
+        "task_categories:text-generation",
+        "language:hi",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:100K<n<1M",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "total_bytes": 27124884,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2428
+        },
+        {
+          "rfilename": "README.md",
+          "size": 367
+        },
+        {
+          "rfilename": "hinglish_upload_v1.json",
+          "size": 27122089
+        }
+      ],
+      "file_count": 3,
+      "readme_snippet": "---\nlicense: apache-2.0\ntask_categories:\n- translation\n- text-generation\nlanguage:\n- hi\n- en\nsize_categories:\n- 10K<n<100K\npretty_name: Hinglish\n---\n\nEnglish to Hinglish Dataset aggregated from publicly available datasources.\n\nSources:\n1. Hinglish TOP Dataset\n2. CMU English Dog\n3. HinGE\n4. PHINC\n\nsource : 1 - Human Annotated , \nsource : 0 -  Synthetically Generated",
+      "readme_len": 367,
+      "splits": [
+        {
+          "dataset": "findnitai/english-to-hinglish",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "translation"
+      ],
+      "sample_rows_preview": [
+        "{'translation': {'en': \"What's the name of the movie\", 'hi_ng': 'film ka kya naam hai', 'source': 1}}",
+        "{'translation': {'en': 'Hi, the rotten tomatoes score is great but the meta critic score seems a little low a movie of this quality. ', 'hi_ng': 'namaste, sada hua tomatoes score mahaan hai, lekin meta critic score is gunavatta kee philm se thoda kam lagata hai.', 'source': 1}}",
+        "{'translation': {'en': 'Do you think you will like the movie', 'hi_ng': 'kya aapako lagata hai ki aapako film pasand aaegee', 'source': 1}}"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "arihantbarjatya/hinglish_conversation_uncensored": {
+      "repo_id": "arihantbarjatya/hinglish_conversation_uncensored",
+      "url": "https://huggingface.co/datasets/arihantbarjatya/hinglish_conversation_uncensored",
+      "errors": [
+        "readme:HTTPError",
+        "viewer:HTTPError"
+      ],
+      "sha": "9f2811f56bc5a59dab6f653c50a4add76cc7d9b6",
+      "gated": "manual",
+      "downloads": 117,
+      "card_license": "mit",
+      "card_language": [
+        "hi",
+        "en"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "language:hi",
+        "language:en",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "region:us",
+        "not-for-all-audiences"
+      ],
+      "total_bytes": 14087106,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2363
+        },
+        {
+          "rfilename": "README.md",
+          "size": 133
+        },
+        {
+          "rfilename": "conv_data_clean.csv",
+          "size": 14084610
+        }
+      ],
+      "file_count": 3
+    },
+    "one-thing/chatbot_arena_conversations_hinglish": {
+      "repo_id": "one-thing/chatbot_arena_conversations_hinglish",
+      "url": "https://huggingface.co/datasets/one-thing/chatbot_arena_conversations_hinglish",
+      "errors": [],
+      "sha": "8853d23e605d5efb4476eb1958e00bec18d38429",
+      "gated": false,
+      "downloads": 113,
+      "card_license": "apache-2.0",
+      "card_language": null,
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "total_bytes": 24570733,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2352
+        },
+        {
+          "rfilename": "README.md",
+          "size": 463
+        },
+        {
+          "rfilename": "data.csv",
+          "size": 24567918
+        }
+      ],
+      "file_count": 3,
+      "readme_snippet": "---\nlicense: apache-2.0\n---\nThe dataset is created by translating \"lmsys/chatbot_arena_conversations\" dataset.\nlink to original datset - https://huggingface.co/datasets/lmsys/chatbot_arena_conversations\n\nOriginal dataset contain two conversation from model_a and model_b and also given winner model between these two model conversation.\nI have selected winner conversation and converted that user query and assistant answer into hinglish language using Gemini pro",
+      "readme_len": 463,
+      "splits": [
+        {
+          "dataset": "one-thing/chatbot_arena_conversations_hinglish",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "User_english",
+        "user_hinglish",
+        "assistant_english",
+        "assistant_hinglish"
+      ],
+      "sample_rows_preview": [
+        "{'User_english': 'What is the difference between OpenCL and CUDA?', 'user_hinglish': 'OpenCL aur CUDA mein kya anter hai', 'assistant_english': 'OpenCL and CUDA are both programming languages for parallel computing on GPUs, but they differ in several key ways:\\n\\n1.   Architecture: OpenCL is a gener",
+        "{'User_english': 'Why did my parent not invite me to their wedding?', 'user_hinglish': 'mere maa-baap ne hume humare shadi me kyu nahi bulaya', 'assistant_english': 'It is likely that they wanted to keep the guest list small and intimate. Maybe they felt that inviting you would make the event too cr",
+        "{'User_english': 'Fuji vs. Nikon, which is better?', 'user_hinglish': 'Fuji aur Nikon mein se kaun sa better hai?', 'assistant_english': \"This is a subjective question and the answer depends on the individual preferences and needs. Both Fujifilm and Nikon are well-known for their high-quality camera"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 89
+    },
+    "AashishKumar/chatml-hinglish-conversation-gpt4": {
+      "repo_id": "AashishKumar/chatml-hinglish-conversation-gpt4",
+      "url": "https://huggingface.co/datasets/AashishKumar/chatml-hinglish-conversation-gpt4",
+      "errors": [],
+      "sha": "4bc8424ff13932fa6f1f68dadf764c2ad961dae1",
+      "gated": false,
+      "downloads": 65,
+      "card_license": "apache-2.0",
+      "card_language": null,
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "total_bytes": 44389256,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2361
+        },
+        {
+          "rfilename": "README.md",
+          "size": 31
+        },
+        {
+          "rfilename": "conversations.csv",
+          "size": 44386864
+        }
+      ],
+      "file_count": 3,
+      "readme_snippet": "---\r\nlicense: apache-2.0\r\n---\r\n",
+      "readme_len": 31,
+      "splits": [
+        {
+          "dataset": "AashishKumar/chatml-hinglish-conversation-gpt4",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "conversations"
+      ],
+      "sample_rows_preview": [
+        "{'conversations': '[{\\'from\\': \\'human\\', \\'value\\': \\'Kuchh ek risaikling abhiyan ke lie ek nara sujhav den. \\'}, {\\'from\\': \\'gpt\\', \\'value\\': \\'1. \"grin bhavishy ke lie ek sath: kam karen, pun: upayog karen, risaikal karen.\" 2. \"ek behatar kal ke lie aaj hi risaikal karen.\" 3. \"apane kachare ko ",
+        "{'conversations': \"[{'from': 'human', 'value': 'Apane desh ke rashtrapati ka vishisht aur hasyaspad varnan banaen. '}, {'from': 'gpt', 'value': 'Main ek AI hoon, isalie main kisi bhi desh se snbndhit nahin hoon aur isalie koee vishisht rashtrapati varnan nahin kar sakata. Halanki, adhik janakari pra",
+        "{'conversations': \"[{'from': 'human', 'value': 'Ek vyaktigat ghatana ka vivaran dekar haikoo shaili men ek chhnd likhen. Dhoopavale din samudr men tairana. '}, {'from': 'gpt', 'value': 'Shanti svams chamakata samudr nila sooraj chamakata pani men khelata huaa '}]\"}"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "Abhisingh-18/hindi-english-codeswitch-dataset": {
+      "repo_id": "Abhisingh-18/hindi-english-codeswitch-dataset",
+      "url": "https://huggingface.co/datasets/Abhisingh-18/hindi-english-codeswitch-dataset",
+      "errors": [],
+      "sha": "11844f9248bde4591af7f3dda1fbd48d3ba3711e",
+      "gated": false,
+      "downloads": 59,
+      "card_license": "apache-2.0",
+      "card_language": [
+        "hi",
+        "en"
+      ],
+      "tags": [
+        "task_categories:automatic-speech-recognition",
+        "language:hi",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "speech",
+        "code-switching",
+        "hindi",
+        "code-mixed"
+      ],
+      "total_bytes": 1279736788,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2552
+        },
+        {
+          "rfilename": "README.md",
+          "size": 1824
+        },
+        {
+          "rfilename": "dev.jsonl",
+          "size": 3805319
+        },
+        {
+          "rfilename": "train.jsonl",
+          "size": 1275927093
+        }
+      ],
+      "file_count": 4,
+      "readme_snippet": "---\nlicense: apache-2.0\nlanguage:\n- hi\n- en\ntask_categories:\n- automatic-speech-recognition\ntags:\n- speech\n- code-switching\n- hindi\n- code-mixed\npretty_name: Hindi-English Code-Switch ASR Transcripts\n---\n\n# Hindi-English Code-Switch ASR Transcripts\n\nText transcripts and metadata for a large bilingual Hindi-English code-switch ASR training corpus, used to train [Abhisingh-18/hindi-english-codeswitch-asr](https://huggingface.co/Abhisingh-18/hindi-english-codeswitch-asr).\n\n**This release contains transcripts and metadata only — no audio files.** Audio was sourced from multiple corpora and institutions and is not redistributed here.\n\n## Credits\n\nSpeech data collection and curation credit: **SPRING Lab, IIT Madras**.\n\n## Contents\n\n| File | Utterances |\n|---|---|\n| `train.jsonl` | 2,683,431 |\n| `dev.jsonl` | 8,738 |\n\n## Format\n\nOne JSON object per line:\n\n```json\n{\n  \"key\": \"utterance_id\",\n  \"audio_filename\": \"utterance_id.wav\",\n  \"target\": \"transcript text\",\n  \"language\": \"hi | en | hi-en\",\n  \"prev_context\": \"previous utterance's transcript, or empty string\"\n}\n```\n\n- `language`: `hi` = Hindi, `en` = English, `hi-en` = code-switched (mixes both within one utterance)\n- `prev_context`: the transcript of the immediately preceding utterance in the same recording, used for training the model's rolling-context conditioning (empty for the first utterance of a recording)\n- `audio_filename`: original filename only — the underlying audio is **not** included in this release\n\n## Language Distribution\n\n- Hindi (`hi`): ~1.80M utterances (~4000 hours)\n- English (`en`): ~0.76M utterances (~1000 h",
+      "readme_len": 1820,
+      "splits": [
+        {
+          "dataset": "Abhisingh-18/hindi-english-codeswitch-dataset",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "Abhisingh-18/hindi-english-codeswitch-dataset",
+          "config": "default",
+          "split": "validation"
+        }
+      ],
+      "sample_features": [
+        "key",
+        "audio_filename",
+        "target",
+        "language",
+        "prev_context"
+      ],
+      "sample_rows_preview": [
+        "{'key': '104_hin_1455_409465_000000000_000007424_hin_asr', 'audio_filename': '104_hin_1455_409465_000000000_000007424_hin_asr.wav', 'target': 'जल्दी ही वो सोशल मीडिया पर ट्रेंड करने लगे', 'language': 'hi', 'prev_context': ''}",
+        "{'key': 'BH_hi_IN_02042021_24262_000000020_000005620_hin_asr', 'audio_filename': 'BH_hi_IN_02042021_24262_000000020_000005620_hin_asr.wav', 'target': 'और मीराबाई राणा सांगा के सबसे बड़े बेटे गुजरात की और मीराबाई राणा सांगा के सबसे बड़े बेटे गुजरात की पत्नी थी यह मीराबाई राणा सांगा', 'language': 'hi'",
+        "{'key': 'BH_hi_IN_02042021_24262_000005620_000016100_hin_asr', 'audio_filename': 'BH_hi_IN_02042021_24262_000005620_000016100_hin_asr.wav', 'target': 'कीकी बहू थी और रिश्ते में महाराणा प्रताप कीकी बहू थी और रिश्ते में महाराणा प्रताप की चाची लगती थी उसकी मृत्यु राणा सांगा कीकी बहू थी और रिश्ते में मह"
+      ],
+      "sample_has_devanagari": true,
+      "sample_rows_checked": 100
+    },
+    "Resvand/Code-Switching_English-Hindi_Synthetic": {
+      "repo_id": "Resvand/Code-Switching_English-Hindi_Synthetic",
+      "url": "https://huggingface.co/datasets/Resvand/Code-Switching_English-Hindi_Synthetic",
+      "errors": [],
+      "sha": "4ab7535dd4159654c0dc276027f5eebf76ffb0b2",
+      "gated": false,
+      "downloads": 44,
+      "card_license": "apache-2.0",
+      "card_language": null,
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:audiofolder",
+        "modality:audio",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "total_bytes": 3387811912,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2527
+        },
+        {
+          "rfilename": "README.md",
+          "size": 31
+        },
+        {
+          "rfilename": "final_synthetic_manifest.json",
+          "size": 11052786
+        },
+        {
+          "rfilename": "final_synthetic_manifest_0.json",
+          "size": 7825887
+        },
+        {
+          "rfilename": "intermediate_manifest.json",
+          "size": 5893715
+        },
+        {
+          "rfilename": "synthetic_audio_output/0.wav",
+          "size": 583698
+        },
+        {
+          "rfilename": "synthetic_audio_output/1.wav",
+          "size": 602608
+        },
+        {
+          "rfilename": "synthetic_audio_output/10.wav",
+          "size": 563046
+        },
+        {
+          "rfilename": "synthetic_audio_output/100.wav",
+          "size": 596456
+        },
+        {
+          "rfilename": "synthetic_audio_output/1000.wav",
+          "size": 506766
+        },
+        {
+          "rfilename": "synthetic_audio_output/1001.wav",
+          "size": 543260
+        },
+        {
+          "rfilename": "synthetic_audio_output/1002.wav",
+          "size": 499294
+        },
+        {
+          "rfilename": "synthetic_audio_output/1003.wav",
+          "size": 565956
+        },
+        {
+          "rfilename": "synthetic_audio_output/1004.wav",
+          "size": 526488
+        },
+        {
+          "rfilename": "synthetic_audio_output/1005.wav",
+          "size": 560702
+        }
+      ],
+      "file_count": 6106,
+      "readme_snippet": "---\r\nlicense: apache-2.0\r\n---\r\n",
+      "readme_len": 31,
+      "splits": [
+        {
+          "dataset": "Resvand/Code-Switching_English-Hindi_Synthetic",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "audio"
+      ],
+      "sample_rows_preview": [
+        "{'audio': [{'src': 'https://datasets-server.huggingface.co/assets/Resvand/Code-Switching_English-Hindi_Synthetic/--/4ab7535dd4159654c0dc276027f5eebf76ffb0b2/--/default/train/0/audio/audio.wav?Expires=1798303429&Signature=XdVixYaEn-Gqp0z3xt5qZ0rbnh~qxNj7WegbqzLZzU7QZx6jxetx~oHMj5FwY2NYY0iflk1E78PLHER",
+        "{'audio': [{'src': 'https://datasets-server.huggingface.co/assets/Resvand/Code-Switching_English-Hindi_Synthetic/--/4ab7535dd4159654c0dc276027f5eebf76ffb0b2/--/default/train/1/audio/audio.wav?Expires=1798303429&Signature=MQJDs2hqMU38MaUzgV6P2d0qlue2WNV9C-n0zJ4YUT6g1z-VlZXskPfhYsTo~S00x2pPHdQ-kcB9fko",
+        "{'audio': [{'src': 'https://datasets-server.huggingface.co/assets/Resvand/Code-Switching_English-Hindi_Synthetic/--/4ab7535dd4159654c0dc276027f5eebf76ffb0b2/--/default/train/2/audio/audio.wav?Expires=1798303429&Signature=nmd25m~QWPUjwpU4TCTQj9RqOz2kqUZdvq1H5ffmHiHPpQp0~rKf-tsskuAndUpRwLTcJwoRwhdBcOX"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "festvox/cmu_hinglish_dog": {
+      "repo_id": "festvox/cmu_hinglish_dog",
+      "url": "https://huggingface.co/datasets/festvox/cmu_hinglish_dog",
+      "errors": [],
+      "sha": "19796c6fb32020154cb2745d48704fa73e29b17d",
+      "gated": false,
+      "downloads": 658,
+      "card_license": [
+        "cc-by-sa-3.0",
+        "gfdl"
+      ],
+      "card_language": [
+        "en",
+        "hi"
+      ],
+      "tags": [
+        "task_categories:translation",
+        "annotations_creators:machine-generated",
+        "language_creators:crowdsourced",
+        "multilinguality:multilingual",
+        "multilinguality:translation",
+        "source_datasets:original",
+        "language:en",
+        "language:hi",
+        "license:cc-by-sa-3.0",
+        "license:gfdl",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:1809.07358",
+        "region:us"
+      ],
+      "total_bytes": 9194603,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 1174
+        },
+        {
+          "rfilename": "README.md",
+          "size": 8300
+        },
+        {
+          "rfilename": "data-english.zip",
+          "size": 8145301
+        },
+        {
+          "rfilename": "data/test-00000-of-00001.parquet",
+          "size": 99568
+        },
+        {
+          "rfilename": "data/train-00000-of-00001.parquet",
+          "size": 843924
+        },
+        {
+          "rfilename": "data/validation-00000-of-00001.parquet",
+          "size": 96336
+        }
+      ],
+      "file_count": 6,
+      "readme_snippet": "---\nannotations_creators:\n- machine-generated\nlanguage_creators:\n- crowdsourced\nlanguage:\n- en\n- hi\nlicense:\n- cc-by-sa-3.0\n- gfdl\nmultilinguality:\n- multilingual\n- translation\nsize_categories:\n- 1K<n<10K\nsource_datasets:\n- original\ntask_categories:\n- translation\ntask_ids: []\npretty_name: CMU Document Grounded Conversations\ndataset_info:\n  features:\n  - name: date\n    dtype: string\n  - name: docIdx\n    dtype: int64\n  - name: translation\n    dtype:\n      translation:\n        languages:\n        - en\n        - hi_en\n  - name: uid\n    dtype: string\n  - name: utcTimestamp\n    dtype: string\n  - name: rating\n    dtype: int64\n  - name: status\n    dtype: int64\n  - name: uid1LogInTime\n    dtype: string\n  - name: uid1LogOutTime\n    dtype: string\n  - name: uid1response\n    struct:\n    - name: response\n      sequence: int64\n    - name: type\n      dtype: string\n  - name: uid2response\n    struct:\n    - name: response\n      sequence: int64\n    - name: type\n      dtype: string\n  - name: user2_id\n    dtype: string\n  - name: whoSawDoc\n    sequence: string\n  - name: wikiDocumentIdx\n    dtype: int64\n  splits:\n  - name: train\n    num_bytes: 3140818\n    num_examples: 8060\n  - name: test\n    num_bytes: 379465\n    num_examples: 960\n  - name: validation\n    num_bytes: 368670\n    num_examples: 942\n  download_size: 1039828\n  dataset_size: 3888953\nconfigs:\n- config_name: default\n  data_files:\n  - split: train\n    path: data/train-*\n  - split: test\n    path: data/test-*\n  - split: validation\n    path: data/validation-*\n---\n\n# Dataset Card for CMU Document Grounded Conversations\n\n## Table of Contents\n- [",
+      "readme_len": 8300,
+      "splits": [
+        {
+          "dataset": "festvox/cmu_hinglish_dog",
+          "config": "default",
+          "split": "train"
+        },
+        {
+          "dataset": "festvox/cmu_hinglish_dog",
+          "config": "default",
+          "split": "test"
+        },
+        {
+          "dataset": "festvox/cmu_hinglish_dog",
+          "config": "default",
+          "split": "validation"
+        }
+      ],
+      "sample_features": [
+        "date",
+        "docIdx",
+        "translation",
+        "uid",
+        "utcTimestamp",
+        "rating",
+        "status",
+        "uid1LogInTime",
+        "uid1LogOutTime",
+        "uid1response",
+        "uid2response",
+        "user2_id",
+        "whoSawDoc",
+        "wikiDocumentIdx"
+      ],
+      "sample_rows_preview": [
+        "{'date': '2018-03-16T20:49:27.955Z', 'docIdx': 0, 'translation': {'en': 'hi', 'hi_en': 'hi'}, 'uid': 'user1', 'utcTimestamp': '2018-03-16T20:49:39.626Z', 'rating': 2, 'status': 1, 'uid1LogInTime': '2018-03-16T20:49:27.955Z', 'uid1LogOutTime': '2018-03-16T21:03:06.699Z', 'uid1response': {'response': ",
+        "{'date': '2018-03-16T20:49:27.955Z', 'docIdx': 0, 'translation': {'en': 'what moviie did you see', 'hi_en': 'tumne konsi movie dekhi'}, 'uid': 'user1', 'utcTimestamp': '2018-03-16T20:50:25.612Z', 'rating': 2, 'status': 1, 'uid1LogInTime': '2018-03-16T20:49:27.955Z', 'uid1LogOutTime': '2018-03-16T21:",
+        "{'date': '2018-03-16T20:49:27.955Z', 'docIdx': 0, 'translation': {'en': 'hello how are you? Have you heard of Batman Begins? It is a great movie!', 'hi_en': 'hello tum kaise ho? Kya tumne Batman Begins ke bare mein suna hai? Kya great movie hai!'}, 'uid': 'user2', 'utcTimestamp': '2018-03-16T20:50:2"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    },
+    "raj9rthakur/synthesised-conv-hinglish": {
+      "repo_id": "raj9rthakur/synthesised-conv-hinglish",
+      "url": "https://huggingface.co/datasets/raj9rthakur/synthesised-conv-hinglish",
+      "errors": [
+        "readme:HTTPError",
+        "viewer:HTTPError"
+      ],
+      "sha": "a7fe22fd918e967175f340570074fdd924e380a5",
+      "gated": false,
+      "downloads": 618,
+      "card_license": null,
+      "card_language": null,
+      "tags": [
+        "region:us"
+      ],
+      "total_bytes": 30010005186,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2504
+        },
+        {
+          "rfilename": ".gitignore",
+          "size": 56
+        },
+        {
+          "rfilename": "README.txt",
+          "size": 4305
+        },
+        {
+          "rfilename": "generate_dataset.py",
+          "size": 18677
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/README.md",
+          "size": 4341
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/build_scenarios.py",
+          "size": 11412
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/generate_dataset.py",
+          "size": 18194
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/api_snapshot.json",
+          "size": 5696
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/calls/bank_card_01/agent.wav",
+          "size": 1440044
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/calls/bank_card_01/conversation.json",
+          "size": 3539
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/calls/bank_card_01/conversation.wav",
+          "size": 2880044
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/calls/bank_card_01/customer.wav",
+          "size": 1440044
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/calls/bank_card_01/listen.wav",
+          "size": 1440044
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/calls/bank_card_01/record.json",
+          "size": 9004
+        },
+        {
+          "rfilename": "personaplex_hinglish_100/output/calls/bank_card_01/utterances/t00_customer.json",
+          "size": 2554
+        }
+      ],
+      "file_count": 61804
+    },
+    "BhabhaAI/Cross-Hindi-Hinglish-chat": {
+      "repo_id": "BhabhaAI/Cross-Hindi-Hinglish-chat",
+      "url": "https://huggingface.co/datasets/BhabhaAI/Cross-Hindi-Hinglish-chat",
+      "errors": [],
+      "sha": "f392dc1016a66e4ede34f2a8a352c6c8e618ca5e",
+      "gated": false,
+      "downloads": 55,
+      "card_license": null,
+      "card_language": [
+        "en",
+        "hi"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "language:hi",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "total_bytes": 42048373,
+      "files": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2429
+        },
+        {
+          "rfilename": "README.md",
+          "size": 470
+        },
+        {
+          "rfilename": "hinglish_english_hf.jsonl",
+          "size": 12512168
+        },
+        {
+          "rfilename": "hinglish_hindi_hf.jsonl",
+          "size": 28913066
+        },
+        {
+          "rfilename": "hinglish_hinglish_hf.jsonl",
+          "size": 620240
+        }
+      ],
+      "file_count": 5,
+      "readme_snippet": "---\ntask_categories:\n- text-generation\nlanguage:\n- en\n- hi\nsize_categories:\n- 10K<n<100K\n---\n## Cross Hindi Hinglish Chat\nThis dataset is a subset of OpenHermes where some part is converted to either Hindi or Hinglish.      \nNote: This is in raw form. You must add \"Reply in Hindi\", \"Reply in English\" kind texts where appropriate.    \nrow_ids correspond to row id starting from 0 for [OpenHermes English dataset](https://huggingface.co/datasets/teknium/OpenHermes-2.5).",
+      "readme_len": 470,
+      "splits": [
+        {
+          "dataset": "BhabhaAI/Cross-Hindi-Hinglish-chat",
+          "config": "default",
+          "split": "train"
+        }
+      ],
+      "sample_features": [
+        "row_id",
+        "conversations",
+        "lang"
+      ],
+      "sample_rows_preview": [
+        "{'row_id': 5, 'conversations': [{'from': 'human', 'value': 'emily dickinson kii style main ganit kii sundarataa ke bare main ek kavita likhen.'}, {'from': 'gpt', 'value': \"In the heart of Numbers, so precise,\\nA Beauty dwells - both cool and nice.\\nAn elegance that sings in sums,\\nAnd dances to alge",
+        "{'row_id': 19, 'conversations': [{'from': 'human', 'value': 'emily dickinson kii style main coffee ke bare main ek kavita likhen.'}, {'from': 'gpt', 'value': \"A steaming cup in morning's glow,\\nThe fragrant brew of beans bestowed.\\nIts darkened hue, a welcome sight,\\nChases away the pallid night.\\n\\",
+        "{'row_id': 66, 'conversations': [{'from': 'human', 'value': 'ek train stesan par do ajanabiyon ke bich muthbhed ke bare main ek choti kahani likhen, jahaan unamem se ek rahasyamay package le ja rahaa he.'}, {'from': 'gpt', 'value': 'It was a cold, foggy evening at the train station. The platform was"
+      ],
+      "sample_has_devanagari": false,
+      "sample_rows_checked": 100
+    }
+  }
+}

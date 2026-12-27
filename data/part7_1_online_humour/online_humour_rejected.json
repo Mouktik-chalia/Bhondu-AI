@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-26T14:55:07.334186+00:00",
+  "source_level_rejections": [
+    {
+      "repo_id": "fchaubard/funny_bench",
+      "revision": "61c7bba8f4e386c7ee5ab113a74a6ede6b2a0a8e",
+      "status": "REJECTED",
+      "reason": "Underlying content is 29,729 scraped TikTok stand-up comedy clips transcribed via ASR (copyrighted comedian routines + TikTok ToS). Repo Apache-2.0 badge does NOT clear performer copyright. 99.40 MB transcripts intentionally NOT downloaded.",
+      "record_type": "standup_transcripts_sft_dpo"
+    },
+    {
+      "repo_id": "winduald/figlang2020-sarcasm",
+      "revision": "0fa4114fef16d86d851c7852f613edcef8fa3179",
+      "status": "REJECTED",
+      "reason": "Underlying content is scraped Reddit/Twitter threads (FigLang 2020 shared task; '[deleted]' & topical Reddit threads observed in sample). Additionally, train and test parquet files are 100% byte-for-byte identical (SHA-256 84add9a49d011448325e1c3eee12fe49a5dfb85ba874f2d9c5963922c236a063). Classification task only — unsuitable for conversational SFT.",
+      "record_type": "sarcasm_classification",
+      "train_sha256": "84add9a49d011448325e1c3eee12fe49a5dfb85ba874f2d9c5963922c236a063",
+      "test_sha256": "84add9a49d011448325e1c3eee12fe49a5dfb85ba874f2d9c5963922c236a063",
+      "train_equals_test_identical": true
+    },
+    {
+      "repo_id": "rahulvyasm/humor-chains",
+      "revision": null,
+      "status": "REJECTED",
+      "reason": "Unreachable: Hugging Face API and README returned HTTP 401 Unauthorized (does not exist publicly or is private/renamed). Separate discovery ZSvedic/humor-chains contains Reddit submissions & replies (also unsuitable under Reddit rights rule).",
+      "related_non_substituted_repo": "ZSvedic/humor-chains (cc-by-4.0, Reddit-sourced — NOT downloaded)"
+    },
+    {
+      "repo_id": "llm-wizard/JokeGPT",
+      "revision": null,
+      "status": "REJECTED",
+      "reason": "Unreachable: Hugging Face API and README returned HTTP 401 Unauthorized. Separate discovery TzJ2006/JokeGPT-Dataset contains Reddit jokes ('reddit_jokes_sft_clean.jsonl') plus Qwen3-Gard & chatGPT 5 nano derived files (unverified third-party/LLM ToS).",
+      "related_non_substituted_repo": "TzJ2006/JokeGPT-Dataset (mit, Reddit + LLM outputs — NOT downloaded)"
+    },
+    {
+      "repo_id": "obada-mustafa/SARC",
+      "revision": null,
+      "status": "REJECTED",
+      "reason": "Unreachable: Hugging Face API and README returned HTTP 401 Unauthorized. SARC is the Self-Annotated Reddit Corpus (third-party Reddit comments requiring separate commercial clearance).",
+      "related_non_substituted_repo": null
+    },
+    {
+      "repo_id": "stephenc222/stephen-dataset",
+      "revision": null,
+      "status": "REJECTED",
+      "reason": "Unreachable: Hugging Face API and README returned HTTP 401 Unauthorized. Separate discovery dgtalbug/stephen-dataset explicitly combines copyrighted 'Friends TV show transcripts' + Reddit jokes + sarcasm headlines.",
+      "related_non_substituted_repo": "dgtalbug/stephen-dataset (apache-2.0, Friends TV scripts + Reddit — NOT downloaded)"
+    }
+  ],
+  "cleancomedy_en_row_rejections": {
+    "total_rejected_rows": 19632,
+    "by_reason": {
+      "humour_label_zero_not_funny": 18954,
+      "near_duplicate_jaccard_ge_080": 256,
+      "reddit_or_url_artifact": 34,
+      "repetitive_or_garbage_text": 35,
+      "sensitive_offensive_keyword_screen": 353
+    },
+    "full_rejected_records_jsonl": "online_humour_rejected_cleancomedy.jsonl",
+    "sample_rejected_rows": [
+      {
+        "record_id": "cc_en_00001",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "What do you do when you finish a clip at the YouTube HQ? Reload"
+      },
+      {
+        "record_id": "cc_en_00005",
+        "source": "gorovuha/CleanComedy",
+        "reason": "repetitive_or_garbage_text",
+        "humour_label": "1",
+        "text": "Lock test Lock test lock test lock test"
+      },
+      {
+        "record_id": "cc_en_00006",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "Romeo: Your cheeks are like petals. Juliet: Really? Romeo: Yes bicycle pedals."
+      },
+      {
+        "record_id": "cc_en_00010",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "I'm single by choice. of others"
+      },
+      {
+        "record_id": "cc_en_00012",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "A new source of electricity is found! Lincoln is is infinitely rolling in his grave right now. We can use that somehow."
+      },
+      {
+        "record_id": "cc_en_00013",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "did you hear about the man who lost his left arm and his left leg? he was all right ."
+      },
+      {
+        "record_id": "cc_en_00014",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "what's a rock group with four guys that don't sing? mount rushmore"
+      },
+      {
+        "record_id": "cc_en_00015",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "Auditions are being held for you to be yourself. Apply within"
+      },
+      {
+        "record_id": "cc_en_00016",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "my dream is to become the world's best procrastinator threedots but i'll start chasing my dreams another day, i don't feel like it now ."
+      },
+      {
+        "record_id": "cc_en_00019",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "i like my women like i like my coffee ground up and in boiling water"
+      },
+      {
+        "record_id": "cc_en_00020",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "why was the hipster hurt by the light bulb? he changed it before it was cool ."
+      },
+      {
+        "record_id": "cc_en_00021",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "Dear every guy that works out excessively, the sun is out! NOW is your moment! It was all worth it! Take that shirt off and walk around!!"
+      },
+      {
+        "record_id": "cc_en_00024",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "You can take a man out of the church, but you can never take the church out of a man Especially if you're an altar boy."
+      },
+      {
+        "record_id": "cc_en_00027",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "Just wanted to tell the weekend that I love you and I will be back, I will not let the weekdays take me away from you."
+      },
+      {
+        "record_id": "cc_en_00034",
+        "source": "gorovuha/CleanComedy",
+        "reason": "humour_label_zero_not_funny",
+        "humour_label": "0",
+        "text": "What's blue and IS heavy? Depression."
+      }
+    ]
+  },
+  "cleancomedy_ru_excluded": {
+    "rfilename": "train/ru/clean_comedy_ru.csv",
+    "bytes": 8446334,
+    "reason": "Russian language excluded per project language policy (English + Roman Hinglish only); intentionally NOT downloaded."
+  }
+}

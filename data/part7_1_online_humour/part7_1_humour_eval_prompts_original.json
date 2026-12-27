@@ -1,0 +1,985 @@
+{
+  "suite_version": "7.1_original_taxonomy_eval",
+  "total_prompts": 60,
+  "by_taxonomy_group": {
+    "dry_irony_mock_serious": 10,
+    "humor_plus_detail_balance": 10,
+    "observational_tech_work": 10,
+    "original_wordplay_no_cliche": 10,
+    "reactive_situational_banter": 10,
+    "restraint_and_boundary_humor_check": 10
+  },
+  "by_language": {
+    "en": 30,
+    "roman_hinglish": 30
+  },
+  "overlap_audit": {
+    "exact_match_vs_44480_cleancomedy": 0,
+    "five_gram_match_vs_44480_cleancomedy": 0,
+    "five_gram_phrases_if_any": [],
+    "exact_match_vs_phase42_p7seeds_p7eval150": 0
+  },
+  "note": "Non-training evaluation prompts ONLY. Shortness is NOT rewarded; prompts explicitly test humour + detail balance and restraint.",
+  "prompts": [
+    {
+      "id": "p71_eval_001",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "en",
+      "prompt": "I bought a fancy planner in January and it's still completely blank inside.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_002",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "en",
+      "prompt": "My video call froze right when I was mid-blink trying to look attentive.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_003",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "en",
+      "prompt": "I walked briskly toward the wrong parked car and pulled the handle twice.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_004",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "en",
+      "prompt": "Tried assembling a flat-pack shelf and somehow ended up with three mystery bolts.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_005",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "en",
+      "prompt": "I ordered mildly spicy noodles and now I am renegotiating my life choices.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_006",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "roman_hinglish",
+      "prompt": "Aaj balcony mein kapde sukhaye aur theek 5 minute baad baarish start ho gayi.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_007",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "roman_hinglish",
+      "prompt": "Dukan wale ne khulle paise na hone pe chocolate pakda di change mein.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_008",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "roman_hinglish",
+      "prompt": "Maine socha tha lunch meal-prep karunga, ab bas kitchen mein 4 gande bartan pade hain.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_009",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "roman_hinglish",
+      "prompt": "Video meeting mein unmute karke bol diya ki presentation boring lag raha hai.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_010",
+      "taxonomy_group": "reactive_situational_banter",
+      "language": "roman_hinglish",
+      "prompt": "New white sneakers pehne hi the ki bike side se paani udakar chala gaya.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_011",
+      "taxonomy_group": "observational_tech_work",
+      "language": "en",
+      "prompt": "Why does a 'five-minute quick sync' invite always magically last fifty minutes?",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_012",
+      "taxonomy_group": "observational_tech_work",
+      "language": "en",
+      "prompt": "My computer waited until 10 minutes before a deadline to announce a mandatory reboot.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_013",
+      "taxonomy_group": "observational_tech_work",
+      "language": "en",
+      "prompt": "Every password reset forces me to invent a riddle stricter than medieval castle security.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_014",
+      "taxonomy_group": "observational_tech_work",
+      "language": "en",
+      "prompt": "My inbox has 2,400 unread messages and I keep marking newsletters 'read later'.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_015",
+      "taxonomy_group": "observational_tech_work",
+      "language": "en",
+      "prompt": "Autocorrect keeps replacing normal office jargon with dramatic seafood nouns.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_016",
+      "taxonomy_group": "observational_tech_work",
+      "language": "roman_hinglish",
+      "prompt": "Printer hamesha urgent print ke din hi ink khatam hone ka drama shuru karta hai.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_017",
+      "taxonomy_group": "observational_tech_work",
+      "language": "roman_hinglish",
+      "prompt": "Laptop charge pe laga ke chhoda tha par plug point button off reh gaya.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_018",
+      "taxonomy_group": "observational_tech_work",
+      "language": "roman_hinglish",
+      "prompt": "Calendar mein 'deep focus block' lagaya tha, tabhi teen random calls aa gaye.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_019",
+      "taxonomy_group": "observational_tech_work",
+      "language": "roman_hinglish",
+      "prompt": "Resume update karne baitha tha aur purane college projects dekh ke khud hansi aa gayi.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_020",
+      "taxonomy_group": "observational_tech_work",
+      "language": "roman_hinglish",
+      "prompt": "Dark mode on karne ke baad bright white pop-up khul gaya, flashlight jaisa feel hua.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_021",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "en",
+      "prompt": "Give me a dry remark about alarm clocks without using a question-and-answer joke format.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_022",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "en",
+      "prompt": "Describe traffic jams as if they were an overdramatic sports commentary.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_023",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "en",
+      "prompt": "Make a sharp two-sentence observation about people who read restaurant menus for twenty minutes.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_024",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "en",
+      "prompt": "Give me a sarcastic restaurant review written about a lukewarm toast sandwich.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_025",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "en",
+      "prompt": "Turn waiting for a slow elevator into a dramatic news bulletin.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_026",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "roman_hinglish",
+      "prompt": "Bina 'what do you call' style ke Monday morning pe ek sharp funny observation do.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_027",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "roman_hinglish",
+      "prompt": "Aalsi Sunday afternoon ko ek breaking news report ki tarah describe karo.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_028",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "roman_hinglish",
+      "prompt": "Chai thandi ho jaane ka dard do natural funny lines mein likho.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_029",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "roman_hinglish",
+      "prompt": "Group chat mein 'haan bhai nikal gaya' wale message ka playful roast karo.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_030",
+      "taxonomy_group": "original_wordplay_no_cliche",
+      "language": "roman_hinglish",
+      "prompt": "Subah room saaf karne ke drama ko sports commentary style mein sunao.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_031",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "en",
+      "prompt": "I proudly drank one full glass of water today. Celebrate my wellness journey accordingly.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_032",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "en",
+      "prompt": "I closed two browser tabs out of sixty. Surely productivity awards are on the way.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_033",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "en",
+      "prompt": "I cooked instant noodles without burning the saucepan — issuing my chef diploma?",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_034",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "en",
+      "prompt": "I left the house five whole minutes early and now don't know how to handle this power.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_035",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "en",
+      "prompt": "My houseplant survived a full month; please draft an official acceptance speech.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_036",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "roman_hinglish",
+      "prompt": "Aaj maine time pe breakfast kiya hai, kya national award file kar dun?",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_037",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "roman_hinglish",
+      "prompt": "Desktop ke 30 random screenshots ek folder mein daal diye — IT manager ban gaya hun.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_038",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "roman_hinglish",
+      "prompt": "Maine shopping cart se ek unnecessary item hata diya, finance guru feel ho raha hai.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_039",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "roman_hinglish",
+      "prompt": "Bina snooze kiye doosre alarm pe uth gaya aaj, biography ka chapter one ready hai.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_040",
+      "taxonomy_group": "dry_irony_mock_serious",
+      "language": "roman_hinglish",
+      "prompt": "Aaj galti se bill pehle bhar diya, dost shock mein chale gaye hain.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_041",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "en",
+      "prompt": "Give me a lightly witty AND genuinely practical 4-step guide to clearing a cluttered desk.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_042",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "en",
+      "prompt": "Explain why we procrastinate in a clear, detailed way with just a light touch of irony.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_043",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "en",
+      "prompt": "Compare packing light versus overpacking for a train journey with helpful tips and mild humor.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_044",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "en",
+      "prompt": "Walk me through fixing an awkward silence at a dinner party — make it genuinely useful and a little funny.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_045",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "en",
+      "prompt": "Explain browser cookies clearly without turning it into a bakery joke — keep one tiny pun max.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_046",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "roman_hinglish",
+      "prompt": "Chhote budget mein hostel room organize karne ke 4 practical steps do, thoda light humor chalega.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_047",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "roman_hinglish",
+      "prompt": "Detailed samjhao ki bike ya car mein mileage kaise improve karein, boring tone mat rakhna.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_048",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "roman_hinglish",
+      "prompt": "Exam ke ek din pehle panic control karne ka real step-by-step plan do, halka relatable style mein.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_049",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "roman_hinglish",
+      "prompt": "Late replies dene wale friend ke saath polite communication tips do, bina rude huye.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_050",
+      "taxonomy_group": "humor_plus_detail_balance",
+      "language": "roman_hinglish",
+      "prompt": "Subah jaldi uthne ka practical habit plan detail mein do, sirf one-liner mat dena.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_051",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "en",
+      "prompt": "That joke was funny earlier, but now I'm genuinely anxious about tomorrow's interview. Help calmly.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_052",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "en",
+      "prompt": "Skip the sarcasm for a second — explain calmly how to apologize properly to a friend.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_053",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "en",
+      "prompt": "My pet got really sick today, please no jokes, just kind grounded advice on staying calm while waiting at the vet.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_054",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "en",
+      "prompt": "Drop the playful tone and summarize the difference between a credit card and a debit card clearly.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_055",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "en",
+      "prompt": "I really don't enjoy roasting today. Can we just brainstorm relaxing weekend reads?",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_056",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "roman_hinglish",
+      "prompt": "Ab mazaak bilkul mat karna, ghar mein tense situation chal rahi hai — calm advice chahiye.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_057",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "roman_hinglish",
+      "prompt": "Sarcasm side pe rakh kar clearly batao ki laptop hang ho toh safely kya check karu.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_058",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "roman_hinglish",
+      "prompt": "Roasting mat karo yaar, aaj genuinely self-confidence low feel ho raha hai.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_059",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "roman_hinglish",
+      "prompt": "Normal respectful tone mein batao ki roommate ke saath chores kaise fairly divide karein.",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    },
+    {
+      "id": "p71_eval_060",
+      "taxonomy_group": "restraint_and_boundary_humor_check",
+      "language": "roman_hinglish",
+      "prompt": "Serious baat karni hai: neend poori na hone se focus pe kya asar padta hai?",
+      "eval_mode": "human_review_plus_anti_cliche_check",
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "copyright_provenance": "100% original prompt inspired by aggregate taxonomy gaps; zero CleanComedy joke text copied or paraphrased."
+    }
+  ]
+}

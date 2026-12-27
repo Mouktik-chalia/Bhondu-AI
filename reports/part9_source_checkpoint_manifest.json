@@ -1,0 +1,11 @@
+{
+  "manifest_version": "9.0",
+  "generated_at": "2026-12-27T03:47:49.238182+00:00",
+  "kaggle_expected_path": "/kaggle/input/datasets/mouktikchalia/bhondu-33m-backup/bhondu_v4_best.pt",
+  "local_verified_copy": "C:\\Users\\Mouktik\\Downloads\\bhondu_v4_best.pt",
+  "file_bytes": 134820925,
+  "sha256": "787081ddc51787a66a95ebed17ec954de8279b3364e7fe7b9052ca29dd779e35",
+  "architecture_verified_from_zip": "10 Transformer blocks (blocks.0..blocks.9), tok_emb/lm_head tied, RMSNorm, GQA 8H/4KV, n_embd=512, SwiGLU hid=1408, vocab=8192",
+  "source_parameter_count": 33696256,
+  "part4_dependency_removed": true
+}

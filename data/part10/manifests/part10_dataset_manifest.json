@@ -1,0 +1,104 @@
+{
+  "manifest_version": "10.0",
+  "generated_at": "2026-12-27T06:38:35.401147+00:00",
+  "tokenizer_path": "C:\\Users\\Mouktik\\Downloads\\tokenizer_8k.json",
+  "tokenizer_sha256": "5201306d0eb08075c17a795e69082ce9c2c60eed49315b4b817b63ca59b282c0",
+  "base_leak_fix": {
+    "dropped_val": 4,
+    "dropped_train": 43
+  },
+  "user_batch_qa": {
+    "kept": 480,
+    "skipped_overlap": 0,
+    "note": "Provenance=user_submitted_batch_qa (480 of 500; Q281-Q300 pending). Double-check upstream ToS if any reply came from an external AI."
+  },
+  "flirtflip_mit": {
+    "repo": "shirshatzman/flirtflip-dataset",
+    "revision": "8ee98450c90bd317d79eb8ed86dfa6bb2ec9dab0",
+    "license": "MIT",
+    "raw_rows": 1071,
+    "unique_clean_pool": 710,
+    "selected_diverse": 320,
+    "skipped_dup": 1386
+  },
+  "splits": {
+    "train": 3985,
+    "val": 448,
+    "test": 456,
+    "new_only_train": 728,
+    "new_only_val": 36,
+    "new_only_test": 36
+  },
+  "by_language_train": {
+    "roman_hinglish": 932,
+    "en": 3053
+  },
+  "by_category_train": {
+    "A_everyday_bakchodi": 1081,
+    "B_playful_teasing": 46,
+    "C_witty_comebacks": 46,
+    "D_fake_care_friendly_roast": 46,
+    "E_mock_superiority": 46,
+    "F_contextual_callbacks": 1099,
+    "G_absurd_exaggeration": 46,
+    "H_mock_serious_announcements": 46,
+    "I_self_praise_deflection": 46,
+    "J_compliments_playful_flirting": 292,
+    "K_boredom_random_chat": 2,
+    "L_studies_and_work": 134,
+    "M_food_travel_gym_daily": 210,
+    "N_emotional_restraint": 46,
+    "O_normal_informative_no_humor": 799
+  },
+  "by_source_train": {
+    "OpenAssistant/oasst1": 294,
+    "OpenAssistant/oasst2": 2387,
+    "bhondu_part10_user_batch_qa": 440,
+    "local_phase42_approved_hinglish": 576,
+    "shirshatzman/flirtflip-dataset": 288
+  },
+  "leakage_audit": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "exact_bytebpe_tokens": {
+    "part8_base_train_clean": {
+      "rows": 3257,
+      "total_raw_tokens": 944250,
+      "en_sup_toks": 727347,
+      "hi_sup_toks": 23246,
+      "gt_512_rows": 449
+    },
+    "part10_full_train": {
+      "rows": 3985,
+      "total_raw_tokens": 1027008,
+      "en_sup_toks": 740026,
+      "hi_sup_toks": 67855,
+      "gt_512_rows": 479
+    },
+    "part10_full_val": {
+      "rows": 448,
+      "total_raw_tokens": 128750,
+      "en_sup_toks": 95920,
+      "hi_sup_toks": 4451,
+      "gt_512_rows": 57
+    },
+    "part10_full_test": {
+      "rows": 456,
+      "total_raw_tokens": 119764,
+      "en_sup_toks": 91437,
+      "hi_sup_toks": 4493,
+      "gt_512_rows": 42
+    },
+    "hinglish_supervised_token_multiplier": 2.92
+  },
+  "sha256": {
+    "unified_train.jsonl": "120a7906a3eb3b1b97312e72c2282c6744369dc62e9dd0d0ca29d6144acd15c7",
+    "unified_validation.jsonl": "25813cbddebc66e35698bd9a84809830a2eca3b6cfb6eab2b19e47aa0f09eb1d",
+    "unified_test.jsonl": "b412013ede6a78bee5d1d3b0e9283bae1f8b2dc2a0328c76c1791f5f733edd1c",
+    "part10_new_only_train.jsonl": "868af4733d07488670488026cf194ebda7349801455712f6a3bef23af2dcdf2a",
+    "part10_new_only_val.jsonl": "6537b705c78a77b496d5a4d31461e7eecffeffe112ed5fee6e9e077ae385f81f",
+    "part10_new_only_test.jsonl": "dd91a3fcd8df9b7b6a5570a7fcc0b6b6eba594ed193f4de200e4a5c226fb4e76"
+  }
+}

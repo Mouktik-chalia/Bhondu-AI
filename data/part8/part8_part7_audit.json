@@ -1,0 +1,171 @@
+{
+  "audit_version": "8.0",
+  "generated_at": "2026-12-26T15:42:00.955971+00:00",
+  "source_of_truth_exec_nb": "notebook0172fb5fdb_(8).ipynb",
+  "disk_nb_cells": 11,
+  "exec_nb_cells": 11,
+  "exec_nb_errors": [],
+  "verified_phase42_approved": {
+    "total": 725,
+    "splits": {
+      "train": 583,
+      "val": 71,
+      "test": 71
+    },
+    "embedded_multiturn_rows_requiring_split": 77,
+    "assistant_word_count_stats": {
+      "min": 4,
+      "median": 17,
+      "p90": 25,
+      "max": 35,
+      "ge_40_words": 0
+    }
+  },
+  "verified_part7_execution": {
+    "readiness_status": "BLOCKED",
+    "optimizer_steps_executed": 0,
+    "part7_trained_checkpoint_created": false,
+    "multi_turn_clean_split_in_c4": true,
+    "zero_leakage_in_c4": true,
+    "empty_categories_in_exec_c4": [
+      "B_playful_teasing",
+      "C_witty_comebacks",
+      "D_fake_care_friendly_roast",
+      "E_mock_superiority",
+      "G_absurd_exaggeration",
+      "H_mock_serious_announcements",
+      "I_self_praise_deflection"
+    ],
+    "empty_category_count": 7,
+    "part7_seeds_pending_human_review": 90,
+    "target_unique_approved": 9950,
+    "remaining_deficit": 9225,
+    "sha256_all_4_checkpoints_distinct": true
+  },
+  "verified_eval_150": {
+    "total": 150,
+    "modes": {
+      "auto_scored": 70,
+      "human_review": 80
+    },
+    "human_review_counted_as_passed": false
+  },
+  "verified_4_model_multiseed_comparison": {
+    "part3": {
+      "sha256_prefix": "e5ea8406fd37",
+      "auto_scored": 70,
+      "human_review_unscored": 80,
+      "auto_acc_mean": 0.3,
+      "auto_acc_std": 0.0378,
+      "malformed_mean": 12.67,
+      "cliche_opening_rate": 0.0,
+      "near_duplicate_pair_rate": 0.0,
+      "under_detailed_all": 0.735,
+      "under_detailed_auto_only": 0.7821,
+      "hit_max_tokens_rate": 0.0,
+      "factual_loss": {
+        "loss": 5.8634,
+        "ppl": 351.92,
+        "convs": 24,
+        "assistant_tokens": 991
+      },
+      "conv_loss": {
+        "loss": 6.1201,
+        "ppl": 454.92,
+        "convs": 47,
+        "assistant_tokens": 1709
+      }
+    },
+    "part4": {
+      "sha256_full": "ac97dc86755649b0b666e51dc145e4d0b2bb39e9cb31e3897054262c86d49a48",
+      "sha256_prefix": "ac97dc867556",
+      "auto_scored": 70,
+      "human_review_unscored": 80,
+      "auto_acc_mean": 0.319,
+      "auto_acc_std": 0.033,
+      "malformed_mean": 12.67,
+      "cliche_opening_rate": 0.0,
+      "near_duplicate_pair_rate": 0.0,
+      "under_detailed_all": 0.657,
+      "under_detailed_auto_only": 0.7308,
+      "hit_max_tokens_rate": 0.0,
+      "factual_loss": {
+        "loss": 5.8631,
+        "ppl": 351.8,
+        "convs": 24,
+        "assistant_tokens": 991
+      },
+      "conv_loss": {
+        "loss": 6.1199,
+        "ppl": 454.8,
+        "convs": 47,
+        "assistant_tokens": 1709
+      }
+    },
+    "part5": {
+      "sha256_prefix": "22493301cfcf",
+      "auto_scored": 70,
+      "human_review_unscored": 80,
+      "auto_acc_mean": 0.2952,
+      "auto_acc_std": 0.0083,
+      "malformed_mean": 10.33,
+      "cliche_opening_rate": 0.0,
+      "near_duplicate_pair_rate": 0.0,
+      "under_detailed_all": 0.686,
+      "under_detailed_auto_only": 0.7564,
+      "hit_max_tokens_rate": 0.0022,
+      "factual_loss": {
+        "loss": 5.8634,
+        "ppl": 351.93,
+        "convs": 24,
+        "assistant_tokens": 991
+      },
+      "conv_loss": {
+        "loss": 6.1204,
+        "ppl": 455.05,
+        "convs": 47,
+        "assistant_tokens": 1709
+      }
+    },
+    "part6_best": {
+      "sha256_prefix": "a70ce56804ac",
+      "auto_scored": 70,
+      "human_review_unscored": 80,
+      "auto_acc_mean": 0.2143,
+      "auto_acc_std": 0.0495,
+      "malformed_mean": 1.33,
+      "cliche_opening_rate": 0.0,
+      "near_duplicate_pair_rate": 0.0,
+      "under_detailed_all": 0.882,
+      "under_detailed_auto_only": 0.8974,
+      "hit_max_tokens_rate": 0.0,
+      "factual_loss": {
+        "loss": 4.5491,
+        "ppl": 94.55,
+        "convs": 24,
+        "assistant_tokens": 991
+      },
+      "conv_loss": {
+        "loss": 4.7483,
+        "ppl": 115.39,
+        "convs": 47,
+        "assistant_tokens": 1709
+      }
+    }
+  },
+  "confirmed_parent_winner": "part4",
+  "disk_nb_fixes_already_present": {
+    "legacy_globals_check_removed": true,
+    "stale_temp_eval_py_guarded": true,
+    "fast_part4_mode": true,
+    "plain_language_report_card": true,
+    "inline_80_human_review_replies": true
+  },
+  "remaining_gaps_part8_must_solve": [
+    "Only 725 APPROVED records exist (0 >= 40 words) \u2014 model cannot learn detailed explanations or fluent English+Hinglish without approved diverse data.",
+    "part6_best proved 80.9M learns Roman Hinglish well (ppl 352->95, malformed 12.7->1.3) BUT catastrophically forgot English facts/instructions (31.9%->21.4%) due to missing English replay!",
+    "7 humour/personality categories (B, C, D, E, G, H, I) have 0 approved records; 90 Part 7 seeds remain QUARANTINED pending human review.",
+    "Eval suite needs expansion from 150 to 250+ independent scenarios covering code-switching, ambiguity, detailed explanations, context retention, and serious vs humorous behavior.",
+    "No live multi-turn interactive chat demo widget/script with checkpoint identity & decoding metadata existed in Part 7."
+  ]
+}

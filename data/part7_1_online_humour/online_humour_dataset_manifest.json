@@ -1,0 +1,175 @@
+{
+  "manifest_version": "7.1",
+  "generated_at": "2026-12-26T14:55:07.334186+00:00",
+  "schema_ref": "bhondu-ai/data/part7_dataset_schema.json",
+  "policy": {
+    "auto_approve_downloaded": false,
+    "repo_license_clears_underlying_rights": false,
+    "only_approved_enter_bhondu_sft": true,
+    "training_started": false,
+    "existing_725_approved_modified": false
+  },
+  "totals": {
+    "requested_sources": 7,
+    "approved_sources": 0,
+    "pending_rights_review_sources": 1,
+    "rejected_sources": 6,
+    "approved_records": 0,
+    "pending_rights_review_auxiliary_records": 24848,
+    "direct_conversational_sft_records": 0,
+    "rejected_cleancomedy_en_rows": 19632
+  },
+  "sources": [
+    {
+      "repo_id": "gorovuha/CleanComedy",
+      "url": "https://huggingface.co/datasets/gorovuha/CleanComedy",
+      "revision": "6d96f4245733080cd7bfb787d013add85492d4ea",
+      "declared_license": "cc-by-4.0",
+      "underlying_content_provenance": "Verified via arXiv:2412.09203 & GitHub croissant-cleancomedy.json: aggregates amoudgl/short-jokes-dataset (scraped web/Reddit), Pun of the Day, and Reddit subreddits; croissant metadata has NO per-record upstream source or license field. 0/24,848 independently cleared.",
+      "commercial_training_eligible": false,
+      "rights_status": "PENDING_RIGHTS_REVIEW",
+      "record_type": "standalone_humour",
+      "download_status": "DOWNLOADED_EN_ONLY",
+      "downloaded_files": [
+        {
+          "rfilename": "README.md",
+          "bytes": 2766,
+          "sha256": "5a639804dd053502846c5d75331a2da7d306de406e2d25382ea0e0a0e2a059f6"
+        },
+        {
+          "rfilename": "train/en/clean_comedy_en_text.csv",
+          "bytes": 4122418,
+          "sha256": "b1fd5b00b5fa789e2ca90953b16e3d20cb52548b015ff3e3b9933b92e27a37fb",
+          "actual_rows": 44480,
+          "readme_claimed_rows": 44481
+        }
+      ],
+      "skipped_files": [
+        {
+          "rfilename": "train/ru/clean_comedy_ru.csv",
+          "bytes": 8446334,
+          "reason": "Russian excluded"
+        }
+      ],
+      "converted_output": "online_humour_converted/cleancomedy_en_standalone_pending_rights.jsonl",
+      "converted_auxiliary_rows": 24848,
+      "rejected_rows": 19632,
+      "attribution_requirements": "Cite Vikhorev et al. (2024), arXiv:2412.09203, CC-BY-4.0 — insufficient alone without underlying joke rights clearance.",
+      "permission_needed": "Written proof/clearance of original rights for every upstream joke source included in CleanComedy English, plus full human toxicity/safety review (353 keyword-screened severe/offensive hits found!)."
+    },
+    {
+      "repo_id": "fchaubard/funny_bench",
+      "url": "https://huggingface.co/datasets/fchaubard/funny_bench",
+      "revision": "61c7bba8f4e386c7ee5ab113a74a6ede6b2a0a8e",
+      "declared_license": "apache-2.0",
+      "underlying_content_provenance": "29,729 TikTok stand-up comedy video clips transcribed via NVIDIA Canary-Qwen 2.5B + NeMo MSDD.",
+      "commercial_training_eligible": false,
+      "rights_status": "REJECTED",
+      "record_type": "standup_transcripts_sft_dpo",
+      "download_status": "SKIPPED_AFTER_PRE_DOWNLOAD_AUDIT_METADATA_ONLY",
+      "downloaded_files": [
+        {
+          "rfilename": "README.md",
+          "bytes": 4496,
+          "note": "Metadata/audit evidence only; 99.40 MB copyrighted stand-up parquets NOT downloaded."
+        }
+      ],
+      "repo_total_bytes": 99398505,
+      "permission_needed": "Individual copyright licenses from each comedian/rights holder + TikTok/Shofo commercial redistribution & AI training license."
+    },
+    {
+      "repo_id": "winduald/figlang2020-sarcasm",
+      "url": "https://huggingface.co/datasets/winduald/figlang2020-sarcasm",
+      "revision": "0fa4114fef16d86d851c7852f613edcef8fa3179",
+      "declared_license": "apache-2.0",
+      "underlying_content_provenance": "FigLang 2020 Shared Task (ACL 2020) — scraped Reddit threads ('[deleted]' confirmed in sample) / Twitter track.",
+      "commercial_training_eligible": false,
+      "rights_status": "REJECTED",
+      "record_type": "sarcasm_classification",
+      "download_status": "DOWNLOADED_FOR_AUDIT_ONLY",
+      "downloaded_files": [
+        {
+          "rfilename": "README.md",
+          "bytes": 497,
+          "sha256": "a52a1e4fea84253188317898ba42e123bb0d0b4f42072fadd31756d368e61e5b"
+        },
+        {
+          "rfilename": "data/train-00000-of-00001.parquet",
+          "bytes": 1418868,
+          "sha256": "84add9a49d011448325e1c3eee12fe49a5dfb85ba874f2d9c5963922c236a063",
+          "rows": 3600
+        },
+        {
+          "rfilename": "data/test-00000-of-00001.parquet",
+          "bytes": 1418868,
+          "sha256": "84add9a49d011448325e1c3eee12fe49a5dfb85ba874f2d9c5963922c236a063",
+          "rows": 3600
+        }
+      ],
+      "critical_integrity_defect": "train and test parquet files are 100% byte-for-byte identical (SHA-256 match = 100% train/test leakage!).",
+      "permission_needed": "Commercial Reddit/X API data licensing + author permissions; not convertible to chatbot SFT anyway (classification benchmark)."
+    },
+    {
+      "repo_id": "rahulvyasm/humor-chains",
+      "url": "https://huggingface.co/datasets/rahulvyasm/humor-chains",
+      "revision": null,
+      "declared_license": null,
+      "underlying_content_provenance": "Unreachable (HTTP 401 Unauthorized). Related ZSvedic/humor-chains is Reddit-sourced.",
+      "commercial_training_eligible": false,
+      "rights_status": "REJECTED",
+      "record_type": "unresolved",
+      "download_status": "FAILED_HTTP_401",
+      "downloaded_files": [],
+      "permission_needed": "Verify correct repo URL; if referring to ZSvedic/humor-chains, Reddit commercial licensing is required."
+    },
+    {
+      "repo_id": "llm-wizard/JokeGPT",
+      "url": "https://huggingface.co/datasets/llm-wizard/JokeGPT",
+      "revision": null,
+      "declared_license": null,
+      "underlying_content_provenance": "Unreachable (HTTP 401 Unauthorized). Related TzJ2006/JokeGPT-Dataset contains Reddit jokes + Qwen3-Gard + chatGPT 5 nano outputs.",
+      "commercial_training_eligible": false,
+      "rights_status": "REJECTED",
+      "record_type": "unresolved",
+      "download_status": "FAILED_HTTP_401",
+      "downloaded_files": [],
+      "permission_needed": "Verify correct repo URL; if referring to TzJ2006/JokeGPT-Dataset, Reddit + upstream LLM provider output ToS clearance required."
+    },
+    {
+      "repo_id": "obada-mustafa/SARC",
+      "url": "https://huggingface.co/datasets/obada-mustafa/SARC",
+      "revision": null,
+      "declared_license": null,
+      "underlying_content_provenance": "Unreachable (HTTP 401 Unauthorized). SARC denotes the Self-Annotated Reddit Corpus.",
+      "commercial_training_eligible": false,
+      "rights_status": "REJECTED",
+      "record_type": "sarcasm_classification",
+      "download_status": "FAILED_HTTP_401",
+      "downloaded_files": [],
+      "permission_needed": "Commercial Reddit content license required (SARC originates from Reddit comments)."
+    },
+    {
+      "repo_id": "stephenc222/stephen-dataset",
+      "url": "https://huggingface.co/datasets/stephenc222/stephen-dataset",
+      "revision": null,
+      "declared_license": null,
+      "underlying_content_provenance": "Unreachable (HTTP 401 Unauthorized). Related dgtalbug/stephen-dataset mixes Friends TV show transcripts + Reddit jokes + sarcasm headlines.",
+      "commercial_training_eligible": false,
+      "rights_status": "REJECTED",
+      "record_type": "unresolved",
+      "download_status": "FAILED_HTTP_401",
+      "downloaded_files": [],
+      "permission_needed": "Verify repo URL; copyrighted TV scripts (Friends) and Reddit content cannot be cleared by an Apache-2.0 repo tag."
+    }
+  ],
+  "practical_integration_v7_1": {
+    "taxonomy_file": "cleancomedy_humour_taxonomy.json",
+    "original_eval_prompts_file": "part7_1_humour_eval_prompts_original.json",
+    "import_pipeline": "bhondu-ai/scripts/part7_1_rights_import_pipeline.py",
+    "human_review_app": "bhondu-ai/tools/part7_review_app.html",
+    "alternatives_file": "alternative_commercially_usable_sources.json",
+    "import_status_report": "part7_1_import_status_report.json",
+    "legally_eligible_cleancomedy_records": 0,
+    "imported_cleancomedy_records": 0
+  }
+}

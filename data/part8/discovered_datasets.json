@@ -1,0 +1,3557 @@
+{
+  "generated_at": "2026-12-26T15:42:32.718306+00:00",
+  "total_unique_datasets_discovered": 154,
+  "queries_executed": 34,
+  "query_errors": 0,
+  "query_log": [
+    {
+      "category": "A_general_conversation",
+      "query": "everyday conversations",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "A_general_conversation",
+      "query": "multi-turn dialogue",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "A_general_conversation",
+      "query": "casual conversation",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "A_general_conversation",
+      "query": "oasst1",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "A_general_conversation",
+      "query": "soda dialogue",
+      "hits": 2,
+      "error": null
+    },
+    {
+      "category": "B_instruction_following",
+      "query": "dolly-15k",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "B_instruction_following",
+      "query": "no_robots",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "B_instruction_following",
+      "query": "smoltalk",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "B_instruction_following",
+      "query": "tulu-3-sft",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "B_instruction_following",
+      "query": "instruction response apache",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "C_factual_qa",
+      "query": "sciq",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "C_factual_qa",
+      "query": "openbookqa",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "C_factual_qa",
+      "query": "ai2_arc",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "C_factual_qa",
+      "query": "science explanations qa",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "C_factual_qa",
+      "query": "general knowledge qa",
+      "hits": 3,
+      "error": null
+    },
+    {
+      "category": "D_casual_personality_humour",
+      "query": "public domain humor",
+      "hits": 1,
+      "error": null
+    },
+    {
+      "category": "D_casual_personality_humour",
+      "query": "friendly banter",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "D_casual_personality_humour",
+      "query": "witty conversation",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "D_casual_personality_humour",
+      "query": "humorous dialogue",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "D_casual_personality_humour",
+      "query": "comedy dialogue",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "E_roman_hinglish_indian",
+      "query": "hinglish",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "E_roman_hinglish_indian",
+      "query": "hinglish conversation",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "E_roman_hinglish_indian",
+      "query": "hinglish chat",
+      "hits": 3,
+      "error": null
+    },
+    {
+      "category": "E_roman_hinglish_indian",
+      "query": "roman hindi",
+      "hits": 1,
+      "error": null
+    },
+    {
+      "category": "E_roman_hinglish_indian",
+      "query": "hindi english code switch",
+      "hits": 2,
+      "error": null
+    },
+    {
+      "category": "E_roman_hinglish_indian",
+      "query": "indian conversation",
+      "hits": 2,
+      "error": null
+    },
+    {
+      "category": "F_long_form_responses",
+      "query": "detailed explanations",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "F_long_form_responses",
+      "query": "step by step explanation",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "F_long_form_responses",
+      "query": "long form qa",
+      "hits": 2,
+      "error": null
+    },
+    {
+      "category": "F_long_form_responses",
+      "query": "oasst2",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "G_safety_and_boundaries",
+      "query": "prosocial-dialog",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "G_safety_and_boundaries",
+      "query": "empathetic dialogues",
+      "hits": 8,
+      "error": null
+    },
+    {
+      "category": "G_safety_and_boundaries",
+      "query": "safe conversation boundaries",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "category": "G_safety_and_boundaries",
+      "query": "hh-rlhf",
+      "hits": 8,
+      "error": null
+    }
+  ],
+  "curated_probe_status": [
+    {
+      "repo_id": "OpenAssistant/oasst1",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "OpenAssistant/oasst2",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "databricks/databricks-dolly-15k",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "HuggingFaceH4/no_robots",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "HuggingFaceTB/smoltalk",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "allenai/soda",
+      "status": "verified_exists"
+    },
+    {
+      "repo_id": "allenai/prosocial-dialog",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "allenai/sciq",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "allenai/openbookqa",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "allenai/ai2_arc",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "rajpurkar/squad",
+      "status": "verified_exists"
+    },
+    {
+      "repo_id": "google/boolq",
+      "status": "verified_exists"
+    },
+    {
+      "repo_id": "yoonholee/humor-greats-public-domain",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "findnitai/english-to-hinglish",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "Abhishekcr448/Hinglish-Everyday-Conversations-1M",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "rohitnagarkoti/hinglish-conversations",
+      "status": "unavailable:HTTPError"
+    },
+    {
+      "repo_id": "rv2302/hinglish-chatbot",
+      "status": "unavailable:HTTPError"
+    },
+    {
+      "repo_id": "Hinglish-NLP/hinglish-conversations",
+      "status": "unavailable:HTTPError"
+    },
+    {
+      "repo_id": "ai4bharat/BPCC",
+      "status": "verified_exists"
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-mixture",
+      "status": "already_found"
+    },
+    {
+      "repo_id": "tatsu-lab/alpaca",
+      "status": "verified_exists"
+    },
+    {
+      "repo_id": "Open-Orca/OpenOrca",
+      "status": "verified_exists"
+    }
+  ],
+  "datasets": [
+    {
+      "repo_id": "allenai/ai2_arc",
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+      "sha": "210d026faf9955653af8916fad021475a3f00453",
+      "downloads": 690603,
+      "likes": 373,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "allenai/sciq",
+      "url": "https://huggingface.co/datasets/allenai/sciq",
+      "sha": "2c94ad3e1aafab77146f384e23536f97a4849815",
+      "downloads": 173050,
+      "likes": 158,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-3.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "tatsu-lab/alpaca",
+      "url": "https://huggingface.co/datasets/tatsu-lab/alpaca",
+      "sha": "dce01c9b08f87459cf36a430d809084718273017",
+      "downloads": 166322,
+      "likes": 1030,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "curated_probe"
+      ],
+      "matched_queries": [
+        "curated_probe"
+      ]
+    },
+    {
+      "repo_id": "rajpurkar/squad",
+      "url": "https://huggingface.co/datasets/rajpurkar/squad",
+      "sha": "7b6d24c440a36b6815f21b70d25016731768db1f",
+      "downloads": 165213,
+      "likes": 473,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "curated_probe"
+      ],
+      "matched_queries": [
+        "curated_probe"
+      ]
+    },
+    {
+      "repo_id": "allenai/openbookqa",
+      "url": "https://huggingface.co/datasets/allenai/openbookqa",
+      "sha": "388097ea7776314e93a529163e0fea805b8a6454",
+      "downloads": 163782,
+      "likes": 150,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "unknown"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "databricks/databricks-dolly-15k",
+      "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+      "sha": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+      "downloads": 150000,
+      "likes": 1060,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-3.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "OpenAssistant/oasst1",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+      "sha": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+      "downloads": 143757,
+      "likes": 1644,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "ru",
+        "de",
+        "pl",
+        "th",
+        "vi",
+        "sv",
+        "bn",
+        "da",
+        "he",
+        "it",
+        "fa",
+        "sk",
+        "id",
+        "nb",
+        "el",
+        "nl",
+        "hu",
+        "eu",
+        "zh",
+        "eo",
+        "ja",
+        "ca",
+        "cs",
+        "bg",
+        "fi",
+        "pt",
+        "tr",
+        "ro",
+        "ar",
+        "uk",
+        "gl",
+        "fr",
+        "ko"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "HuggingFaceTB/smoltalk",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk",
+      "sha": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+      "downloads": 94818,
+      "likes": 473,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "Anthropic/hh-rlhf",
+      "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf",
+      "sha": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
+      "downloads": 86822,
+      "likes": 2252,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "google/boolq",
+      "url": "https://huggingface.co/datasets/google/boolq",
+      "sha": "35b264d03638db9f4ce671b711558bf7ff0f80d5",
+      "downloads": 75175,
+      "likes": 117,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-3.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "curated_probe"
+      ],
+      "matched_queries": [
+        "curated_probe"
+      ]
+    },
+    {
+      "repo_id": "HuggingFaceTB/smoltalk2",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2",
+      "sha": "fc6cc2103c066455aade5d7fbb346039ae36ca5e",
+      "downloads": 74667,
+      "likes": 185,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-mixture",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture",
+      "sha": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
+      "downloads": 71710,
+      "likes": 282,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "odc-by"
+      ],
+      "languages": [
+        "amh",
+        "arb",
+        "ary",
+        "ars",
+        "acq",
+        "arz",
+        "apc",
+        "ben",
+        "ceb",
+        "dan",
+        "deu",
+        "ell",
+        "eng",
+        "eus",
+        "fil",
+        "fin",
+        "fra",
+        "gle",
+        "guj",
+        "hat",
+        "hau",
+        "hin",
+        "hun",
+        "ibo",
+        "ind",
+        "ita",
+        "jav",
+        "jpn",
+        "kan",
+        "kir",
+        "kor",
+        "kur",
+        "lit",
+        "mal",
+        "mar",
+        "mlg",
+        "msa",
+        "mya",
+        "nep",
+        "nld",
+        "nso",
+        "nya",
+        "pan",
+        "pes",
+        "pol",
+        "por",
+        "pus",
+        "rus",
+        "sin",
+        "sna",
+        "snd",
+        "som",
+        "spa",
+        "sqi",
+        "srp",
+        "sun",
+        "swa",
+        "swe",
+        "tam",
+        "tel",
+        "tha",
+        "tur",
+        "ukr",
+        "urd",
+        "vie",
+        "wol",
+        "xho",
+        "yor",
+        "zho",
+        "zul"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "OpenAssistant/oasst2",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst2",
+      "sha": "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+      "downloads": 43002,
+      "likes": 308,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "ru",
+        "de",
+        "pl",
+        "th",
+        "vi",
+        "sv",
+        "bn",
+        "da",
+        "he",
+        "it",
+        "fa",
+        "sk",
+        "id",
+        "nb",
+        "el",
+        "nl",
+        "hu",
+        "eu",
+        "zh",
+        "eo",
+        "ja",
+        "ca",
+        "cs",
+        "bg",
+        "fi",
+        "pt",
+        "tr",
+        "ro",
+        "ar",
+        "uk",
+        "gl",
+        "fr",
+        "ko"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "HuggingFaceH4/no_robots",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/no_robots",
+      "sha": "e6f9a4ac5c37faeb744ba9ecf0473184d7f8105b",
+      "downloads": 37530,
+      "likes": 602,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "argilla/databricks-dolly-15k-curated-en",
+      "url": "https://huggingface.co/datasets/argilla/databricks-dolly-15k-curated-en",
+      "sha": "4dcd1dedbe148307a833c931b21ca456a1fc4281",
+      "downloads": 34455,
+      "likes": 45,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "HuggingFaceTB/smol-smoltalk",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk",
+      "sha": "f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc",
+      "downloads": 28137,
+      "likes": 179,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-personas-instruction-following",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-personas-instruction-following",
+      "sha": "fe0c7d350c9b4542b8d829a6f1daa1c259f0ba0e",
+      "downloads": 26209,
+      "likes": 71,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "odc-by"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "Open-Orca/OpenOrca",
+      "url": "https://huggingface.co/datasets/Open-Orca/OpenOrca",
+      "sha": "e9c87b4abb2609913751f9b26553fdb9c061796c",
+      "downloads": 15890,
+      "likes": 1566,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "curated_probe"
+      ],
+      "matched_queries": [
+        "curated_probe"
+      ]
+    },
+    {
+      "repo_id": "allenai/soda",
+      "url": "https://huggingface.co/datasets/allenai/soda",
+      "sha": "fdc848ab0183208ea7808206c91c724414d0a071",
+      "downloads": 11959,
+      "likes": 170,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "curated_probe"
+      ],
+      "matched_queries": [
+        "curated_probe"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-personas-math-grade",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-personas-math-grade",
+      "sha": "275a3e54d65643e39930dde5372f384e6136da88",
+      "downloads": 10277,
+      "likes": 11,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-personas-math",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-personas-math",
+      "sha": "46add032f5203fd96efbd54d074198981ed57d25",
+      "downloads": 8609,
+      "likes": 16,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "opencsg/smoltalk-chinese",
+      "url": "https://huggingface.co/datasets/opencsg/smoltalk-chinese",
+      "sha": "5edf5d0d7b06794755cf78b274a150a4efe1c9d4",
+      "downloads": 4868,
+      "likes": 52,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "HuggingFaceTB/everyday-conversations-llama3.1-2k",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/everyday-conversations-llama3.1-2k",
+      "sha": "14f543216b9ba42b6b951dc5bd199460d193b162",
+      "downloads": 4661,
+      "likes": 152,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "everyday conversations"
+      ]
+    },
+    {
+      "repo_id": "docling-project/doclang-smoltalk",
+      "url": "https://huggingface.co/datasets/docling-project/doclang-smoltalk",
+      "sha": "6e03fd5c22ed57461b90268f6d12e3e8a6a1e67a",
+      "downloads": 4440,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "ai4bharat/BPCC",
+      "url": "https://huggingface.co/datasets/ai4bharat/BPCC",
+      "sha": "5bde309374f21c39e7c3d505f28ae11f58f2a220",
+      "downloads": 4335,
+      "likes": 59,
+      "gated": "auto",
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "curated_probe"
+      ],
+      "matched_queries": [
+        "curated_probe"
+      ]
+    },
+    {
+      "repo_id": "allenai/prosocial-dialog",
+      "url": "https://huggingface.co/datasets/allenai/prosocial-dialog",
+      "sha": "d77d7ad3c624c51030f2f32c83e892b3d620b3d4",
+      "downloads": 3771,
+      "likes": 119,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "docling-project/doclang-smoltalk2",
+      "url": "https://huggingface.co/datasets/docling-project/doclang-smoltalk2",
+      "sha": "9afad84236afac1b1d9d59d25d4dd755aa1f95d8",
+      "downloads": 3601,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-personas-math-grade-filtered",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-personas-math-grade-filtered",
+      "sha": "d1d1fc91e23d9a608280f1e31d5d730bd5536608",
+      "downloads": 3316,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "agarwalayushi/hinglish",
+      "url": "https://huggingface.co/datasets/agarwalayushi/hinglish",
+      "sha": "6aa2a2e6e07e63f84a5b2e388605372b06bbbb97",
+      "downloads": 3282,
+      "likes": 8,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish"
+      ]
+    },
+    {
+      "repo_id": "Estwld/empathetic_dialogues_llm",
+      "url": "https://huggingface.co/datasets/Estwld/empathetic_dialogues_llm",
+      "sha": "e85c6e00b972d7340b9f61165b48e207425cd6e0",
+      "downloads": 2989,
+      "likes": 32,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "facebook/empathetic_dialogues",
+      "url": "https://huggingface.co/datasets/facebook/empathetic_dialogues",
+      "sha": "9e2bcd65bc66b458e226f0eda6808bf7d831b3e0",
+      "downloads": 2925,
+      "likes": 139,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "kunishou/databricks-dolly-15k-ja",
+      "url": "https://huggingface.co/datasets/kunishou/databricks-dolly-15k-ja",
+      "sha": "6391034b0126850543299cda071dc6281c31a6fb",
+      "downloads": 2860,
+      "likes": 89,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-3.0"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "philschmid/dolly-15k-oai-style",
+      "url": "https://huggingface.co/datasets/philschmid/dolly-15k-oai-style",
+      "sha": "424e34fba86db61badbb387e24c87920ea4c93ba",
+      "downloads": 2313,
+      "likes": 8,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-olmo-2-mixture-0225",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture-0225",
+      "sha": "d91a0785ade02942520280fb484866fce41e448f",
+      "downloads": 2221,
+      "likes": 23,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "HuggingFaceH4/databricks_dolly_15k",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/databricks_dolly_15k",
+      "sha": "222c42f7bef7c78770f538e8364a40b65aad2d2e",
+      "downloads": 2195,
+      "likes": 24,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-3.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "kunishou/hh-rlhf-49k-ja-single-turn",
+      "url": "https://huggingface.co/datasets/kunishou/hh-rlhf-49k-ja-single-turn",
+      "sha": "4c500410d2b2602e86f60f05f17bf26a4cc570f7",
+      "downloads": 2032,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "dianavdavidson/MUCS-Hinglish",
+      "url": "https://huggingface.co/datasets/dianavdavidson/MUCS-Hinglish",
+      "sha": "3c66ee127a7b0e0a746d4df1002858567135edc1",
+      "downloads": 1899,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "hi"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-personas-code",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-personas-code",
+      "sha": "1412abe88dd2976af977260788e033013449f7b2",
+      "downloads": 1797,
+      "likes": 17,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "allenai/tulu-3-sft-olmo-2-mixture",
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture",
+      "sha": "2d335ef93d9ad35e718e201c2aabefa08032a3d3",
+      "downloads": 1768,
+      "likes": 65,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "odc-by"
+      ],
+      "languages": [
+        "amh",
+        "arb",
+        "ary",
+        "ars",
+        "acq",
+        "arz",
+        "apc",
+        "ben",
+        "ceb",
+        "dan",
+        "deu",
+        "ell",
+        "eng",
+        "eus",
+        "fil",
+        "fin",
+        "fra",
+        "gle",
+        "guj",
+        "hat",
+        "hau",
+        "hin",
+        "hun",
+        "ibo",
+        "ind",
+        "ita",
+        "jav",
+        "jpn",
+        "kan",
+        "kir",
+        "kor",
+        "kur",
+        "lit",
+        "mal",
+        "mar",
+        "mlg",
+        "msa",
+        "mya",
+        "nep",
+        "nld",
+        "nso",
+        "nya",
+        "pan",
+        "pes",
+        "pol",
+        "por",
+        "pus",
+        "rus",
+        "sin",
+        "sna",
+        "snd",
+        "som",
+        "spa",
+        "sqi",
+        "srp",
+        "sun",
+        "swa",
+        "swe",
+        "tam",
+        "tel",
+        "tha",
+        "tur",
+        "ukr",
+        "urd",
+        "vie",
+        "wol",
+        "xho",
+        "yor",
+        "zho",
+        "zul"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "tulu-3-sft"
+      ]
+    },
+    {
+      "repo_id": "HuggingFaceTB/smoltalk-multilingual8-Qwen3-32B-main-gen",
+      "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk-multilingual8-Qwen3-32B-main-gen",
+      "sha": "b0b57b4f452ef9cccba6b47a8bee7b4df30df4ec",
+      "downloads": 1650,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "open-llm-leaderboard-old/details_souvik0306__mistral_7b_2epoch_norobots",
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_souvik0306__mistral_7b_2epoch_norobots",
+      "sha": "3f927a98faed708c2ce5cd9e151b15da599981e1",
+      "downloads": 1579,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "llm-jp/oasst2-33k-ja",
+      "url": "https://huggingface.co/datasets/llm-jp/oasst2-33k-ja",
+      "sha": "df6f564ceaa48d3435a200f9f926aa9ab71768a9",
+      "downloads": 1430,
+      "likes": 13,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "mlfoundations-dev/sci_question_exp__scp_116k__training_2k_for_GPQA",
+      "url": "https://huggingface.co/datasets/mlfoundations-dev/sci_question_exp__scp_116k__training_2k_for_GPQA",
+      "sha": "b7d811a5c3fa0fb68f2e1fb75bfc02cb7a8a8098",
+      "downloads": 1396,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "Archangel-system/oasst2-openai-native",
+      "url": "https://huggingface.co/datasets/Archangel-system/oasst2-openai-native",
+      "sha": "4b5f2239da8e0e5a3a945fe0b82cb271cee01235",
+      "downloads": 1315,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en",
+        "es",
+        "ru",
+        "zh",
+        "de",
+        "fr",
+        "pt",
+        "ca",
+        "it",
+        "th",
+        "uk",
+        "ja",
+        "eu",
+        "pl",
+        "vi",
+        "hu",
+        "ar",
+        "da",
+        "eo",
+        "tr",
+        "fi",
+        "nl",
+        "ko",
+        "id",
+        "he",
+        "cs"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "Abhishekcr448/Hinglish-Everyday-Conversations-1M",
+      "url": "https://huggingface.co/datasets/Abhishekcr448/Hinglish-Everyday-Conversations-1M",
+      "sha": "cf040b1b80857c6038eb73ddad441f0b435e02a6",
+      "downloads": 1219,
+      "likes": 20,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation",
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "everyday conversations",
+        "hinglish",
+        "hinglish conversation"
+      ]
+    },
+    {
+      "repo_id": "addyo07/noisy-hinglish-asr",
+      "url": "https://huggingface.co/datasets/addyo07/noisy-hinglish-asr",
+      "sha": "9c386ad8209f7b500c62bca7fe1f7ac4d78d61d7",
+      "downloads": 1200,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish"
+      ]
+    },
+    {
+      "repo_id": "jeenta/HinglishMemeX",
+      "url": "https://huggingface.co/datasets/jeenta/HinglishMemeX",
+      "sha": "2b68790187ac12f116e2bb08145341754754ff0d",
+      "downloads": 1164,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish"
+      ]
+    },
+    {
+      "repo_id": "HTH-inc/japanese-casual-conversational-speech-golden-dataset-preview",
+      "url": "https://huggingface.co/datasets/HTH-inc/japanese-casual-conversational-speech-golden-dataset-preview",
+      "sha": "bde458574b6f6ba46407e0955132d532170bbc63",
+      "downloads": 1107,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "other"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "ReactiveAI/smol-smoltalk-Interaction-SFT",
+      "url": "https://huggingface.co/datasets/ReactiveAI/smol-smoltalk-Interaction-SFT",
+      "sha": "b14ecaa9bbf384c2372bdb8035d7c415d6d613ab",
+      "downloads": 1066,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "smoltalk"
+      ]
+    },
+    {
+      "repo_id": "argilla/databricks-dolly-15k-curated-multilingual",
+      "url": "https://huggingface.co/datasets/argilla/databricks-dolly-15k-curated-multilingual",
+      "sha": "5f466e5af11fb82ea610acc5cf983dcb3a025840",
+      "downloads": 939,
+      "likes": 55,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-3.0"
+      ],
+      "languages": [
+        "es",
+        "de",
+        "fr"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "llm-jp/oasst1-21k-ja",
+      "url": "https://huggingface.co/datasets/llm-jp/oasst1-21k-ja",
+      "sha": "f05b5816a8c1ce8c1f5ae3cd87ae5a7b6409fea5",
+      "downloads": 935,
+      "likes": 16,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "IlyaGusev/oasst1_ru_main_branch",
+      "url": "https://huggingface.co/datasets/IlyaGusev/oasst1_ru_main_branch",
+      "sha": "295ce8d50a67d0e43dec067fcc69c4e0966136d1",
+      "downloads": 893,
+      "likes": 4,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "ru"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "IlyaGusev/oasst2_ru_main_branch",
+      "url": "https://huggingface.co/datasets/IlyaGusev/oasst2_ru_main_branch",
+      "sha": "8a7737c1d0c59913c8be8e8b389462046e6edb3e",
+      "downloads": 818,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "ru"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "Dong237/empathetic_dialogues_cleaned",
+      "url": "https://huggingface.co/datasets/Dong237/empathetic_dialogues_cleaned",
+      "sha": "1d1eee7594ca46c6741307e2e0851a990cb9258f",
+      "downloads": 763,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "RLHFlow/HH-RLHF-Helpful-standard",
+      "url": "https://huggingface.co/datasets/RLHFlow/HH-RLHF-Helpful-standard",
+      "sha": "a05d1a3d8de0f6beeb15316fe046ef426467307a",
+      "downloads": 744,
+      "likes": 4,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "Dahoas/full-hh-rlhf",
+      "url": "https://huggingface.co/datasets/Dahoas/full-hh-rlhf",
+      "sha": "75f72c304cfde536c03d1ecb0b63e564424338da",
+      "downloads": 735,
+      "likes": 94,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "findnitai/english-to-hinglish",
+      "url": "https://huggingface.co/datasets/findnitai/english-to-hinglish",
+      "sha": "f59272a5ecb0d8e98daf661330a8daa890d59994",
+      "downloads": 723,
+      "likes": 25,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish"
+      ]
+    },
+    {
+      "repo_id": "festvox/cmu_hinglish_dog",
+      "url": "https://huggingface.co/datasets/festvox/cmu_hinglish_dog",
+      "sha": "19796c6fb32020154cb2745d48704fa73e29b17d",
+      "downloads": 658,
+      "likes": 9,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-3.0",
+        "gfdl"
+      ],
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish"
+      ]
+    },
+    {
+      "repo_id": "raj9rthakur/synthesised-conv-hinglish",
+      "url": "https://huggingface.co/datasets/raj9rthakur/synthesised-conv-hinglish",
+      "sha": "a7fe22fd918e967175f340570074fdd924e380a5",
+      "downloads": 618,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish"
+      ]
+    },
+    {
+      "repo_id": "llm-jp/databricks-dolly-15k-ja",
+      "url": "https://huggingface.co/datasets/llm-jp/databricks-dolly-15k-ja",
+      "sha": "f8ae87df31fac05429d974264eeb35c453bde737",
+      "downloads": 596,
+      "likes": 18,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-3.0"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "jiyounglee0523/TransEnV_ai2_arc",
+      "url": "https://huggingface.co/datasets/jiyounglee0523/TransEnV_ai2_arc",
+      "sha": "8412390fa7920432161cf0f9cfc568a16c622924",
+      "downloads": 534,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "projecte-aina/openbookqa_ca",
+      "url": "https://huggingface.co/datasets/projecte-aina/openbookqa_ca",
+      "sha": "f3adee6b6a6e3581a9a1ad52302638136e2300cf",
+      "downloads": 521,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "ca"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "yjlee36/knowchat-multi-turn-dialogues",
+      "url": "https://huggingface.co/datasets/yjlee36/knowchat-multi-turn-dialogues",
+      "sha": "7a2927f4e64063c2c83921f431341b43901b068e",
+      "downloads": 480,
+      "likes": 3,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "CATIE-AQ/everyday-conversations-llama3.1-2k-in-french",
+      "url": "https://huggingface.co/datasets/CATIE-AQ/everyday-conversations-llama3.1-2k-in-french",
+      "sha": "42ffcd31a2f6a2532811ec695b3f50d9f51999cb",
+      "downloads": 468,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "fra"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "everyday conversations"
+      ]
+    },
+    {
+      "repo_id": "AIMadeSimpleResearch/simple-everyday-conversations",
+      "url": "https://huggingface.co/datasets/AIMadeSimpleResearch/simple-everyday-conversations",
+      "sha": "7d0fc8907a2fb3031aafa4ffce2076ba104864b7",
+      "downloads": 457,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "everyday conversations"
+      ]
+    },
+    {
+      "repo_id": "BSC-LT/openbookqa-es",
+      "url": "https://huggingface.co/datasets/BSC-LT/openbookqa-es",
+      "sha": "09dfe34afc1d2a037886eec9ff5e4cc0e9050545",
+      "downloads": 450,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "es"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "LeoZotos/sciq_full",
+      "url": "https://huggingface.co/datasets/LeoZotos/sciq_full",
+      "sha": "996d6f80a926220a34b2415805da2a90476da8e4",
+      "downloads": 441,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "Adapting/empathetic_dialogues_v2",
+      "url": "https://huggingface.co/datasets/Adapting/empathetic_dialogues_v2",
+      "sha": "cb66212ad29e9d25cb8a93e2a024926a82e1c8bc",
+      "downloads": 424,
+      "likes": 22,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "afl-3.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "Songqiao/databricks-dolly-15k-ja-gozaru-simple2",
+      "url": "https://huggingface.co/datasets/Songqiao/databricks-dolly-15k-ja-gozaru-simple2",
+      "sha": "568b49dd376218d553db2fdd4f2e44f8a3accef0",
+      "downloads": 414,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "dolly-15k"
+      ]
+    },
+    {
+      "repo_id": "Emulated-Inc/sci-quasar-redshift-survey-depth",
+      "url": "https://huggingface.co/datasets/Emulated-Inc/sci-quasar-redshift-survey-depth",
+      "sha": "2991663ec272805bb969433e12066f4a7a0456f6",
+      "downloads": 409,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "kunishou/oasst2-chat-68k-ja",
+      "url": "https://huggingface.co/datasets/kunishou/oasst2-chat-68k-ja",
+      "sha": "3b814d81f3821c6943250993d8667c8e2c45608f",
+      "downloads": 406,
+      "likes": 8,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "proxectonos/openbookqa_gl",
+      "url": "https://huggingface.co/datasets/proxectonos/openbookqa_gl",
+      "sha": "80a2c313434a8bbdb9c0538b068ac4da321a0dd6",
+      "downloads": 379,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "gl"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "croguana/oasst2-hr-eval",
+      "url": "https://huggingface.co/datasets/croguana/oasst2-hr-eval",
+      "sha": "c55d11cf2ca765eab0ffb9dbfe291fd3e0edd1cb",
+      "downloads": 377,
+      "likes": 0,
+      "gated": "manual",
+      "private": false,
+      "declared_licenses": [
+        "other"
+      ],
+      "languages": [
+        "hr"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "Nandini82/sciq-llama-template",
+      "url": "https://huggingface.co/datasets/Nandini82/sciq-llama-template",
+      "sha": "fb2bf76b5eb75c1d65bca61d640526e5351b0c20",
+      "downloads": 376,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "llm-jp/hh-rlhf-12k-ja",
+      "url": "https://huggingface.co/datasets/llm-jp/hh-rlhf-12k-ja",
+      "sha": "63914832ed0239ed518239ce2b1000724d1a8829",
+      "downloads": 374,
+      "likes": 15,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "JeenaAT/sciq-qa-dataset_llama_template",
+      "url": "https://huggingface.co/datasets/JeenaAT/sciq-qa-dataset_llama_template",
+      "sha": "d7c4ca667206ccc1fbfba67f27b7a5b32cb42952",
+      "downloads": 373,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "bdotloh/empathetic-dialogues-contexts",
+      "url": "https://huggingface.co/datasets/bdotloh/empathetic-dialogues-contexts",
+      "sha": "8447c236d6c6bf4986eb3e4330a41d258b727362",
+      "downloads": 368,
+      "likes": 25,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "AmberYifan/hhrlhf-spin-iter1",
+      "url": "https://huggingface.co/datasets/AmberYifan/hhrlhf-spin-iter1",
+      "sha": "22530d9845b0b29e9d0f385907b6c612cb9715ee",
+      "downloads": 365,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "kunishou/oasst1-89k-ja",
+      "url": "https://huggingface.co/datasets/kunishou/oasst1-89k-ja",
+      "sha": "f889b3264eb79d7392d6ba004c1646c1741df212",
+      "downloads": 360,
+      "likes": 26,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "mnm373/oasst2-33k-ja_reformatted",
+      "url": "https://huggingface.co/datasets/mnm373/oasst2-33k-ja_reformatted",
+      "sha": "c991957721692047ea9fac309b2fc933b9f8a173",
+      "downloads": 349,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "croguana/no-robots-hr-eval",
+      "url": "https://huggingface.co/datasets/croguana/no-robots-hr-eval",
+      "sha": "d81753604e4795430a1168d42bd44689dc04e5cc",
+      "downloads": 336,
+      "likes": 0,
+      "gated": "manual",
+      "private": false,
+      "declared_licenses": [
+        "other"
+      ],
+      "languages": [
+        "hr"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "SoAp9035/everyday-conversations-tur",
+      "url": "https://huggingface.co/datasets/SoAp9035/everyday-conversations-tur",
+      "sha": "f54bf0a5497ac56b4c257d81186e07110bd4dbdf",
+      "downloads": 327,
+      "likes": 8,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "tr"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "everyday conversations"
+      ]
+    },
+    {
+      "repo_id": "mosaicml/dolly_hhrlhf",
+      "url": "https://huggingface.co/datasets/mosaicml/dolly_hhrlhf",
+      "sha": "8193c9263cb5b413c723fd2a73b8ae17ab09557b",
+      "downloads": 310,
+      "likes": 113,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-3.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "hishab/openbookqa-bn",
+      "url": "https://huggingface.co/datasets/hishab/openbookqa-bn",
+      "sha": "6c37536b1712cf2607f9f52e2f4d10d25a3de53c",
+      "downloads": 293,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "unknown"
+      ],
+      "languages": [
+        "bn"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "marlosb/ai2_arc-pt",
+      "url": "https://huggingface.co/datasets/marlosb/ai2_arc-pt",
+      "sha": "8ab6c52da9a855baa57aaa1e63ddeb231e0a6d65",
+      "downloads": 288,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "shulijia/MNLP_M3_mcqa_dataset_openbookqa_cot",
+      "url": "https://huggingface.co/datasets/shulijia/MNLP_M3_mcqa_dataset_openbookqa_cot",
+      "sha": "12676cbe44329034c6fd5f6194e49eebc63ee56c",
+      "downloads": 281,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "AlborzDesign/persian-everyday-conversations",
+      "url": "https://huggingface.co/datasets/AlborzDesign/persian-everyday-conversations",
+      "sha": "662285cdba6ea4517ab4d0fc9c3c8949403e5cd1",
+      "downloads": 270,
+      "likes": 5,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "other"
+      ],
+      "languages": [
+        "fa"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "everyday conversations"
+      ]
+    },
+    {
+      "repo_id": "ai4bharat/ai2_arc-hi",
+      "url": "https://huggingface.co/datasets/ai4bharat/ai2_arc-hi",
+      "sha": "fe752b216195fc9a9802456f66f05a9080053f6d",
+      "downloads": 262,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "hi"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "lin-says/everyday-english-conversations",
+      "url": "https://huggingface.co/datasets/lin-says/everyday-english-conversations",
+      "sha": "d29cf035e3ac004d3c31b842a8bebd8d959dcf63",
+      "downloads": 259,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "en",
+        "zh",
+        "es",
+        "pt",
+        "vi",
+        "ja",
+        "id"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "everyday conversations"
+      ]
+    },
+    {
+      "repo_id": "open-llm-leaderboard-old/details_habanoz__tinyllama-oasst1-top1-instruct-full-lr1-5-v0.1",
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_habanoz__tinyllama-oasst1-top1-instruct-full-lr1-5-v0.1",
+      "sha": "6bf577a360a55b7b6ce38c788f85f371a9824eb4",
+      "downloads": 256,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "pixelsandpointers/empathetic_dialogues_for_lm",
+      "url": "https://huggingface.co/datasets/pixelsandpointers/empathetic_dialogues_for_lm",
+      "sha": "dca016ca9d4fb5f89e0b25a5bdbff348bbfe0bd2",
+      "downloads": 255,
+      "likes": 6,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "QCRI/AraDiCE-OpenBookQA",
+      "url": "https://huggingface.co/datasets/QCRI/AraDiCE-OpenBookQA",
+      "sha": "f4379035bd888b5bdec036d7018c57c9f341711f",
+      "downloads": 248,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-sa-4.0"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "brianist/empathetic_dialogues",
+      "url": "https://huggingface.co/datasets/brianist/empathetic_dialogues",
+      "sha": "aa769285658e99e101925beef8db6398ad4ee87f",
+      "downloads": 240,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "kunishou/oasst1-chat-44k-ja",
+      "url": "https://huggingface.co/datasets/kunishou/oasst1-chat-44k-ja",
+      "sha": "6e5f278b6fd864abf1ab27d3ff5064e2ef7acaea",
+      "downloads": 229,
+      "likes": 10,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "dikw/hh_rlhf_cn",
+      "url": "https://huggingface.co/datasets/dikw/hh_rlhf_cn",
+      "sha": "82fdd2b7f454e62715e0d7d940cafcad081a66fb",
+      "downloads": 229,
+      "likes": 79,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "llama2"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "hh-rlhf"
+      ]
+    },
+    {
+      "repo_id": "jazzysnake01/oasst1-en-hun-gemini",
+      "url": "https://huggingface.co/datasets/jazzysnake01/oasst1-en-hun-gemini",
+      "sha": "6da673bb3f8b879d79a889f5de51880707da9906",
+      "downloads": 227,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "open-llm-leaderboard-old/details_h2oai__h2ogpt-gm-oasst1-multilang-1024-20b",
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_h2oai__h2ogpt-gm-oasst1-multilang-1024-20b",
+      "sha": "16e5717b081cf371517995262c12b4840fedafb2",
+      "downloads": 225,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "oasst1"
+      ]
+    },
+    {
+      "repo_id": "edbeeching/details_edbeeching__Qwen3.5-2B-no-robots-sft",
+      "url": "https://huggingface.co/datasets/edbeeching/details_edbeeching__Qwen3.5-2B-no-robots-sft",
+      "sha": "814d00e7e42f3b4938d049ac3054a960902c13d3",
+      "downloads": 222,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "orkg/SciQA",
+      "url": "https://huggingface.co/datasets/orkg/SciQA",
+      "sha": "5ab1d0822517c1470e4891277d9de0eead69b8c2",
+      "downloads": 219,
+      "likes": 8,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "DukeCEICenter/Safety_Reasoning_Multi_Turn_Dialogue",
+      "url": "https://huggingface.co/datasets/DukeCEICenter/Safety_Reasoning_Multi_Turn_Dialogue",
+      "sha": "62236bc25479fb7eb756f0a551c65a3b439dcf99",
+      "downloads": 206,
+      "likes": 5,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "emozilla/soda_synthetic_dialogue",
+      "url": "https://huggingface.co/datasets/emozilla/soda_synthetic_dialogue",
+      "sha": "136197d1fdd50e82e7cb3228fc2cace5b8fe208a",
+      "downloads": 190,
+      "likes": 10,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "soda dialogue"
+      ]
+    },
+    {
+      "repo_id": "fuubian/SciQAData",
+      "url": "https://huggingface.co/datasets/fuubian/SciQAData",
+      "sha": "1730dc43acb4c35667bce40df9e02ee510a89682",
+      "downloads": 190,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "sciq"
+      ]
+    },
+    {
+      "repo_id": "bertin-project/oasst2_es_instruct_hf",
+      "url": "https://huggingface.co/datasets/bertin-project/oasst2_es_instruct_hf",
+      "sha": "f7a09051189c7974b9d04b907584746f2951faf2",
+      "downloads": 186,
+      "likes": 3,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "es"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "oasst2"
+      ]
+    },
+    {
+      "repo_id": "beratcmn/no_robots_turkish",
+      "url": "https://huggingface.co/datasets/beratcmn/no_robots_turkish",
+      "sha": "1c9ba75fb3c4eef03cc85b181a9a19440ad35936",
+      "downloads": 181,
+      "likes": 5,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "tr"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "open-llm-leaderboard-old/details_abhishek__autotrain-llama3-no-robots",
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_abhishek__autotrain-llama3-no-robots",
+      "sha": "377f12ccb4514235955619dbaf97313cf1c87d97",
+      "downloads": 180,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "lighteval/empathetic_dialogues",
+      "url": "https://huggingface.co/datasets/lighteval/empathetic_dialogues",
+      "sha": "f6ae2fb62990a0025ec5261c85aadb4253c15245",
+      "downloads": 170,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "empathetic dialogues"
+      ]
+    },
+    {
+      "repo_id": "yoonholee/humor-greats-public-domain",
+      "url": "https://huggingface.co/datasets/yoonholee/humor-greats-public-domain",
+      "sha": "89fadf5d0aa1ea9d9bc1675ce685d0d4047a9a95",
+      "downloads": 165,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc0-1.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "D_casual_personality_humour"
+      ],
+      "matched_queries": [
+        "public domain humor"
+      ]
+    },
+    {
+      "repo_id": "marcov/openbookqa_additional_promptsource",
+      "url": "https://huggingface.co/datasets/marcov/openbookqa_additional_promptsource",
+      "sha": "f2857c84a2b407ce5bb53160a0b7b8061545037d",
+      "downloads": 163,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "openbookqa"
+      ]
+    },
+    {
+      "repo_id": "SohamGhadge/casual-conversation",
+      "url": "https://huggingface.co/datasets/SohamGhadge/casual-conversation",
+      "sha": "fee7b8e4a8fb991c7450d293e27b6f774505eba6",
+      "downloads": 148,
+      "likes": 37,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "ssbuild/alpaca_prosocial-dialog",
+      "url": "https://huggingface.co/datasets/ssbuild/alpaca_prosocial-dialog",
+      "sha": "0fc4585a6f191ab03d2a14fb0bef32ca032e446c",
+      "downloads": 148,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "RiTA-nlp/ai2_arc_ita",
+      "url": "https://huggingface.co/datasets/RiTA-nlp/ai2_arc_ita",
+      "sha": "e1987bacf2849d530138e6719966af7a1e6d6750",
+      "downloads": 139,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "it"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "glossia/everyday-conversations-mimo-v2.6-flash",
+      "url": "https://huggingface.co/datasets/glossia/everyday-conversations-mimo-v2.6-flash",
+      "sha": "94c267dcc958ba2ec6be44e218ab0da47b8c9f54",
+      "downloads": 130,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "everyday conversations"
+      ]
+    },
+    {
+      "repo_id": "KETI-NLP/kor_ai2_arc",
+      "url": "https://huggingface.co/datasets/KETI-NLP/kor_ai2_arc",
+      "sha": "9bf70f95d828c70a2ee1856352c7edbb1ee19b64",
+      "downloads": 129,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "kilicai/turkish-sft-multi-turn-dialogue-10k",
+      "url": "https://huggingface.co/datasets/kilicai/turkish-sft-multi-turn-dialogue-10k",
+      "sha": "4bdec7a6f7b9fac010a939161df0e141d603eb5a",
+      "downloads": 124,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "monology/no-robots-vs-robots",
+      "url": "https://huggingface.co/datasets/monology/no-robots-vs-robots",
+      "sha": "fe23a38386b40c7887695d163807d2c811e5e2e5",
+      "downloads": 120,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "golden-eaglet/ai2-arc-science-qa",
+      "url": "https://huggingface.co/datasets/golden-eaglet/ai2-arc-science-qa",
+      "sha": "34c11aaef6392c0778780c37cea5c479cf7d2970",
+      "downloads": 119,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-sa-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "naradatum/hinglish-code-switched-conversations-v1",
+      "url": "https://huggingface.co/datasets/naradatum/hinglish-code-switched-conversations-v1",
+      "sha": "d347bc63d9c24e250b3478c411e4fbdd4db21d30",
+      "downloads": 118,
+      "likes": 2,
+      "gated": "manual",
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish conversation"
+      ]
+    },
+    {
+      "repo_id": "arihantbarjatya/hinglish_conversation_uncensored",
+      "url": "https://huggingface.co/datasets/arihantbarjatya/hinglish_conversation_uncensored",
+      "sha": "9f2811f56bc5a59dab6f653c50a4add76cc7d9b6",
+      "downloads": 117,
+      "likes": 0,
+      "gated": "manual",
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish conversation"
+      ]
+    },
+    {
+      "repo_id": "BramVanroy/no_robots_dutch",
+      "url": "https://huggingface.co/datasets/BramVanroy/no_robots_dutch",
+      "sha": "fb8bfd2efc03fb8c3850158e1a354d4dae2109c2",
+      "downloads": 115,
+      "likes": 2,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "discovery_categories": [
+        "B_instruction_following"
+      ],
+      "matched_queries": [
+        "no_robots"
+      ]
+    },
+    {
+      "repo_id": "one-thing/chatbot_arena_conversations_hinglish",
+      "url": "https://huggingface.co/datasets/one-thing/chatbot_arena_conversations_hinglish",
+      "sha": "8853d23e605d5efb4476eb1958e00bec18d38429",
+      "downloads": 113,
+      "likes": 6,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish conversation",
+        "hinglish chat"
+      ]
+    },
+    {
+      "repo_id": "Englishman2022/prosocial-dialog-filtered",
+      "url": "https://huggingface.co/datasets/Englishman2022/prosocial-dialog-filtered",
+      "sha": "e121e4fd886fadc030d633274c053b71839f9c20",
+      "downloads": 109,
+      "likes": 3,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "binhgiangnguyendanh/reddit_casual_conversation_for_alpaca_lora",
+      "url": "https://huggingface.co/datasets/binhgiangnguyendanh/reddit_casual_conversation_for_alpaca_lora",
+      "sha": "cb923dce7a874984bb42d66dd85aa7b78e2c6dc5",
+      "downloads": 104,
+      "likes": 6,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "tbilisi-ai-lab/ai2_arc-ka",
+      "url": "https://huggingface.co/datasets/tbilisi-ai-lab/ai2_arc-ka",
+      "sha": "039b9f92404ef58f55b996203b11cb2967fd5ca3",
+      "downloads": 101,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "odc-by"
+      ],
+      "languages": [
+        "ka",
+        "en"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "ai2_arc"
+      ]
+    },
+    {
+      "repo_id": "flammenai/casual-conversation-DPO",
+      "url": "https://huggingface.co/datasets/flammenai/casual-conversation-DPO",
+      "sha": "4a515caa270746e2906ee9c88528c329d09f37f5",
+      "downloads": 92,
+      "likes": 17,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "nisancoskun/turkish_general_knowledge_qa",
+      "url": "https://huggingface.co/datasets/nisancoskun/turkish_general_knowledge_qa",
+      "sha": "ac7edb9d4ad43eef9345bbd91faaa2e886bf5337",
+      "downloads": 91,
+      "likes": 3,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "tr"
+      ],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "general knowledge qa"
+      ]
+    },
+    {
+      "repo_id": "ankitdhiman/hinglish-conversations",
+      "url": "https://huggingface.co/datasets/ankitdhiman/hinglish-conversations",
+      "sha": "8e2db5e743ff9d3973030a01cd17e79aa9c7a11d",
+      "downloads": 88,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish conversation"
+      ]
+    },
+    {
+      "repo_id": "AronDaron/Refactor-Dialogue-1.4k-Multi-turn-Refactoring-Conversations",
+      "url": "https://huggingface.co/datasets/AronDaron/Refactor-Dialogue-1.4k-Multi-turn-Refactoring-Conversations",
+      "sha": "e7074293f846cc6949359247ef0685960fffdf9f",
+      "downloads": 87,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "AronDaron/Refactor-Dialogue-1.4k-Multi-turn-Refactoring-Conversations-Reasoning",
+      "url": "https://huggingface.co/datasets/AronDaron/Refactor-Dialogue-1.4k-Multi-turn-Refactoring-Conversations-Reasoning",
+      "sha": "d68155a03bcbc8ce6e13c1dc801ed38902165e70",
+      "downloads": 84,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "healthcare-biomedical-ai/Cirrhosis-Clinical-History-Taking-Multi-Turn-Dialogue-Dataset",
+      "url": "https://huggingface.co/datasets/healthcare-biomedical-ai/Cirrhosis-Clinical-History-Taking-Multi-Turn-Dialogue-Dataset",
+      "sha": "106e4374cd51b0ba8f4e8828b6560a500fc8e403",
+      "downloads": 67,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "yannelli/laravel-11-qa-long-form",
+      "url": "https://huggingface.co/datasets/yannelli/laravel-11-qa-long-form",
+      "sha": "fbf657e0ecc06216dab459e7747f3df7756ef265",
+      "downloads": 66,
+      "likes": 3,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "long form qa"
+      ]
+    },
+    {
+      "repo_id": "chatevaldstc12/ProsocialDialog",
+      "url": "https://huggingface.co/datasets/chatevaldstc12/ProsocialDialog",
+      "sha": "b2314b0aa59947ec46b724241ec2dd955485a60c",
+      "downloads": 66,
+      "likes": 0,
+      "gated": "auto",
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "AashishKumar/chatml-hinglish-conversation-gpt4",
+      "url": "https://huggingface.co/datasets/AashishKumar/chatml-hinglish-conversation-gpt4",
+      "sha": "4bc8424ff13932fa6f1f68dadf764c2ad961dae1",
+      "downloads": 65,
+      "likes": 3,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish conversation",
+        "hinglish chat"
+      ]
+    },
+    {
+      "repo_id": "ar5entum/hindi-english-roman-devnagiri-transliteration-corpus",
+      "url": "https://huggingface.co/datasets/ar5entum/hindi-english-roman-devnagiri-transliteration-corpus",
+      "sha": "30289de78a0968a808aee6d04ed70b561a81341d",
+      "downloads": 65,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "roman hindi"
+      ]
+    },
+    {
+      "repo_id": "DialogueCharacter/english_soda_unfiltered",
+      "url": "https://huggingface.co/datasets/DialogueCharacter/english_soda_unfiltered",
+      "sha": "7b53c34edbbe2f9dfd1911bedb19aaa2c39220d1",
+      "downloads": 59,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "soda dialogue"
+      ]
+    },
+    {
+      "repo_id": "Abhisingh-18/hindi-english-codeswitch-dataset",
+      "url": "https://huggingface.co/datasets/Abhisingh-18/hindi-english-codeswitch-dataset",
+      "sha": "11844f9248bde4591af7f3dda1fbd48d3ba3711e",
+      "downloads": 59,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "hi",
+        "en"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hindi english code switch"
+      ]
+    },
+    {
+      "repo_id": "agentlans/allenai-prosocial-dialog",
+      "url": "https://huggingface.co/datasets/agentlans/allenai-prosocial-dialog",
+      "sha": "c630acc11a4e5995df2b47da03c9fd90f7870f67",
+      "downloads": 59,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "BhabhaAI/Cross-Hindi-Hinglish-chat",
+      "url": "https://huggingface.co/datasets/BhabhaAI/Cross-Hindi-Hinglish-chat",
+      "sha": "f392dc1016a66e4ede34f2a8a352c6c8e618ca5e",
+      "downloads": 55,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish chat"
+      ]
+    },
+    {
+      "repo_id": "QingYuYunTu/Chinese_Historical_Heroes_Multi-turn_Dialogue_Dataset",
+      "url": "https://huggingface.co/datasets/QingYuYunTu/Chinese_Historical_Heroes_Multi-turn_Dialogue_Dataset",
+      "sha": "4afe3387bebd9adad5c7ca551a5150fb0aeb5449",
+      "downloads": 54,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "knowledge-education-research-datasets/French-Multi-Turn-Dialogue-Reasoning-QA-Dataset",
+      "url": "https://huggingface.co/datasets/knowledge-education-research-datasets/French-Multi-Turn-Dialogue-Reasoning-QA-Dataset",
+      "sha": "62ac14e55f1972b94de027b3c745980c6d96d6b6",
+      "downloads": 53,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "multi-turn dialogue"
+      ]
+    },
+    {
+      "repo_id": "Sourabh2/Daily_Conversation_Hinglish",
+      "url": "https://huggingface.co/datasets/Sourabh2/Daily_Conversation_Hinglish",
+      "sha": "4497e93e1677bb48b78d9668e95f275bfbab3c97",
+      "downloads": 50,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish conversation"
+      ]
+    },
+    {
+      "repo_id": "SeyhaLite/Translate-Khmer-Daily-Casual-Conversation",
+      "url": "https://huggingface.co/datasets/SeyhaLite/Translate-Khmer-Daily-Casual-Conversation",
+      "sha": "16b0facf9de6fe246abeae9e5fbace2190c435b8",
+      "downloads": 47,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "km",
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "VaniAgent/Hinglish-Everyday-Conversations-1M",
+      "url": "https://huggingface.co/datasets/VaniAgent/Hinglish-Everyday-Conversations-1M",
+      "sha": "e11313cf7257c7119e6d91a7726d03dd7d230ea1",
+      "downloads": 46,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "mit"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hinglish conversation"
+      ]
+    },
+    {
+      "repo_id": "CAiRE/prosocial-dialog-eng_Latn-vicuna-7b-v1.5",
+      "url": "https://huggingface.co/datasets/CAiRE/prosocial-dialog-eng_Latn-vicuna-7b-v1.5",
+      "sha": "09515200676141d8b4ff10f62a44a02fce703ada",
+      "downloads": 45,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "Resvand/Code-Switching_English-Hindi_Synthetic",
+      "url": "https://huggingface.co/datasets/Resvand/Code-Switching_English-Hindi_Synthetic",
+      "sha": "4ab7535dd4159654c0dc276027f5eebf76ffb0b2",
+      "downloads": 44,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "hindi english code switch"
+      ]
+    },
+    {
+      "repo_id": "HYUKI5/allenai__prosocial-dialog",
+      "url": "https://huggingface.co/datasets/HYUKI5/allenai__prosocial-dialog",
+      "sha": "374593703a14623c3758abae556e38b9dc5118f4",
+      "downloads": 42,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "cc-by-4.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "agentlans/SohamGhadge-casual-conversation",
+      "url": "https://huggingface.co/datasets/agentlans/SohamGhadge-casual-conversation",
+      "sha": "61a1fe00894ed31ec2161debc38c57633a4ae1a2",
+      "downloads": 37,
+      "likes": 3,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "CAiRE/prosocial-dialog-zho_Hans",
+      "url": "https://huggingface.co/datasets/CAiRE/prosocial-dialog-zho_Hans",
+      "sha": "d093aa12307b5b14f7e603140f058af23c73dd80",
+      "downloads": 37,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "G_safety_and_boundaries"
+      ],
+      "matched_queries": [
+        "prosocial-dialog"
+      ]
+    },
+    {
+      "repo_id": "ChrisSacrumCor/casual-conversation-DPO",
+      "url": "https://huggingface.co/datasets/ChrisSacrumCor/casual-conversation-DPO",
+      "sha": "874be7b85b6c031ecf6b86e39a9acd6619356e27",
+      "downloads": 29,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "zzzekryo/casual_conversation",
+      "url": "https://huggingface.co/datasets/zzzekryo/casual_conversation",
+      "sha": "34049797d19a26ca0764a39e57a7d0887394b3d8",
+      "downloads": 21,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [
+        "apache-2.0"
+      ],
+      "languages": [
+        "en"
+      ],
+      "discovery_categories": [
+        "A_general_conversation"
+      ],
+      "matched_queries": [
+        "casual conversation"
+      ]
+    },
+    {
+      "repo_id": "dkoterwa/longformqa_multilingual",
+      "url": "https://huggingface.co/datasets/dkoterwa/longformqa_multilingual",
+      "sha": "ea777ca7150f898a961ec4767af461aa2f938207",
+      "downloads": 21,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "F_long_form_responses"
+      ],
+      "matched_queries": [
+        "long form qa"
+      ]
+    },
+    {
+      "repo_id": "Data4AI/qa-dataset-general-knowledge-60",
+      "url": "https://huggingface.co/datasets/Data4AI/qa-dataset-general-knowledge-60",
+      "sha": "5d8f52aeac4c106a76128f84cbf0af8bf0755f02",
+      "downloads": 19,
+      "likes": 1,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "general knowledge qa"
+      ]
+    },
+    {
+      "repo_id": "ha5eeb/qa-dataset-general-knowledge-60",
+      "url": "https://huggingface.co/datasets/ha5eeb/qa-dataset-general-knowledge-60",
+      "sha": "ecc9e25f354c9d8fb4b41e47b8228143311cce40",
+      "downloads": 17,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "C_factual_qa"
+      ],
+      "matched_queries": [
+        "general knowledge qa"
+      ]
+    },
+    {
+      "repo_id": "sweatSmile/Indian-budget-highlights-2025-conversation",
+      "url": "https://huggingface.co/datasets/sweatSmile/Indian-budget-highlights-2025-conversation",
+      "sha": "2990ca00cc1b473be1dc6f7322a00b2e13f9b488",
+      "downloads": 16,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "indian conversation"
+      ]
+    },
+    {
+      "repo_id": "DataoceanAI/Indian_English_Speech_Recognition_Corpus_Conversations",
+      "url": "https://huggingface.co/datasets/DataoceanAI/Indian_English_Speech_Recognition_Corpus_Conversations",
+      "sha": "67346e760c6a25ed00014d73272be1fb1ba1b15f",
+      "downloads": 14,
+      "likes": 0,
+      "gated": false,
+      "private": false,
+      "declared_licenses": [],
+      "languages": [],
+      "discovery_categories": [
+        "E_roman_hinglish_indian"
+      ],
+      "matched_queries": [
+        "indian conversation"
+      ]
+    }
+  ]
+}

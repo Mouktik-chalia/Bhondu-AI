@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-26T15:00:20.874863+00:00",
+  "verified_public_domain_candidate": {
+    "repo_id": "yoonholee/humor-greats-public-domain",
+    "url": "https://huggingface.co/datasets/yoonholee/humor-greats-public-domain",
+    "declared_license": "cc0-1.0",
+    "provenance": "19,354 entries from 8 pre-1929 US public-domain Project Gutenberg books: Ambrose Bierce (Devil's Dictionary, 1911, d. 1914, 852), Oscar Wilde (Aphorisms, 1893, d. 1900, 552), Mark Twain (121), plus 5 Victorian/Edwardian jest books (1864-1923, 17,829).",
+    "commercial_viability": "Independently verifiable public-domain provenance (US pre-1929; Bierce/Wilde/Twain also well past life+70). Requires Gutenberg boilerplate check, non-US jurisdiction sanity check, and human style curation.",
+    "practical_fit_for_bhondu": "LIMITED / AUXILIARY ONLY \u2014 period Victorian/Edwardian English wit & aphorisms, NOT modern conversational Roman Hinglish banter. Note: Phase 42 excluded Gutenberg from the Hinglish conversational split (`gutenberg_excluded: true`).",
+    "current_status": "PENDING_EXPLICIT_USER_AND_STYLE_REVIEW (NOT auto-imported)"
+  },
+  "checked_and_rejected_alternatives": [
+    {
+      "repo_id": "shuttie/dadjokes",
+      "declared_license": "apache-2.0",
+      "status": "REJECTED",
+      "reason": "README explicitly cites Kaggle Reddit Dad Jokes (third-party Reddit comments)."
+    },
+    {
+      "repo_id": "shuttie/reddit-dadjokes",
+      "declared_license": "apache-2.0",
+      "status": "REJECTED",
+      "reason": "Reddit-scraped dad jokes; Apache-2.0 repo tag does not clear Reddit user rights."
+    },
+    {
+      "repo_id": "Santu3804/dadjokes",
+      "declared_license": "apache-2.0",
+      "status": "REJECTED",
+      "reason": "Mirror of shuttie/dadjokes (Kaggle Reddit Dad Jokes)."
+    },
+    {
+      "repo_id": "Fraser/short-jokes",
+      "declared_license": "Kaggle CC0 tag (repo unverified)",
+      "status": "REJECTED",
+      "reason": "Same scraped amoudgl/short-jokes-dataset; uploader CC0 badge cannot relinquish third-party web joke copyrights."
+    }
+  ],
+  "recommended_route_for_bhondu_humour": [
+    "Primary route (legally cleanest & best quality): Human-review the 90 existing first-party synthetic_generated Part 7 seeds via bhondu-ai/tools/part7_review_app.html and author/review additional diverse Roman Hinglish + English conversational batches targeting empty categories B, C, D, E, G, H, I, J, K, N.",
+    "Secondary optional route: Evaluate the 1,525 concentrated pre-1929 English aphorisms (Bierce/Wilde/Twain) in yoonholee/humor-greats-public-domain strictly as non-Hinglish auxiliary dry-wit evaluation/study material (not mixed blindly into Roman Hinglish SFT)."
+  ]
+}

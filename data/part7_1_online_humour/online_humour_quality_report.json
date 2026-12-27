@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-12-26T14:55:07.334186+00:00",
+  "cleancomedy_en": {
+    "readme_claimed_rows": 44481,
+    "actual_csv_rows": 44480,
+    "converted_standalone_pending_rights": 24848,
+    "rejected_total": 19632,
+    "rejected_by_reason": {
+      "humour_label_zero_not_funny": 18954,
+      "near_duplicate_jaccard_ge_080": 256,
+      "reddit_or_url_artifact": 34,
+      "repetitive_or_garbage_text": 35,
+      "sensitive_offensive_keyword_screen": 353
+    },
+    "exact_normalized_duplicates": 0,
+    "near_duplicates_jaccard_ge_080": 256,
+    "near_duplicate_samples": [
+      {
+        "dup_id": "cc_en_00816",
+        "matched_id": "cc_en_00458",
+        "text": "what is the only thing on earth that goes \" ha ha \" on a monday? a bit late , but threedots a blonde who heard a joke on friday ."
+      },
+      {
+        "dup_id": "cc_en_02877",
+        "matched_id": "cc_en_01214",
+        "text": "did you hear the one about the irish boomerang? it doesn't come back threedots it just sings about how much it wants to ."
+      },
+      {
+        "dup_id": "cc_en_03604",
+        "matched_id": "cc_en_02606",
+        "text": "what did the homeless man get for christmas? hungry ."
+      },
+      {
+        "dup_id": "cc_en_03866",
+        "matched_id": "cc_en_01786",
+        "text": "have you ever eaten at a native american restaurant? it's mostly corn threedots but you have to make a reservation ."
+      },
+      {
+        "dup_id": "cc_en_04405",
+        "matched_id": "cc_en_02419",
+        "text": "I don't always eat breakfast... But when I do, I prefer \"dos eggies.\""
+      },
+      {
+        "dup_id": "cc_en_05135",
+        "matched_id": "cc_en_02952",
+        "text": "what do you call a person with a nose but no body? nobody knows"
+      },
+      {
+        "dup_id": "cc_en_05852",
+        "matched_id": "cc_en_02626",
+        "text": "Why are gas giants always so happy? Because they're all jovial."
+      },
+      {
+        "dup_id": "cc_en_05979",
+        "matched_id": "cc_en_02794",
+        "text": "A blonde sees a another blonde across a lake and asks \"How do I get to the other side? \" the other blonde replies... \"You are on the other side\"."
+      }
+    ],
+    "cross_source_overlap_vs_phase42_approved": 0,
+    "cross_source_overlap_vs_part7_seeds": 0,
+    "devanagari_hits": 0,
+    "cyrillic_or_non_en_hits": 0,
+    "empty_text_hits": 0,
+    "word_count_stats_kept": {
+      "min": 4,
+      "avg": 16.57,
+      "max": 35,
+      "shortness_rewarded": false
+    },
+    "top_10_3word_openings_kept": [
+      [
+        "what do you",
+        2078
+      ],
+      [
+        "what did the",
+        553
+      ],
+      [
+        "why did the",
+        538
+      ],
+      [
+        "did you hear",
+        443
+      ],
+      [
+        "what's the difference",
+        437
+      ],
+      [
+        "how do you",
+        335
+      ],
+      [
+        "what is the",
+        303
+      ],
+      [
+        "what does a",
+        214
+      ],
+      [
+        "what kind of",
+        166
+      ],
+      [
+        "why was the",
+        129
+      ]
+    ],
+    "top_10_repeated_punchlines_kept": [
+      [
+        "depends",
+        11
+      ],
+      [
+        "nothing",
+        10
+      ],
+      [
+        "a minor",
+        10
+      ],
+      [
+        "vegetable soup",
+        6
+      ],
+      [
+        "all of them",
+        6
+      ],
+      [
+        "a tourist",
+        6
+      ],
+      [
+        "nun",
+        5
+      ],
+      [
+        "an investigator",
+        5
+      ],
+      [
+        "barium",
+        5
+      ],
+      [
+        "because they can t even",
+        5
+      ]
+    ],
+    "train_val_test_leakage_note": "No splits created because 0 records are APPROVED for training."
+  },
+  "figlang2020_sarcasm": {
+    "train_rows": 3600,
+    "test_rows": 3600,
+    "train_parquet_sha256": "84add9a49d011448325e1c3eee12fe49a5dfb85ba874f2d9c5963922c236a063",
+    "test_parquet_sha256": "84add9a49d011448325e1c3eee12fe49a5dfb85ba874f2d9c5963922c236a063",
+    "train_test_byte_identical_leakage_pct": 100.0,
+    "reddit_artifact_confirmed_in_first_100": true,
+    "note": "Full row pagination hit HF datasets-server HTTP 429; exact SHA-256 already proves train == test identically. First-rows (100 rows) confirmed '[deleted]' Reddit thread markers."
+  }
+}

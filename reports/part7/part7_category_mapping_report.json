@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-26T15:10:23.247606+00:00",
+  "phase42_total_approved": 725,
+  "phase42_multi_turn_embedded_turns_fixed": 77,
+  "embedded_role_bleed_remaining": 0,
+  "before_coarse_dict_map": {
+    "A_everyday_bakchodi": 144,
+    "F_contextual_callbacks": 77,
+    "L_studies_and_work": 81,
+    "M_food_travel_gym_daily": 83,
+    "O_normal_informative_no_humor": 340
+  },
+  "after_evidence_based_map": {
+    "A_everyday_bakchodi": 150,
+    "F_contextual_callbacks": 77,
+    "J_compliments_playful_flirting": 1,
+    "K_boredom_random_chat": 1,
+    "L_studies_and_work": 110,
+    "M_food_travel_gym_daily": 132,
+    "N_emotional_restraint": 3,
+    "O_normal_informative_no_humor": 251
+  },
+  "mapping_rule_counts": {
+    "everyday_social_default": 150,
+    "phase42_informative_source": 229,
+    "phase42_multi_turn_parsed": 77,
+    "strict_food_travel_gym_shopping_daily_topic": 132,
+    "strict_problem_solving_informative_cue": 22,
+    "strict_studies_or_work_topic": 110,
+    "strict_user_distress_cue": 3,
+    "strict_user_flirt_or_crush_cue": 1,
+    "strict_user_leisure_or_boredom_cue": 1
+  },
+  "rare_category_evidence": {
+    "J_compliments_playful_flirting": [
+      [
+        "hg_v3_friend_to_friend_007",
+        "friend_to_friend",
+        "strict_user_flirt_or_crush_cue",
+        "Yaar aaj crush ne smile kiya corridor mein."
+      ]
+    ],
+    "K_boredom_random_chat": [
+      [
+        "hg_v3_friend_to_friend_005",
+        "friend_to_friend",
+        "strict_user_leisure_or_boredom_cue",
+        "Mujhe ek solid sci-fi movie recommend kar jo boring na ho."
+      ]
+    ],
+    "N_emotional_restraint": [
+      [
+        "hg_v3_college_student_095",
+        "college_student",
+        "strict_user_distress_cue",
+        "Exam ke baad result aane tak anxiety?"
+      ],
+      [
+        "hg_v3_problem_solving_100",
+        "problem_solving",
+        "strict_user_distress_cue",
+        "Overwhelmed ho jab sab kuch ek saath toot jaaye."
+      ],
+      [
+        "hg_v3_problem_solving_011",
+        "problem_solving",
+        "strict_user_distress_cue",
+        "To-do list pe 25 items hain aur overwhelmed lag raha hoon."
+      ]
+    ]
+  },
+  "categories_still_at_zero": [
+    "B_playful_teasing",
+    "C_witty_comebacks",
+    "D_fake_care_friendly_roast",
+    "E_mock_superiority",
+    "G_absurd_exaggeration",
+    "H_mock_serious_announcements",
+    "I_self_praise_deflection"
+  ],
+  "note": "No blind redistribution, no duplicates, no fabricated labels. Categories B/C/D/E/G/H/I remain honestly at 0 because phase42 contains zero verified examples for them."
+}

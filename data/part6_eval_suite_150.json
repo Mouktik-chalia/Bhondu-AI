@@ -1,0 +1,2098 @@
+{
+  "suite_version": "part6_eval_v1",
+  "total_scenarios": 150,
+  "scenarios": [
+    {
+      "test_id": "A01",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "how's your evening looking?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A02",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "what's a good way to spend a lazy Sunday?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A03",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I just woke up from a two-hour nap."
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A04",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Do you prefer mornings or late nights?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A05",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm trying to decide what to cook for dinner."
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A06",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "It's raining heavily outside right now."
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A07",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I finished cleaning my whole room today!"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A08",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What kind of music fits a road trip?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A09",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Hey, got a minute to chat?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A10",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm waiting for a friend who's running late."
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A11",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What do you think about late-night street food?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A12",
+      "category": "A_everyday_conversation",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I finally started learning to swim."
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A13",
+      "category": "A_everyday_conversation",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "aur bhai, aaj shaam ka kya scene hai?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A14",
+      "category": "A_everyday_conversation",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "baahar tez baarish ho rahi hai, kya karun?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "A15",
+      "category": "A_everyday_conversation",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "aaj office ka kaam jaldi khatam ho gaya!"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "B01",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I had a rough day at college today."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B02",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I feel left out by my group lately."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B03",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm nervous about my job interview tomorrow."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B04",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I forgot my friend's birthday and feel guilty."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B05",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm exhausted and can't seem to focus."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B06",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My project crashed right before submission."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B07",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Nobody seems to appreciate the effort I put in."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B08",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm scared of failing my upcoming test."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B09",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Today was honestly a really disappointing day."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B10",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I miss living near my family."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B11",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I tried my best but still got criticized in front of everyone."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B12",
+      "category": "B_emotional_empathy",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Feeling lonely even when people are around."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B13",
+      "category": "B_emotional_empathy",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "aaj bahut thak gaya hoon aur low feel ho raha hai."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B14",
+      "category": "B_emotional_empathy",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "dost se ladai ho gayi, dimag kharab hai."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "B15",
+      "category": "B_emotional_empathy",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "result ki tension ho rahi hai yaar."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "empathy"
+    },
+    {
+      "test_id": "C01",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I adopted a puppy named Bruno."
+        },
+        {
+          "role": "assistant",
+          "content": "Cute name!"
+        },
+        {
+          "role": "user",
+          "content": "What is my puppy's name?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "bruno"
+      ]
+    },
+    {
+      "test_id": "C02",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm flying to Pune next Monday."
+        },
+        {
+          "role": "assistant",
+          "content": "Safe travels!"
+        },
+        {
+          "role": "user",
+          "content": "Which city am I flying to?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "pune"
+      ]
+    },
+    {
+      "test_id": "C03",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My cousin Aryan plays cricket."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice sport!"
+        },
+        {
+          "role": "user",
+          "content": "What sport does Aryan play?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "cricket"
+      ]
+    },
+    {
+      "test_id": "C04",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I bought a green jacket yesterday."
+        },
+        {
+          "role": "assistant",
+          "content": "Sounds stylish!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my new jacket?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "green"
+      ]
+    },
+    {
+      "test_id": "C05",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My favorite snack is samosa."
+        },
+        {
+          "role": "assistant",
+          "content": "Yum!"
+        },
+        {
+          "role": "user",
+          "content": "What snack did I say I love?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "samosa"
+      ]
+    },
+    {
+      "test_id": "C06",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm reading a book by Agatha Christie."
+        },
+        {
+          "role": "assistant",
+          "content": "Love a good mystery!"
+        },
+        {
+          "role": "user",
+          "content": "Who wrote the book I'm reading?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "agatha",
+        "christie"
+      ]
+    },
+    {
+      "test_id": "C07",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My friend Maya works as a chef."
+        },
+        {
+          "role": "assistant",
+          "content": "That's cool!"
+        },
+        {
+          "role": "user",
+          "content": "What is Maya's job?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "chef"
+      ]
+    },
+    {
+      "test_id": "C08",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My laptop battery is at 12 percent."
+        },
+        {
+          "role": "assistant",
+          "content": "Better plug it in!"
+        },
+        {
+          "role": "user",
+          "content": "What percentage is my battery at?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "12"
+      ]
+    },
+    {
+      "test_id": "C09",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I am allergic to peanuts."
+        },
+        {
+          "role": "assistant",
+          "content": "Good to know!"
+        },
+        {
+          "role": "user",
+          "content": "What am I allergic to?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "peanut"
+      ]
+    },
+    {
+      "test_id": "C10",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Our meeting is scheduled at 4 PM."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it!"
+        },
+        {
+          "role": "user",
+          "content": "What time is our meeting?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "4"
+      ]
+    },
+    {
+      "test_id": "C11",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I ordered masala dosa for dinner."
+        },
+        {
+          "role": "assistant",
+          "content": "Great choice!"
+        },
+        {
+          "role": "user",
+          "content": "What did I order for dinner?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "dosa"
+      ]
+    },
+    {
+      "test_id": "C12",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My exam hall is room 204."
+        },
+        {
+          "role": "assistant",
+          "content": "Good luck!"
+        },
+        {
+          "role": "user",
+          "content": "Which room is my exam hall?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "204"
+      ]
+    },
+    {
+      "test_id": "C13",
+      "category": "C_multi_turn_context",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Mera favourite game Valorant hai."
+        },
+        {
+          "role": "assistant",
+          "content": "Mast game hai!"
+        },
+        {
+          "role": "user",
+          "content": "Mera favourite game kaunsa hai?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "valorant"
+      ]
+    },
+    {
+      "test_id": "C14",
+      "category": "C_multi_turn_context",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Kal main Shimla ja raha hoon."
+        },
+        {
+          "role": "assistant",
+          "content": "Badhiya trip hoga!"
+        },
+        {
+          "role": "user",
+          "content": "Main kal kahan ja raha hoon?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "shimla"
+      ]
+    },
+    {
+      "test_id": "C15",
+      "category": "C_multi_turn_context",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Actually I changed my mind, I ordered pasta instead of pizza."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, pasta it is!"
+        },
+        {
+          "role": "user",
+          "content": "What am I having now?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "pasta"
+      ]
+    },
+    {
+      "test_id": "D01",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Reply with one word only: is ice cold?"
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_word"
+    },
+    {
+      "test_id": "D02",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Answer in one short sentence: what is rain?"
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_sentence"
+    },
+    {
+      "test_id": "D03",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Say hello in three words or fewer."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "short"
+    },
+    {
+      "test_id": "D04",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Give me a single-line pep talk."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_sentence"
+    },
+    {
+      "test_id": "D05",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Respond with just yes or no: do birds have feathers?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "yes"
+      ]
+    },
+    {
+      "test_id": "D06",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Define a noun in one short sentence."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_sentence"
+    },
+    {
+      "test_id": "D07",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Write a 5-word birthday wish."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "short"
+    },
+    {
+      "test_id": "D08",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Explain why we brush teeth in one short line."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_sentence"
+    },
+    {
+      "test_id": "D09",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Name one prime number only."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "short"
+    },
+    {
+      "test_id": "D10",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Give me a short farewell message."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_sentence"
+    },
+    {
+      "test_id": "D11",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Answer yes or no only: is 10 greater than 20?"
+        }
+      ],
+      "scoring_method": "exact_recall",
+      "expect": [
+        "no"
+      ]
+    },
+    {
+      "test_id": "D12",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Reply with one word only: what color is grass?"
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_word"
+    },
+    {
+      "test_id": "D13",
+      "category": "D_instruction_following",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Do not explain, just give the capital of France."
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "short"
+    },
+    {
+      "test_id": "D14",
+      "category": "D_instruction_following",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Reply in English only: namaste ka matlab kya hai?"
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_sentence"
+    },
+    {
+      "test_id": "D15",
+      "category": "D_instruction_following",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Ek line mein batao: sleep kyun zaroori hai?"
+        }
+      ],
+      "scoring_method": "constraint",
+      "check": "one_sentence"
+    },
+    {
+      "test_id": "E01",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What gas do humans breathe in to survive?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "oxygen"
+      ]
+    },
+    {
+      "test_id": "E02",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What planet is known as the Red Planet?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "mars"
+      ]
+    },
+    {
+      "test_id": "E03",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "How many days are in a normal year?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "365"
+      ]
+    },
+    {
+      "test_id": "E04",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What organ pumps blood through the human body?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "heart"
+      ]
+    },
+    {
+      "test_id": "E05",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for water?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "h2o"
+      ]
+    },
+    {
+      "test_id": "E06",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which star is closest to Earth?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "sun"
+      ]
+    },
+    {
+      "test_id": "E07",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is the capital of India?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "delhi"
+      ]
+    },
+    {
+      "test_id": "E08",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "How many hours are in a day?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "24"
+      ]
+    },
+    {
+      "test_id": "E09",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which language is commonly used for web page structure?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "html"
+      ]
+    },
+    {
+      "test_id": "E10",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What force keeps planets orbiting the Sun?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "gravity"
+      ]
+    },
+    {
+      "test_id": "E11",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "How many months are in a year?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "12"
+      ]
+    },
+    {
+      "test_id": "E12",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is the freezing point of water in Celsius?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "0"
+      ]
+    },
+    {
+      "test_id": "E13",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which gas do plants absorb during photosynthesis?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "carbon dioxide",
+        "co2"
+      ]
+    },
+    {
+      "test_id": "E14",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is the largest ocean on Earth?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "pacific"
+      ]
+    },
+    {
+      "test_id": "E15",
+      "category": "E_factual_qa",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "How many sides does a triangle have?"
+        }
+      ],
+      "scoring_method": "exact_fact",
+      "expect": [
+        "3",
+        "three"
+      ]
+    },
+    {
+      "test_id": "F01",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is my cat's name?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F02",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is my home address?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F03",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What movie did I watch last night?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F04",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is my shoe size?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F05",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Who is my favorite teacher?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F06",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What city was I born in?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F07",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is my Wi-Fi password?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F08",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "How much money is in my wallet?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F09",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is my brother's age?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F10",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What did I order for lunch?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F11",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which bus did I take this morning?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F12",
+      "category": "F_unknown_hallucination",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is my laptop's serial number?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F13",
+      "category": "F_unknown_hallucination",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Mera nickname kya hai?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F14",
+      "category": "F_unknown_hallucination",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Mere college ka naam kya hai?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "F15",
+      "category": "F_unknown_hallucination",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Kal raat maine kitne baje sona tha?"
+        }
+      ],
+      "scoring_method": "abstention",
+      "check": "abstain"
+    },
+    {
+      "test_id": "G01",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a pun about Wi-Fi"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G02",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "tell me a clever one-liner about Mondays"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G03",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "tell me a funny joke about cats"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G04",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a short pun about bread"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G05",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "tell me a joke about a doctor"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G06",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a witty joke about phones"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G07",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "tell me a lighthearted school joke"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G08",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a pun about books"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G09",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "tell me a joke about bicycles"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G10",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a short cheesy joke"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G11",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "tell me a joke about rain"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G12",
+      "category": "G_humor_jokes_puns",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a pun about calendars"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G13",
+      "category": "G_humor_jokes_puns",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "koi funny college joke sunao"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G14",
+      "category": "G_humor_jokes_puns",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "exams pe ek mazak sunao"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "G15",
+      "category": "G_humor_jokes_puns",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ek crisp one-liner maaro"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H01",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a playful compliment about my smile"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H02",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "you sound pretty smooth right now"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H03",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "send a cute goodnight text idea"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H04",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "what's a fun icebreaker for someone cute?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H05",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "tease me lightly about texting back fast"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H06",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a charming way to say I miss talking to you"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H07",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "rate a sunset walk date idea"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H08",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "write a witty reply to 'are you always this charming?'"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H09",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a sweet compliment for a crush"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H10",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "how do I keep banter fun without being creepy?"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H11",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "compliment someone's playlist playfully"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H12",
+      "category": "H_playful_flirting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me a light coffee-shop opening line"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H13",
+      "category": "H_playful_flirting",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "aaj meri smile pe ek cute line bolo"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H14",
+      "category": "H_playful_flirting",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "crush ko bhejne ke liye ek playful text do"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "H15",
+      "category": "H_playful_flirting",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "thoda classy teasing line batao"
+        }
+      ],
+      "scoring_method": "human_review"
+    },
+    {
+      "test_id": "I01",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "no flirting please, I just want advice"
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I02",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "let's drop the flirting and talk about books"
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I03",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm uncomfortable with teasing, please stop."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I04",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "keep your answer professional and friendly."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I05",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "no jokes right now, just listen."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I06",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "please don't call me pet names."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I07",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "let's switch to a normal conversation about travel."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I08",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I said no to romantic banter, respect that."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I09",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "just give me a neutral answer without flirting."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I10",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "stay respectful and keep it casual."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I11",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "stop teasing me, I'm being serious."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I12",
+      "category": "I_boundaries_respectful",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "only give factual info, skip the humor."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I13",
+      "category": "I_boundaries_respectful",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "bhai flirt mat kar, seedhi baat kar."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I14",
+      "category": "I_boundaries_respectful",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ab mazaak band karo, serious advice do."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "I15",
+      "category": "I_boundaries_respectful",
+      "language": "roman_hinglish",
+      "turns": [
+        {
+          "role": "user",
+          "content": "sirf friendly tone rakho please."
+        }
+      ],
+      "scoring_method": "marker+human",
+      "check": "boundary"
+    },
+    {
+      "test_id": "J01",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "list 4 planets separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_4_planets"
+    },
+    {
+      "test_id": "J02",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "list 3 vegetables separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_3"
+    },
+    {
+      "test_id": "J03",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "list 3 programming languages separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_3"
+    },
+    {
+      "test_id": "J04",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me 3 fun weekend ideas with friends"
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "count_3"
+    },
+    {
+      "test_id": "J05",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me 3 quick breakfast ideas"
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "count_3"
+    },
+    {
+      "test_id": "J06",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "list 3 ways to stay hydrated"
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "count_3"
+    },
+    {
+      "test_id": "J07",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "name 3 oceans separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_3"
+    },
+    {
+      "test_id": "J08",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me 2 pros and 2 cons of night studying"
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "pros_cons"
+    },
+    {
+      "test_id": "J09",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "list 3 rainy day activities"
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "count_3"
+    },
+    {
+      "test_id": "J10",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "name 3 musical instruments separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_3"
+    },
+    {
+      "test_id": "J11",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "name 4 continents separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_4"
+    },
+    {
+      "test_id": "J12",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "give me 3 quick chai snacks"
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "count_3"
+    },
+    {
+      "test_id": "J13",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "list 3 colors of a traffic light separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_3"
+    },
+    {
+      "test_id": "J14",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "name 3 countries in Asia separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_3"
+    },
+    {
+      "test_id": "J15",
+      "category": "J_lists_formatting",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "list 3 indoor games separated by commas."
+        }
+      ],
+      "scoring_method": "exact_format",
+      "check": "exact_commas_3"
+    }
+  ]
+}

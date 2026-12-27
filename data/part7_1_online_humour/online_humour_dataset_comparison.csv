@@ -1,0 +1,8 @@
+repo_id,rows,format_size,language,record_type,bhondu_category_coverage,usefulness_note,declared_license,rights_status,download_status
+gorovuha/CleanComedy,44480 EN (40926 RU excl),CSV (4.12 MB EN),en (ru excluded),standalone_humour,0 direct SFT; aux K only,Medium-Low (repetitive Q&A jokes + 353 sensitive hits),cc-by-4.0 (repo only),PENDING_RIGHTS_REVIEW,DOWNLOADED_EN_ONLY
+fchaubard/funny_bench,24438 clean (SFT 24438 / DPO 12218),Parquet (99.40 MB),en,standup_transcripts_sft_dpo,None (copyrighted stand-up),Rejected (TikTok stand-up ASR),apache-2.0 (repo only),REJECTED,SKIPPED_METADATA_ONLY
+winduald/figlang2020-sarcasm,3600 train + 3600 test (100% dup!),Parquet (2.84 MB),en,sarcasm_classification,None (classification only),Rejected (Reddit + train==test),apache-2.0 (repo only),REJECTED,DOWNLOADED_AUDIT_ONLY
+rahulvyasm/humor-chains,N/A,N/A,N/A,unresolved,None,Unresolved (401; alt is Reddit),Unknown,REJECTED,FAILED_HTTP_401
+llm-wizard/JokeGPT,N/A,N/A,N/A,unresolved,None,Unresolved (401; alt Reddit+LLM),Unknown,REJECTED,FAILED_HTTP_401
+obada-mustafa/SARC,N/A,N/A,N/A,sarcasm_classification,None,Unresolved (401; Reddit SARC),Unknown,REJECTED,FAILED_HTTP_401
+stephenc222/stephen-dataset,N/A,N/A,N/A,unresolved,None,Unresolved (401; alt Friends TV),Unknown,REJECTED,FAILED_HTTP_401

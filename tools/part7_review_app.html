@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bhondu AI — Part 7 Human Review &amp; Approval Tool (Approve / Revise / Reject)</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --txt:#e2e8f0; --muted:#94a3b8; --green:#10b981; --red:#ef4444; --amber:#f59e0b; --indigo:#6366f1; --sky:#0ea5e9; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); padding:20px; }
+  .wrap { max-width:960px; margin:0 auto; }
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px; }
+  h1 { margin:0; font-size:20px; }
+  .sub { color:var(--muted); font-size:12.5px; }
+  .panel { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; margin-bottom:14px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  input, select, textarea { background:#0b1220; color:var(--txt); border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:13px; }
+  textarea { width:100%; min-height:68px; font-family:inherit; resize:vertical; }
+  button { cursor:pointer; border:none; border-radius:8px; padding:9px 14px; font-weight:600; font-size:13px; color:#fff; }
+  .btn-g { background:var(--green); } .btn-r { background:var(--red); } .btn-v { background:var(--sky); } .btn-a { background:var(--amber); color:#111; } .btn-i { background:var(--indigo); } .btn-m { background:#475569; }
+  .pill { display:inline-block; padding:3px 9px; border-radius:999px; font-size:11.5px; background:#0b1220; border:1px solid var(--border); color:var(--muted); margin-right:6px; }
+  .turn { background:#0b1220; border-radius:8px; padding:10px; margin-top:8px; border-left:3px solid var(--indigo); }
+  .turn.assistant { border-left-color:var(--green); }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; font-size:13px; }
+  .stats b { color:#fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Bhondu AI — Part 7 Human Review Tool (Approve / Revise / Reject)</h1>
+      <div class="sub">Zero-dependency offline tool. Never auto-approves synthetic data. Loads <code>part7_dataset_manifest.json</code> or any pending JSONL.</div>
+    </div>
+    <div class="stats" id="stats">No file loaded</div>
+  </header>
+
+  <div class="panel">
+    <div class="row">
+      <input type="file" id="fileInput" accept=".json,.jsonl" />
+      <input type="text" id="reviewer" placeholder="Reviewer name (e.g. Mouktik)" style="min-width:190px" />
+      <input type="text" id="evidence" placeholder="Evidence ref (e.g. manual_review_2026-12-26)" style="min-width:230px" />
+      <button class="btn-i" id="exportApprovedBtn" disabled>Export APPROVED JSONL</button>
+      <button class="btn-m" id="exportLogBtn" disabled>Export Full Review Log</button>
+    </div>
+  </div>
+
+  <div class="panel" id="card" style="display:none">
+    <div class="row" style="justify-content:space-between; margin-bottom:8px;">
+      <div id="metaPills"></div>
+      <div class="sub" id="counter"></div>
+    </div>
+    <div class="row" style="margin-bottom:8px;">
+      <label class="sub">Category: <select id="catSel"></select></label>
+      <label class="sub">Length bucket: <select id="lenSel"></select></label>
+      <label class="sub">Decision: <b id="curDec">PENDING</b></label>
+    </div>
+    <div id="turns"></div>
+    <div style="margin-top:10px;">
+      <label class="sub">Review notes (required when marking REVISE or REJECT):</label>
+      <textarea id="notes" placeholder="Optional notes for approved items; explain requested edit or rejection reason..."></textarea>
+    </div>
+    <div class="row" style="margin-top:14px; justify-content:space-between;">
+      <div class="row">
+        <button class="btn-m" id="prevBtn">← Prev</button>
+        <button class="btn-m" id="nextBtn">Next →</button>
+      </div>
+      <div class="row">
+        <button class="btn-g" id="approveBtn">✓ Approve (A)</button>
+        <button class="btn-v" id="reviseBtn">✎ Revise (V)</button>
+        <button class="btn-r" id="rejectBtn">✕ Reject (R)</button>
+        <button class="btn-a" id="skipBtn">Skip (S)</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const CATS = ["A_everyday_bakchodi","B_playful_teasing","C_witty_comebacks","D_fake_care_friendly_roast","E_mock_superiority","F_contextual_callbacks","G_absurd_exaggeration","H_mock_serious_announcements","I_self_praise_deflection","J_compliments_playful_flirting","K_boredom_random_chat","L_studies_and_work","M_food_travel_gym_daily","N_emotional_restraint","O_normal_informative_no_humor"];
+const LENS = ["one_liner","short_banter","multi_sentence","detailed_explanation","serious_advice"];
+let records = [], decisions = {}, notesMap = {}, idx = 0;
+
+const $ = id => document.getElementById(id);
+CATS.forEach(c => $("catSel").add(new Option(c, c)));
+LENS.forEach(l => $("lenSel").add(new Option(l, l)));
+
+$("fileInput").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  const txt = await f.text();
+  try {
+    if (f.name.endsWith(".json")) {
+      const obj = JSON.parse(txt);
+      records = obj.part7_seed_records_pending_review || (Array.isArray(obj) ? obj : []);
+    } else {
+      records = txt.split(/\r?\n/).filter(l => l.trim()).map(l => JSON.parse(l));
+    }
+  } catch (err) { alert("Failed to parse file: " + err.message); return; }
+  decisions = {}; notesMap = {}; idx = 0;
+  $("card").style.display = records.length ? "block" : "none";
+  $("exportApprovedBtn").disabled = !records.length;
+  $("exportLogBtn").disabled = !records.length;
+  render();
+});
+
+function updateStats() {
+  const vals = Object.values(decisions);
+  const a = vals.filter(v => v === "APPROVE").length;
+  const v = vals.filter(x => x === "REVISE").length;
+  const r = vals.filter(x => x === "REJECT").length;
+  const p = records.length - a - v - r;
+  $("stats").innerHTML = `<span>Total: <b>${records.length}</b></span><span style="color:var(--green)">Approve: <b>${a}</b></span><span style="color:var(--sky)">Revise: <b>${v}</b></span><span style="color:var(--red)">Reject: <b>${r}</b></span><span>Pending: <b>${p}</b></span>`;
+}
+
+function render() {
+  if (!records.length) return;
+  const rec = records[idx];
+  $("counter").textContent = `Item ${idx + 1} / ${records.length}`;
+  $("metaPills").innerHTML = `<span class="pill">${rec.record_id}</span><span class="pill">${rec.language}</span><span class="pill">${rec.humor_mechanism || ""}</span><span class="pill">${rec.emotion_context || ""}</span>`;
+  $("catSel").value = rec.category;
+  $("lenSel").value = rec.response_length_bucket;
+  $("curDec").textContent = decisions[idx] || "PENDING";
+  $("notes").value = notesMap[idx] || "";
+  const td = $("turns"); td.innerHTML = "";
+  (rec.messages || []).forEach((m, mi) => {
+    const div = document.createElement("div");
+    div.className = "turn " + m.role;
+    const lbl = document.createElement("div");
+    lbl.className = "sub"; lbl.textContent = m.role.toUpperCase();
+    const ta = document.createElement("textarea");
+    ta.value = m.content;
+    ta.addEventListener("input", () => { rec.messages[mi].content = ta.value; });
+    div.append(lbl, ta); td.append(div);
+  });
+  updateStats();
+}
+
+$("catSel").onchange = () => { if (records[idx]) records[idx].category = $("catSel").value; };
+$("lenSel").onchange = () => { if (records[idx]) records[idx].response_length_bucket = $("lenSel").value; };
+$("notes").oninput = () => { notesMap[idx] = $("notes").value; };
+$("prevBtn").onclick = () => { if (idx > 0) { idx--; render(); } };
+$("nextBtn").onclick = () => { if (idx < records.length - 1) { idx++; render(); } };
+
+function decide(d) {
+  if (!records.length) return;
+  if ((d === "REVISE" || d === "REJECT") && !($("notes").value || "").trim()) {
+    alert(`Add a brief review note explaining why this item is marked ${d}.`); return;
+  }
+  notesMap[idx] = $("notes").value;
+  if (d) decisions[idx] = d;
+  if (idx < records.length - 1) idx++;
+  render();
+}
+$("approveBtn").onclick = () => decide("APPROVE");
+$("reviseBtn").onclick = () => decide("REVISE");
+$("rejectBtn").onclick = () => decide("REJECT");
+$("skipBtn").onclick = () => decide(null);
+window.addEventListener("keydown", e => {
+  if (["TEXTAREA","INPUT","SELECT"].includes(document.activeElement.tagName)) return;
+  const k = e.key.toLowerCase();
+  if (k === "a") decide("APPROVE");
+  if (k === "v") decide("REVISE");
+  if (k === "r") decide("REJECT");
+  if (k === "s") decide(null);
+});
+
+function downloadJsonl(lines, fname) {
+  const blob = new Blob([lines.join("\n") + "\n"], { type: "application/jsonl" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = fname; a.click();
+}
+
+$("exportApprovedBtn").onclick = () => {
+  const rev = $("reviewer").value.trim(), ev = $("evidence").value.trim();
+  if (!rev || !ev) { alert("Enter both Reviewer name and Evidence ref before exporting APPROVED JSONL."); return; }
+  const devRe = /[\u0900-\u097F]/;
+  const out = [];
+  for (let i = 0; i < records.length; i++) {
+    if (decisions[i] !== "APPROVE") continue;
+    const rec = JSON.parse(JSON.stringify(records[i]));
+    if ((rec.messages || []).some(m => devRe.test(m.content || ""))) {
+      alert(`Blocked Devanagari in ${rec.record_id} — edit to Roman Hinglish first.`); return;
+    }
+    rec.rights_status = "APPROVED";
+    rec.quality_status = "APPROVED_FOR_COMMERCIAL_TRAINING";
+    rec.reviewer_id = rev;
+    rec.approval_evidence_ref = ev;
+    rec.review_notes = notesMap[i] || "";
+    rec.creation_timestamp = new Date().toISOString();
+    rec.record_type = "direct_conversational_sft";
+    rec.direct_sft_eligible = true;
+    out.push(JSON.stringify(rec));
+  }
+  if (!out.length) { alert("No records marked APPROVE yet."); return; }
+  downloadJsonl(out, "approved_part7_batch1.jsonl");
+};
+
+$("exportLogBtn").onclick = () => {
+  const rev = $("reviewer").value.trim() || "unassigned";
+  const out = records.map((r, i) => JSON.stringify({
+    ...r,
+    human_decision: decisions[i] || "PENDING",
+    reviewer_id: decisions[i] ? rev : r.reviewer_id,
+    review_notes: notesMap[i] || "",
+  }));
+  downloadJsonl(out, "reviewed_part7_decisions_log.jsonl");
+};
+</script>
+</body>
+</html>

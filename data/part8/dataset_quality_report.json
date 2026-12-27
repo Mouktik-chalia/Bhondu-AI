@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-26T15:46:42.562691+00:00",
+  "per_source": [
+    {
+      "source": "local_phase42_approved_hinglish",
+      "raw_adapted": 725,
+      "kept": 725,
+      "rejected": 0,
+      "rejected_reasons": {}
+    },
+    {
+      "source": "OpenAssistant/oasst1",
+      "raw_adapted": 3600,
+      "kept": 2604,
+      "rejected": 996,
+      "rejected_reasons": {
+        "assistant_too_short": 6,
+        "cyrillic_leakage": 3,
+        "exceeds_block_size_char_budget": 814,
+        "foreign_ai_identity_bleed": 127,
+        "non_target_script": 13,
+        "pii_detected": 33
+      }
+    },
+    {
+      "source": "OpenAssistant/oasst2",
+      "raw_adapted": 4500,
+      "kept": 3033,
+      "rejected": 1467,
+      "rejected_reasons": {
+        "assistant_too_short": 7,
+        "cyrillic_leakage": 4,
+        "exceeds_block_size_char_budget": 1250,
+        "foreign_ai_identity_bleed": 141,
+        "non_target_script": 19,
+        "pii_detected": 46
+      }
+    },
+    {
+      "source": "databricks/databricks-dolly-15k (CONDITIONAL)",
+      "raw_adapted": 15011,
+      "kept": 13967,
+      "rejected": 1044,
+      "rejected_reasons": {
+        "assistant_too_short": 59,
+        "cyrillic_leakage": 27,
+        "devanagari_leakage": 21,
+        "exceeds_block_size_char_budget": 773,
+        "foreign_ai_identity_bleed": 1,
+        "non_target_script": 107,
+        "pii_detected": 55,
+        "severe_toxicity": 1
+      }
+    }
+  ],
+  "deduplication": {
+    "input": 6362,
+    "kept": 4136,
+    "exact_dups_dropped": 2217,
+    "near_dups_dropped": 9
+  },
+  "dropped_eval_overlap": 0,
+  "leakage_audit": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  }
+}

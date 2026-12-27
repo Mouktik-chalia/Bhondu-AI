@@ -1,0 +1,2836 @@
+{
+  "source_config": {
+    "vocab_size": 8192,
+    "block_size": 512,
+    "n_layer": 10,
+    "n_head": 8,
+    "n_kv_head": 4,
+    "n_embd": 512,
+    "dropout": 0.05
+  },
+  "target_config": {
+    "vocab_size": 8192,
+    "block_size": 512,
+    "n_layer": 26,
+    "n_head": 8,
+    "n_kv_head": 4,
+    "n_embd": 512,
+    "dropout": 0.05
+  },
+  "expansion_method": "identity_append",
+  "source_total_params": 33696256,
+  "target_total_params": 80898560,
+  "direct_copy_params": 33696256,
+  "transformed_params": 0,
+  "newly_initialized_params": 47202304,
+  "unmapped_source_tensors": [],
+  "rejected_tensors": [],
+  "source_coverage_pct": 100.0,
+  "target_filled_from_source_pct": 41.6525,
+  "note_weight_tying": "lm_head.weight is weight-tied to tok_emb.weight (counted once as 4,194,304 params).",
+  "tensor_table": [
+    {
+      "tensor": "tok_emb.weight",
+      "src_shape": [
+        8192,
+        512
+      ],
+      "tgt_shape": [
+        8192,
+        512
+      ],
+      "params": 4194304,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.0.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.1.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.2.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.3.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.4.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.5.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.6.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.7.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.8.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.norm1.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.attn.wq.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.attn.wk.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.attn.wv.weight",
+      "src_shape": [
+        256,
+        512
+      ],
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.attn.wo.weight",
+      "src_shape": [
+        512,
+        512
+      ],
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.norm2.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.mlp.w_gate.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.mlp.w_up.weight",
+      "src_shape": [
+        1408,
+        512
+      ],
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.9.mlp.w_down.weight",
+      "src_shape": [
+        512,
+        1408
+      ],
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    },
+    {
+      "tensor": "blocks.10.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.10.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.10.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.10.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.10.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.10.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.10.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.10.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.10.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.11.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.11.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.11.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.11.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.11.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.11.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.11.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.11.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.11.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.12.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.12.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.12.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.12.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.12.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.12.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.12.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.12.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.12.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.13.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.13.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.13.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.13.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.13.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.13.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.13.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.13.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.13.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.14.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.14.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.14.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.14.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.14.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.14.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.14.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.14.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.14.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.15.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.15.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.15.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.15.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.15.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.15.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.15.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.15.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.15.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.16.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.16.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.16.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.16.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.16.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.16.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.16.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.16.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.16.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.17.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.17.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.17.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.17.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.17.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.17.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.17.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.17.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.17.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.18.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.18.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.18.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.18.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.18.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.18.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.18.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.18.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.18.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.19.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.19.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.19.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.19.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.19.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.19.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.19.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.19.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.19.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.20.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.20.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.20.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.20.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.20.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.20.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.20.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.20.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.20.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.21.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.21.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.21.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.21.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.21.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.21.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.21.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.21.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.21.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.22.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.22.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.22.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.22.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.22.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.22.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.22.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.22.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.22.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.23.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.23.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.23.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.23.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.23.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.23.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.23.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.23.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.23.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.24.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.24.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.24.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.24.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.24.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.24.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.24.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.24.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.24.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.25.norm1.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.25.attn.wq.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.25.attn.wk.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.25.attn.wv.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        256,
+        512
+      ],
+      "params": 131072,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.25.attn.wo.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        512
+      ],
+      "params": 262144,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "blocks.25.norm2.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "ones"
+    },
+    {
+      "tensor": "blocks.25.mlp.w_gate.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.25.mlp.w_up.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        1408,
+        512
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "normal(mean=0.0, std=0.02, seed=42)"
+    },
+    {
+      "tensor": "blocks.25.mlp.w_down.weight",
+      "src_shape": null,
+      "tgt_shape": [
+        512,
+        1408
+      ],
+      "params": 720896,
+      "classification": "NEWLY_INITIALIZED",
+      "init_strategy": "zeros (function-preserving identity residual gate)"
+    },
+    {
+      "tensor": "norm_f.weight",
+      "src_shape": [
+        512
+      ],
+      "tgt_shape": [
+        512
+      ],
+      "params": 512,
+      "classification": "DIRECT_COPY",
+      "init_strategy": "copied_verbatim_from_v4"
+    }
+  ],
+  "generated_at": "2026-12-27T03:47:49.238182+00:00",
+  "source_ckpt_sha256": "787081ddc51787a66a95ebed17ec954de8279b3364e7fe7b9052ca29dd779e35",
+  "source_ckpt_bytes": 134820925,
+  "local_pytorch_logit_test": "NOT_TESTED_LOCALLY (torch not installed on Windows host; Cell 4 runs exact logit/prob equivalence test on Kaggle GPU!)",
+  "migration_status": "STATIC_PLAN_VERIFIED_100PCT_SOURCE_ACCOUNTED_PENDING_KAGGLE_LOGIT_TEST"
+}

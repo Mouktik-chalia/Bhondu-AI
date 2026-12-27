@@ -1,0 +1,36 @@
+{
+  "manifest_version": "8.0",
+  "generated_at": "2026-12-26T15:46:42.562691+00:00",
+  "approved_sources": [
+    {
+      "repo_id": "local_phase42_approved_hinglish",
+      "license": "first_party_reviewed_synthetic",
+      "count": 725
+    },
+    {
+      "repo_id": "OpenAssistant/oasst1",
+      "license": "apache-2.0",
+      "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+      "count": 382
+    },
+    {
+      "repo_id": "OpenAssistant/oasst2",
+      "license": "apache-2.0",
+      "revision": "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+      "count": 3029
+    }
+  ],
+  "conditional_not_included": [
+    {
+      "repo_id": "databricks/databricks-dolly-15k",
+      "license": "cc-by-sa-3.0",
+      "count": 13967,
+      "file": "conditional_dolly15k_pending_sharealike.jsonl"
+    }
+  ],
+  "quarantined_not_included": [
+    "90 Part 7 synthetic seeds",
+    "Abhishekcr448/Hinglish-Everyday-Conversations-1M (GPT-4o-mini API)",
+    "gorovuha/CleanComedy (scraped)"
+  ]
+}

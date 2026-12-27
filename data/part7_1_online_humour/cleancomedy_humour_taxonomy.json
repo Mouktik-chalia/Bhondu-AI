@@ -1,0 +1,233 @@
+{
+  "taxonomy_version": "7.1",
+  "purpose": "Non-training aggregate humour pattern analysis from 24,848 CleanComedy EN records. ZERO copyrighted joke text reproduced or paraphrased.",
+  "records_analyzed": 24848,
+  "commercial_rights_note": "Aggregate statistical patterns & taxonomy only \u2014 individual jokes remain PENDING_RIGHTS_REVIEW and excluded from training.",
+  "structural_archetypes": {
+    "short_statement_pun_or_quip": {
+      "count": 9058,
+      "pct": 36.45
+    },
+    "other_question_setup_punchline": {
+      "count": 8263,
+      "pct": 33.25
+    },
+    "formulaic_wh_setup_punchline": {
+      "count": 4076,
+      "pct": 16.4
+    },
+    "multi_clause_observational_oneliner": {
+      "count": 2114,
+      "pct": 8.51
+    },
+    "difference_comparison_qa": {
+      "count": 522,
+      "pct": 2.1
+    },
+    "did_you_hear_setup_qa": {
+      "count": 444,
+      "pct": 1.79
+    },
+    "colon_label_punchline": {
+      "count": 371,
+      "pct": 1.49
+    }
+  },
+  "setup_vs_punchline_stats_qa_jokes": {
+    "setup_words": {
+      "count": 12575,
+      "min": 0,
+      "p25": 7,
+      "median": 9,
+      "p75": 11,
+      "p95": 17,
+      "max": 34,
+      "mean": 9.62
+    },
+    "punchline_words": {
+      "count": 12575,
+      "min": 1,
+      "p25": 2,
+      "median": 4,
+      "p75": 7,
+      "p95": 13,
+      "max": 26,
+      "mean": 5.14
+    },
+    "setup_to_punchline_ratio_mean": 1.87
+  },
+  "word_count_comparison_vs_phase42": {
+    "cleancomedy_en_standalone": {
+      "count": 24848,
+      "min": 4,
+      "p25": 12,
+      "median": 16,
+      "p75": 21,
+      "p95": 27,
+      "max": 35,
+      "mean": 16.57
+    },
+    "bhondu_phase42_approved_assistant_replies": {
+      "count": 725,
+      "min": 4,
+      "p25": 15,
+      "median": 17,
+      "p75": 21,
+      "p95": 28,
+      "max": 35,
+      "mean": 18.11
+    },
+    "length_policy_insight": "Standalone jokes average ~16 words; DO NOT mimic this length globally in Bhondu SFT \u2014 detailed explanations & serious advice require far more depth."
+  },
+  "ending_punctuation_dist": {
+    "other": 12747,
+    ".": 10976,
+    "!": 667,
+    "?": 458
+  },
+  "top_15_opening_bigrams_anti_pattern_watch": [
+    {
+      "bigram": "what do",
+      "count": 2664,
+      "pct": 10.72
+    },
+    {
+      "bigram": "what did",
+      "count": 761,
+      "pct": 3.06
+    },
+    {
+      "bigram": "what's the",
+      "count": 728,
+      "pct": 2.93
+    },
+    {
+      "bigram": "why did",
+      "count": 690,
+      "pct": 2.78
+    },
+    {
+      "bigram": "what is",
+      "count": 579,
+      "pct": 2.33
+    },
+    {
+      "bigram": "did you",
+      "count": 560,
+      "pct": 2.25
+    },
+    {
+      "bigram": "how do",
+      "count": 520,
+      "pct": 2.09
+    },
+    {
+      "bigram": "what does",
+      "count": 466,
+      "pct": 1.88
+    },
+    {
+      "bigram": "why do",
+      "count": 446,
+      "pct": 1.79
+    },
+    {
+      "bigram": "why are",
+      "count": 248,
+      "pct": 1.0
+    },
+    {
+      "bigram": "i was",
+      "count": 224,
+      "pct": 0.9
+    },
+    {
+      "bigram": "why is",
+      "count": 206,
+      "pct": 0.83
+    },
+    {
+      "bigram": "how does",
+      "count": 174,
+      "pct": 0.7
+    },
+    {
+      "bigram": "why was",
+      "count": 169,
+      "pct": 0.68
+    },
+    {
+      "bigram": "what kind",
+      "count": 166,
+      "pct": 0.67
+    }
+  ],
+  "abstract_topic_distribution_multi_label": {
+    "unclassified_general_wordplay": {
+      "count": 15737,
+      "pct": 63.33
+    },
+    "social_relationships": {
+      "count": 1997,
+      "pct": 8.04
+    },
+    "animals_nature": {
+      "count": 1375,
+      "pct": 5.53
+    },
+    "food_cooking_drink": {
+      "count": 1243,
+      "pct": 5.0
+    },
+    "health_gym_sleep": {
+      "count": 1127,
+      "pct": 4.54
+    },
+    "studies_school_science": {
+      "count": 1073,
+      "pct": 4.32
+    },
+    "money_shopping": {
+      "count": 977,
+      "pct": 3.93
+    },
+    "work_office_career": {
+      "count": 976,
+      "pct": 3.93
+    },
+    "music_movies_arts": {
+      "count": 803,
+      "pct": 3.23
+    },
+    "travel_transport": {
+      "count": 720,
+      "pct": 2.9
+    },
+    "tech_computers_internet": {
+      "count": 464,
+      "pct": 1.87
+    }
+  },
+  "bhondu_gap_analysis": {
+    "overrepresented_in_cleancomedy": [
+      "Formulaic Q&A setup-punchline dad jokes (over half use WH-question or 'Did you hear' templates!)",
+      "Abstract animal / pun wordplay divorced from conversational context",
+      "Short standalone ~16-word quips with zero multi-turn buildup"
+    ],
+    "completely_missing_from_cleancomedy_and_needed_for_bhondu": [
+      "Natural Roman Hinglish cadence & North Indian friendly banter",
+      "Multi-turn contextual callbacks (referencing turn 1 in turn 3)",
+      "Playful teasing & contextual roasting tied to user's actual situation",
+      "Fake care followed by gentle roast, mock superiority & absurd exaggeration",
+      "Respectful playful flirting & clean boundary pivoting ('stop joking' / 'don't flirt')",
+      "Emotional restraint (zero humor during grief, anxiety, emergencies, hurt)",
+      "Detailed multi-paragraph explanations & serious thoughtful advice"
+    ],
+    "design_lessons_for_bhondu_first_party_data": [
+      "Avoid WH-question joke templates ('What do you call...', 'Why did the...'); favor situational reactive comebacks.",
+      "Keep punchlines tight *within* a joke turn (~3-6 words after a 9-12 word setup works structurally), while letting non-joke/detailed answers expand naturally.",
+      "Do not use repeating 2-word openings across >3% of examples.",
+      "Ensure >=25% of Part 7 training dialogues are multi-turn with callbacks, and >=20% are non-joking helpful/emotional-restraint turns."
+    ]
+  }
+}

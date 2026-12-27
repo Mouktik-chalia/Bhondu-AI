@@ -1,0 +1,76 @@
+{
+  "report_version": "9.0",
+  "generated_at": "2026-12-27T04:05:00Z",
+  "run_mode_default": "DRY_RUN_READINESS",
+  "run_training_default": false,
+  "optimizer_steps_executed": 0,
+  "overall_readiness_local": "READY_STAGES_1_2_3_5_ON_KAGGLE_STAGE4_BLOCKED",
+  "source_checkpoint": {
+    "kaggle_path": "/kaggle/input/datasets/mouktikchalia/bhondu-33m-backup/bhondu_v4_best.pt",
+    "local_path": "C:\\Users\\Mouktik\\Downloads\\bhondu_v4_best.pt",
+    "bytes": 134820925,
+    "sha256": "787081ddc51787a66a95ebed17ec954de8279b3364e7fe7b9052ca29dd779e35",
+    "source_params": 33696256,
+    "target_params": 80898560,
+    "part4_dependency": false,
+    "status": "PASS"
+  },
+  "migration_plan": {
+    "method": "identity_append",
+    "direct_copy_params": 33696256,
+    "newly_initialized_params": 47202304,
+    "transformed_params": 0,
+    "unmapped_source_tensors": 0,
+    "source_coverage_pct": 100.0,
+    "target_filled_from_source_pct": 41.6525,
+    "static_status": "PASS",
+    "pytorch_logit_equivalence_status": "NOT_TESTED_LOCALLY (requires Kaggle PyTorch)"
+  },
+  "base_corpus": {
+    "path": "data/part9/approved/unified_{train,validation,test}.jsonl",
+    "total_approved": 4136,
+    "splits": {"train": 3300, "val": 416, "test": 420},
+    "by_language": {"en": 3411, "roman_hinglish": 725},
+    "sha_match_part8": true,
+    "status": "PASS"
+  },
+  "stage4_personality_gate": {
+    "pending_batch_path": "data/part9/pending_review/part9_hinglish_personality_batch1.jsonl",
+    "pending_batch_sha256": "f4e32f17c69763bdb12681d197ed47d58d64adce8d3a5e852605b69e99090ba6",
+    "pending_total": 315,
+    "pending_hinglish": 252,
+    "pending_english": 63,
+    "required_min_unique_human_approved_per_category": 20,
+    "human_approved_per_category": {
+      "B_playful_teasing": 0,
+      "C_witty_comebacks": 0,
+      "D_fake_care_friendly_roast": 0,
+      "E_mock_superiority": 0,
+      "G_absurd_exaggeration": 0,
+      "H_mock_serious_announcements": 0,
+      "I_self_praise_deflection": 0,
+      "detailed_explanation": 0,
+      "serious_advice": 0
+    },
+    "ready_categories": 0,
+    "total_categories": 9,
+    "status": "BLOCKED"
+  },
+  "evaluation_suite": {
+    "path": "data/part9/evaluation/part9_eval_suite.json",
+    "total_scenarios": 325,
+    "carried_from_part8": 265,
+    "fresh_part9_scenarios": 60,
+    "auto_scored": 160,
+    "human_review_unscored": 165,
+    "status": "PASS"
+  },
+  "tokenizer_local_status": {
+    "status": "WARNING",
+    "detail": "tokenizer_8k.json is not stored on local Windows PC; expected on Kaggle at /kaggle/working/bhondu-v1-part2/tokenizer_8k.json (or attached Kaggle Input dataset)."
+  },
+  "blockers": [
+    "Stage 4 Personality BLOCKED: 0/9 categories have >= 20 human-approved Part 9 records (315 candidates remain PENDING_HUMAN_REVIEW).",
+    "PyTorch/CUDA verification pending on Kaggle: local Windows Python 3.11 lacks torch and numpy."
+  ]
+}

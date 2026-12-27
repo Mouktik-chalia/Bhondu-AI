@@ -1,0 +1,195 @@
+{
+  "manifest_version": "9.0",
+  "generated_at": "2026-12-27T03:53:23.365152+00:00",
+  "schema_ref": "data/part7_dataset_schema.json (19 required fields + part9_category/review_status metadata)",
+  "approved_base_corpus": {
+    "origin": "Copied untouched from data/part8/unified_{train,validation,test}.jsonl",
+    "total_approved": 4136,
+    "splits": {
+      "train": {
+        "path": "data/part9/approved/unified_train.jsonl",
+        "count": 3300,
+        "bytes": 6675687,
+        "sha256": "bd8bd22800292a3b270222f703dc3b40e2f3c46b4ecc024aff6039b746ff6ddb"
+      },
+      "val": {
+        "path": "data/part9/approved/unified_validation.jsonl",
+        "count": 416,
+        "bytes": 856545,
+        "sha256": "5129d7f0fc20d588ddd1af6fbd2d5f55be3ba657f91dc6c80bfb852d8d020c79"
+      },
+      "test": {
+        "path": "data/part9/approved/unified_test.jsonl",
+        "count": 420,
+        "bytes": 827010,
+        "sha256": "7a7ea435b1d51b4667cda446addaddae1d3f943c8cdada11d0714001e9887979"
+      }
+    },
+    "by_language": {
+      "roman_hinglish": 725,
+      "en": 3411
+    },
+    "by_source": {
+      "local_phase42_approved_hinglish": 725,
+      "OpenAssistant/oasst2": 3029,
+      "OpenAssistant/oasst1": 382
+    },
+    "by_category_all": {
+      "A_everyday_bakchodi": 1371,
+      "F_contextual_callbacks": 1354,
+      "J_compliments_playful_flirting": 6,
+      "K_boredom_random_chat": 2,
+      "L_studies_and_work": 166,
+      "M_food_travel_gym_daily": 250,
+      "N_emotional_restraint": 13,
+      "O_normal_informative_no_humor": 974
+    },
+    "by_category_train_only": {
+      "A_everyday_bakchodi": 1085,
+      "F_contextual_callbacks": 1090,
+      "J_compliments_playful_flirting": 4,
+      "K_boredom_random_chat": 2,
+      "L_studies_and_work": 134,
+      "M_food_travel_gym_daily": 210,
+      "N_emotional_restraint": 10,
+      "O_normal_informative_no_humor": 765
+    },
+    "verified_part8_exact_bytebpe_train_tokens": 955146,
+    "verified_part8_tokenizer_sha256": "5201306d0eb08075c17a795e69082ce9c2c60eed49315b4b817b63ca59b282c0",
+    "conditional_dolly15k_included": false,
+    "note": "Part 8 conditional_dolly15k (CC BY-SA 3.0 ShareAlike) remains excluded and separate."
+  },
+  "pending_human_review_batch1": {
+    "path": "data/part9/pending_review/part9_hinglish_personality_batch1.jsonl",
+    "sha256": "f4e32f17c69763bdb12681d197ed47d58d64adce8d3a5e852605b69e99090ba6",
+    "bytes": 379137,
+    "total_candidates": 315,
+    "by_language": {
+      "roman_hinglish": 252,
+      "en": 63
+    },
+    "categories_count": 9,
+    "per_category_total": 35,
+    "per_category_hinglish": 28,
+    "per_category_english": 7,
+    "rights_status": "QUARANTINED (awaiting human approval via tools/part9_review_app.html)",
+    "quality_status": "PENDING_HUMAN_REVIEW",
+    "provenance_type": "synthetic_generated",
+    "auto_approved_count": 0,
+    "overlap_checks": {
+      "internal_duplicates": 0,
+      "overlap_with_approved_4136": 0,
+      "overlap_with_part8_eval_265": 0,
+      "overlap_with_cleancomedy": 0,
+      "non_latin_script_chars_found": 0,
+      "cleancomedy_rows_checked": 24848
+    },
+    "length_bucket_distribution": {
+      "short_banter": 153,
+      "one_liner": 92,
+      "detailed_explanation": 35,
+      "serious_advice": 35
+    }
+  },
+  "stage4_personality_gate": {
+    "required_min_unique_human_approved_per_category": 20,
+    "categories": {
+      "B_playful_teasing": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 0,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "C_witty_comebacks": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 0,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "D_fake_care_friendly_roast": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 0,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "E_mock_superiority": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 0,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "G_absurd_exaggeration": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 0,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "H_mock_serious_announcements": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 0,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "I_self_praise_deflection": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 0,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "detailed_explanation": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 2173,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      },
+      "serious_advice": {
+        "human_approved_part9_personality": 0,
+        "pending_human_review_candidates": 35,
+        "pending_hinglish": 28,
+        "pending_english": 7,
+        "existing_part8_train_same_bucket_reference": 7,
+        "required_min_per_category": 20,
+        "stage4_ready": false
+      }
+    },
+    "categories_ready_count": 0,
+    "categories_required": 9,
+    "status": "BLOCKED",
+    "blocking_reason": "0 of 9 Stage 4 personality categories have >=20 human-approved Part 9 records (315 candidates remain PENDING_HUMAN_REVIEW). Note: Part 8 has detailed_explanation records under O_normal_informative_no_humor, but Stage 4 strictly requires dedicated Part 9 human-approved reviews in tools/part9_review_app.html."
+  },
+  "training_data_rules": {
+    "target_languages": [
+      "en",
+      "roman_hinglish"
+    ],
+    "devanagari_forbidden": true,
+    "gurmukhi_forbidden": true,
+    "audio_speech_forbidden": true,
+    "unlicensed_third_party_jokes_forbidden": true,
+    "synthetic_auto_approval_forbidden": true
+  }
+}

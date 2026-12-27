@@ -1,0 +1,163 @@
+{
+  "generated_at": "2026-12-26T15:46:42.562691+00:00",
+  "approved_unique_total": 4136,
+  "new_approved_from_hf": 3411,
+  "splits": {
+    "train": 3300,
+    "val": 416,
+    "test": 420
+  },
+  "tokens": {
+    "train": 754065,
+    "val": 98307,
+    "test": 92150,
+    "total": 944522,
+    "method": "estimated_words_x_1.35",
+    "tokenizer_path": null
+  },
+  "by_source": {
+    "OpenAssistant/oasst1": 382,
+    "OpenAssistant/oasst2": 3029,
+    "local_phase42_approved_hinglish": 725
+  },
+  "by_language": {
+    "en": 3411,
+    "roman_hinglish": 725
+  },
+  "by_length_bucket": {
+    "detailed_explanation": 2709,
+    "multi_sentence": 473,
+    "one_liner": 156,
+    "serious_advice": 10,
+    "short_banter": 788
+  },
+  "multi_turn_4plus_records": 1359,
+  "conditional_dolly15k_kept_separate": 13967,
+  "part7_seeds_pending_human_review": 90,
+  "by_category_all_approved": {
+    "A_everyday_bakchodi": 1371,
+    "F_contextual_callbacks": 1354,
+    "J_compliments_playful_flirting": 6,
+    "K_boredom_random_chat": 2,
+    "L_studies_and_work": 166,
+    "M_food_travel_gym_daily": 250,
+    "N_emotional_restraint": 13,
+    "O_normal_informative_no_humor": 974
+  },
+  "by_category_train_only": {
+    "A_everyday_bakchodi": 1085,
+    "F_contextual_callbacks": 1090,
+    "J_compliments_playful_flirting": 4,
+    "K_boredom_random_chat": 2,
+    "L_studies_and_work": 134,
+    "M_food_travel_gym_daily": 210,
+    "N_emotional_restraint": 10,
+    "O_normal_informative_no_humor": 765
+  },
+  "category_shortages_vs_part7_targets": {
+    "A_everyday_bakchodi": {
+      "train_approved": 1085,
+      "all_approved": 1371,
+      "target": 1200,
+      "deficit_vs_train": 115
+    },
+    "B_playful_teasing": {
+      "train_approved": 0,
+      "all_approved": 0,
+      "target": 500,
+      "deficit_vs_train": 500
+    },
+    "C_witty_comebacks": {
+      "train_approved": 0,
+      "all_approved": 0,
+      "target": 500,
+      "deficit_vs_train": 500
+    },
+    "D_fake_care_friendly_roast": {
+      "train_approved": 0,
+      "all_approved": 0,
+      "target": 350,
+      "deficit_vs_train": 350
+    },
+    "E_mock_superiority": {
+      "train_approved": 0,
+      "all_approved": 0,
+      "target": 300,
+      "deficit_vs_train": 300
+    },
+    "F_contextual_callbacks": {
+      "train_approved": 1090,
+      "all_approved": 1354,
+      "target": 700,
+      "deficit_vs_train": 0
+    },
+    "G_absurd_exaggeration": {
+      "train_approved": 0,
+      "all_approved": 0,
+      "target": 300,
+      "deficit_vs_train": 300
+    },
+    "H_mock_serious_announcements": {
+      "train_approved": 0,
+      "all_approved": 0,
+      "target": 250,
+      "deficit_vs_train": 250
+    },
+    "I_self_praise_deflection": {
+      "train_approved": 0,
+      "all_approved": 0,
+      "target": 250,
+      "deficit_vs_train": 250
+    },
+    "J_compliments_playful_flirting": {
+      "train_approved": 4,
+      "all_approved": 6,
+      "target": 500,
+      "deficit_vs_train": 496
+    },
+    "K_boredom_random_chat": {
+      "train_approved": 2,
+      "all_approved": 2,
+      "target": 600,
+      "deficit_vs_train": 598
+    },
+    "L_studies_and_work": {
+      "train_approved": 134,
+      "all_approved": 166,
+      "target": 1000,
+      "deficit_vs_train": 866
+    },
+    "M_food_travel_gym_daily": {
+      "train_approved": 210,
+      "all_approved": 250,
+      "target": 900,
+      "deficit_vs_train": 690
+    },
+    "N_emotional_restraint": {
+      "train_approved": 10,
+      "all_approved": 13,
+      "target": 800,
+      "deficit_vs_train": 790
+    },
+    "O_normal_informative_no_humor": {
+      "train_approved": 765,
+      "all_approved": 974,
+      "target": 1800,
+      "deficit_vs_train": 1035
+    }
+  },
+  "categories_still_at_zero": [
+    "B_playful_teasing",
+    "C_witty_comebacks",
+    "D_fake_care_friendly_roast",
+    "E_mock_superiority",
+    "G_absurd_exaggeration",
+    "H_mock_serious_announcements",
+    "I_self_praise_deflection"
+  ],
+  "leakage_audit": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  }
+}

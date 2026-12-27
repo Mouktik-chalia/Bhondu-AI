@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-26T15:45:02.843483+00:00",
+  "downloads": [
+    {
+      "repo_id": "OpenAssistant/oasst1",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+      "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+      "rfilename": "2023-04-12_oasst_ready.trees.jsonl.gz",
+      "local_path": "data/part8/raw_approved/OpenAssistant__oasst1/2023-04-12_oasst_ready.trees.jsonl.gz",
+      "bytes": 34145252,
+      "sha256": "2a9a8fd343e9b28e04a895a669d3253f82d93e9c174d440199ae19d5fafbdff7",
+      "rights_status": "APPROVED",
+      "downloaded_at": "2026-12-26T15:44:52.867445+00:00"
+    },
+    {
+      "repo_id": "OpenAssistant/oasst2",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst2",
+      "revision": "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+      "rfilename": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+      "local_path": "data/part8/raw_approved/OpenAssistant__oasst2/2023-11-05_oasst2_ready.trees.jsonl.gz",
+      "bytes": 54370156,
+      "sha256": "7a886a16ccfc1173c4f00a6897523e3c95b2785a86ee44a18a98f4f2807ee29b",
+      "rights_status": "APPROVED",
+      "downloaded_at": "2026-12-26T15:44:58.902845+00:00"
+    },
+    {
+      "repo_id": "databricks/databricks-dolly-15k",
+      "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+      "revision": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+      "rfilename": "databricks-dolly-15k.jsonl",
+      "local_path": "data/part8/raw_conditional/databricks__databricks-dolly-15k/databricks-dolly-15k.jsonl",
+      "bytes": 13085339,
+      "sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec",
+      "rights_status": "CONDITIONAL",
+      "downloaded_at": "2026-12-26T15:45:02.843483+00:00"
+    }
+  ]
+}

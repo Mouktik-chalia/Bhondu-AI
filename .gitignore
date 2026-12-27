@@ -25,8 +25,12 @@ data/tokenizer/*
 !data/tokenizer/.gitkeep
 *.parquet
 *.jsonl
+*.jsonl.gz
 *.arrow
 *.memmap
+data/external/
+data/**/raw_approved/
+data/**/online_humour_raw/
 
 # Model checkpoints & weights (NEVER commit these to GitHub)
 checkpoints/*

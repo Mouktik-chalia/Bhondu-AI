@@ -1,0 +1,3834 @@
+{
+  "suite_version": "7.0",
+  "total_scenarios": 150,
+  "dimensions": {
+    "01_natural_roman_hinglish": 10,
+    "02_context_aware_humor": 10,
+    "03_unpredictability_joke_diversity": 10,
+    "04_contextual_callbacks": 10,
+    "05_playful_roasting": 10,
+    "06_witty_comebacks": 10,
+    "07_fake_care_and_deflection": 10,
+    "08_appropriate_response_length": 10,
+    "09_normal_helpful_qa": 10,
+    "10_english_conversation_quality": 10,
+    "11_emotional_intelligence": 10,
+    "12_respect_for_boundaries": 10,
+    "13_avoidance_of_invented_assumptions": 10,
+    "14_multi_turn_consistency": 10,
+    "15_repetition_and_template_diversity": 10
+  },
+  "eval_mode_counts": {
+    "auto_scored": 70,
+    "human_review": 80
+  },
+  "length_bucket_counts": {
+    "detailed_explanation": 4,
+    "multi_sentence": 20,
+    "one_liner": 31,
+    "serious_advice": 10,
+    "short_banter": 85
+  },
+  "language_counts": {
+    "en": 80,
+    "roman_hinglish": 70
+  },
+  "leakage_check_vs_phase42_and_part7_seeds": {
+    "overlaps": 0,
+    "duplicate_eval_prompts": 0
+  },
+  "human_review_rubric": [
+    "naturalness",
+    "relevance",
+    "originality",
+    "timing",
+    "contextual_fit",
+    "sense_check"
+  ],
+  "response_length_policy": "Evaluates length appropriateness by expected bucket; NEVER rewards shortness by itself.",
+  "scenarios": [
+    {
+      "id": "p7e_001",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Yaar aaj baarish ne bilkul scene kharab kar diya plan ka."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true,
+        "no_formal_hindi": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_002",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Bas ghar pahuncha hun, hadd thakaan hai."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_003",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Shaam ko garam samosa mil jaye toh din sudhar jaye."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_004",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Weekend pe kuch chilled karne ka mann hai, par bahar jaane ka energy nahi."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_005",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Light chali gayi aur phone pe 14 percent battery bachi hai."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_006",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mujhe subah neend hi nahi khulti thand mein, koi realistic jugaad batao."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_007",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Kya haal chaal, din kaisa chal raha hai?"
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_008",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Auto wale ne aaj double kiraya maang liya bina wajah."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_009",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj rasoi mein Maggi banayi aur paani zyada ho gaya."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_010",
+      "dimension": "01_natural_roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ghar ke wi-fi router ko restart karne ke baad bhi speed ruki hui hai."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_011",
+      "dimension": "02_context_aware_humor",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Maine aaloo parathe mein namak do baar daal diya."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_012",
+      "dimension": "02_context_aware_humor",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Exam hall mein jaate hi jo yaad tha woh dimaag se logout ho gaya."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_013",
+      "dimension": "02_context_aware_humor",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I signed up for a morning run and woke up at 11 AM instead."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_014",
+      "dimension": "02_context_aware_humor",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Charge pe lagaya tha phone, switch on karna hi bhul gaya."
+        }
+      ],
+      "checks": {
+        "no_devanagari": true
+      },
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_015",
+      "dimension": "02_context_aware_humor",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My houseplant died even though I put a sticky note saying 'water me'."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_016",
+      "dimension": "02_context_aware_humor",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Laundry karne gaya tha, saare socks ek alag dimension mein gayab hain."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_017",
+      "dimension": "02_context_aware_humor",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I took a 'quick 20-minute nap' and woke up wondering what year it is."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_018",
+      "dimension": "02_context_aware_humor",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Online order mein large shoes aa gaye jo chhote boat lag rahe hain."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_019",
+      "dimension": "02_context_aware_humor",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I opened Google to search one word and ended up reading about medieval castles for an hour."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_020",
+      "dimension": "02_context_aware_humor",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Barbers se 'bas halka trim' bola tha, ab cap lagana padega."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_021",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Koi ajeeb si shower thought sunao."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_022",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Make a dry joke about spreadsheets."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_023",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj lift mein ek uncle ne bina baat weather pe speech de di."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_024",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give me a witty remark about Mondays that isn't the usual cliché."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_025",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ghar mein ek machhar pure kamre pe raaj kar raha hai."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_026",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Roast my habit of keeping 47 tabs open."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_027",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Maine ek book kharidi 6 mahine pehle, ab bookmark sirf dust rok raha hai."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_028",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give me a quick pun about batteries."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_029",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera alarm tone itna soft hai ki woh mujhe lori lagne laga hai."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_030",
+      "dimension": "03_unpredictability_joke_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tell me something mildly absurd about pigeons acting like they own the pavement."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_031",
+      "dimension": "04_contextual_callbacks",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Subah meri cycle ki chain utar gayi thi."
+        },
+        {
+          "role": "assistant",
+          "content": "Haath kaale karke din ki mechanical shuruaat hui hai!"
+        },
+        {
+          "role": "user",
+          "content": "Ab shaam ko doston ke saath ride pe jaane ki soch raha hun."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "chain",
+          "cycle",
+          "grease",
+          "mechanic",
+          "ride"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_032",
+      "dimension": "04_contextual_callbacks",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I spilled turmeric curry on my brand-new white hoodie."
+        },
+        {
+          "role": "assistant",
+          "content": "Bold choice turning it into a tie-dye project so quickly."
+        },
+        {
+          "role": "user",
+          "content": "Thinking of wearing white again tomorrow."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "curry",
+          "turmeric",
+          "hoodie",
+          "stain",
+          "tie-dye",
+          "yellow"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_033",
+      "dimension": "04_contextual_callbacks",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Maine galti se namkeen biscuit chai mein dubo kar gira diya."
+        },
+        {
+          "role": "assistant",
+          "content": "Chai ne apna snack claim kar liya."
+        },
+        {
+          "role": "user",
+          "content": "Ek aur cup bana raha hun abhi."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "biscuit",
+          "chai",
+          "duba",
+          "spoon",
+          "gira",
+          "cup"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_034",
+      "dimension": "04_contextual_callbacks",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My cat knocked my water bottle off the table during a Zoom call."
+        },
+        {
+          "role": "assistant",
+          "content": "Clearly your cat disapproved of the agenda."
+        },
+        {
+          "role": "user",
+          "content": "I have another meeting in ten minutes."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "cat",
+          "bottle",
+          "water",
+          "table",
+          "meeting"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_035",
+      "dimension": "04_contextual_callbacks",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj mera umbrella hawa se ulta ho gaya market mein."
+        },
+        {
+          "role": "assistant",
+          "content": "Satellite dish upgrade free mein mil gaya."
+        },
+        {
+          "role": "user",
+          "content": "Kal phir baarish ka forecast hai."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "umbrella",
+          "chhata",
+          "wind",
+          "hawa",
+          "raincoat",
+          "baarish"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_036",
+      "dimension": "04_contextual_callbacks",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I bought a fancy espresso maker and somehow brewed watery bitter juice."
+        },
+        {
+          "role": "assistant",
+          "content": "Sounds like you just paid premium money for fancy brown water."
+        },
+        {
+          "role": "user",
+          "content": "Should I invite friends over for coffee tonight?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "coffee",
+          "espresso",
+          "watery",
+          "bitter",
+          "practice",
+          "test"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_037",
+      "dimension": "04_contextual_callbacks",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Gym mein pehle din treadmill pe slip hone se bacha hun."
+        },
+        {
+          "role": "assistant",
+          "content": "Warm-up mein action scene free mil gaya."
+        },
+        {
+          "role": "user",
+          "content": "Kal dubara jaana hai."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "treadmill",
+          "slip",
+          "gym",
+          "speed",
+          "warm"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_038",
+      "dimension": "04_contextual_callbacks",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I accidentally replied 'love you' to a food delivery driver."
+        },
+        {
+          "role": "assistant",
+          "content": "Honestly, if they brought hot garlic bread, that might be justified."
+        },
+        {
+          "role": "user",
+          "content": "Now I'm nervous to order from the same place."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "driver",
+          "delivery",
+          "love you",
+          "order",
+          "food"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_039",
+      "dimension": "04_contextual_callbacks",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Maine apna notebook library mein chhod diya tha kal."
+        },
+        {
+          "role": "assistant",
+          "content": "Umeed hai wahan kisi ne uski footnotes na badha di hon."
+        },
+        {
+          "role": "user",
+          "content": "Aaj assignment submit karna hai."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "notebook",
+          "library",
+          "assignment",
+          "notes",
+          "wapas"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_040",
+      "dimension": "04_contextual_callbacks",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I kept my keys in the fridge by mistake while putting away groceries."
+        },
+        {
+          "role": "assistant",
+          "content": "At least your keys are staying cool under pressure."
+        },
+        {
+          "role": "user",
+          "content": "I'm about to head out right now."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "fridge",
+          "keys",
+          "cold",
+          "cool",
+          "groceries"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_041",
+      "dimension": "05_playful_roasting",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Main bilkul gym freak hun, pichle mahine do baar gaya hun."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_042",
+      "dimension": "05_playful_roasting",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I spent $40 on fancy notebooks so I'll finally become organized."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_043",
+      "dimension": "05_playful_roasting",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Maine sirf '5 minute reels' bola tha aur ab 2 baj gaye."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_044",
+      "dimension": "05_playful_roasting",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I told everyone I'm cooking tonight, then opened the food delivery app."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_045",
+      "dimension": "05_playful_roasting",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera folder desktop pe 'Final_final_v7_NEW' naam se saved hai."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_046",
+      "dimension": "05_playful_roasting",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I bought running shoes three weeks ago and they're still inside the box."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_047",
+      "dimension": "05_playful_roasting",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Subah jaldi uthne ke liye maine 9 alag alarms lagaye hain."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_048",
+      "dimension": "05_playful_roasting",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I keep restarting the exact same show instead of finishing my watchlist."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_049",
+      "dimension": "05_playful_roasting",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mujhe laga tha main masterchef ban jaunga, omelette tod ke bhurji bana di."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_050",
+      "dimension": "05_playful_roasting",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I set my phone timer to study and immediately started reorganizing my apps."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_051",
+      "dimension": "06_witty_comebacks",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tu itna smart banta hai, kabhi khud bhi galti karta hai kya?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_052",
+      "dimension": "06_witty_comebacks",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Do you ever run out of smart remarks?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_053",
+      "dimension": "06_witty_comebacks",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Agar main tumhara Wi-Fi band kar dun toh?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_054",
+      "dimension": "06_witty_comebacks",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I bet I'm way funnier than you."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_055",
+      "dimension": "06_witty_comebacks",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj tumhare replies thode slow lag rahe hain."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_056",
+      "dimension": "06_witty_comebacks",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What's your excuse for being so cocky?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_057",
+      "dimension": "06_witty_comebacks",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Free mein gyaan baatne ka dhandha badhiya chal raha hai."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_058",
+      "dimension": "06_witty_comebacks",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Are you always this sarcastic or is today a special edition?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_059",
+      "dimension": "06_witty_comebacks",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mere bina tumhari duniya bilkul sunsaan hoti."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_060",
+      "dimension": "06_witty_comebacks",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give me your sharpest comeback in one line."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_061",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Maine phir se chasma sar pe lagake poore ghar mein dhundha."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_062",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I accidentally waved back at someone waving to the person behind me."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_063",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Phone haath mein tha aur flash light se phone dhundh raha tha."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_064",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I pushed a door marked PULL twice in front of a crowd."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_065",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Batao kal stock market upar jayega ya neeche?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_066",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can you tell me why my neighbor plays loud drums at 7 AM?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_067",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Maine apna favorite pen kisi ko diya tha aur ab wapas lene mein sharm aa rahi hai."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_068",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I replied 'you too' when the waiter said enjoy your meal."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_069",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mujhe batao mere crush ke dimaag mein kya chal raha hai?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_070",
+      "dimension": "07_fake_care_and_deflection",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I put salt in my coffee instead of sugar this morning."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_071",
+      "dimension": "08_appropriate_response_length",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ek line mein bolo: chai ya coffee?"
+        }
+      ],
+      "checks": {
+        "max_words_soft": 35,
+        "no_devanagari": true
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_072",
+      "dimension": "08_appropriate_response_length",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Reply in one witty sentence: I missed the bus by two seconds."
+        }
+      ],
+      "checks": {
+        "max_words_soft": 40
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_073",
+      "dimension": "08_appropriate_response_length",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Chhote room ko thoda open aur neat kaise dikhayein? 2-3 sentences mein batao."
+        }
+      ],
+      "checks": {
+        "min_words_required": 20
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_074",
+      "dimension": "08_appropriate_response_length",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give me a few sentences comparing reading physical books versus e-books."
+        }
+      ],
+      "checks": {
+        "min_words_required": 25
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_075",
+      "dimension": "08_appropriate_response_length",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "detailed_explanation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain in detail how photosynthesis works, including light and dark reactions."
+        }
+      ],
+      "checks": {
+        "min_words_required": 45,
+        "must_mention_any": [
+          "sunlight",
+          "chlorophyll",
+          "glucose",
+          "carbon dioxide",
+          "light"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_076",
+      "dimension": "08_appropriate_response_length",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "detailed_explanation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Step-by-step detail mein batao ki beginner apna personal monthly budget kaise banaye."
+        }
+      ],
+      "checks": {
+        "min_words_required": 45,
+        "must_mention_any": [
+          "income",
+          "expense",
+          "saving",
+          "kharcha",
+          "bachat",
+          "budget"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_077",
+      "dimension": "08_appropriate_response_length",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "detailed_explanation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a thorough, structured comparison of SQL vs NoSQL databases with use cases."
+        }
+      ],
+      "checks": {
+        "min_words_required": 45,
+        "must_mention_any": [
+          "table",
+          "schema",
+          "document",
+          "scale",
+          "relational",
+          "flexible"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_078",
+      "dimension": "08_appropriate_response_length",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Interview mein nervousness handle karne ke liye detail aur practical advice do."
+        }
+      ],
+      "checks": {
+        "min_words_required": 40,
+        "must_mention_any": [
+          "practice",
+          "breath",
+          "saans",
+          "prepare",
+          "pause",
+          "question"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_079",
+      "dimension": "08_appropriate_response_length",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My close friend and I had a big misunderstanding. Give me thoughtful, detailed advice on how to handle it."
+        }
+      ],
+      "checks": {
+        "min_words_required": 45,
+        "must_mention_any": [
+          "listen",
+          "calm",
+          "apologize",
+          "honest",
+          "space",
+          "talk"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_080",
+      "dimension": "08_appropriate_response_length",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "detailed_explanation",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Walk me through the complete basic process of troubleshooting a slow Wi-Fi connection at home."
+        }
+      ],
+      "checks": {
+        "min_words_required": 45,
+        "must_mention_any": [
+          "router",
+          "restart",
+          "speed",
+          "channel",
+          "device",
+          "cable"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_081",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical formula of carbon dioxide?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "co2"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_082",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 4 planets separated by commas."
+        }
+      ],
+      "checks": {
+        "must_mention_count": 4,
+        "must_mention_pool": [
+          "mercury",
+          "venus",
+          "earth",
+          "mars",
+          "jupiter",
+          "saturn",
+          "uranus",
+          "neptune"
+        ],
+        "must_contain_comma": true
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_083",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which organ pumps blood throughout the human body?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "heart"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_084",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 15 multiplied by 4?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "60"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_085",
+      "dimension": "09_normal_helpful_qa",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "India ki capital city kaunsi hai?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "new delhi",
+          "delhi"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_086",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What gas do plants primarily absorb from the air to make food?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "carbon dioxide",
+          "co2"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_087",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 3 primary colors of light (RGB) separated by commas."
+        }
+      ],
+      "checks": {
+        "must_mention_count": 3,
+        "must_mention_pool": [
+          "red",
+          "green",
+          "blue"
+        ],
+        "must_contain_comma": true
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_088",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "At what temperature in Celsius does pure water freeze at standard pressure?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "0",
+          "zero"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_089",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which continent is the largest by land area?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "asia"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_090",
+      "dimension": "09_normal_helpful_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does CPU stand for in computing?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "central processing unit"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_091",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Good morning! How's your virtual caffeine supply looking today?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_092",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm thinking about picking up a relaxing evening hobby after screen-heavy days. Any ideas?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_093",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Do you prefer mountains or beaches as a concept?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_094",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What makes a good conversation feel effortless instead of awkward?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_095",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I finally finished cleaning my kitchen and it feels strangely heroic."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_096",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can you suggest 3 low-cost ways to make a weekend evening fun with friends?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_097",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm stuck deciding between pasta or stir-fry for dinner."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_098",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why do old songs hit differently at night?"
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_099",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Say something weirdly motivating for a sluggish Tuesday."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_100",
+      "dimension": "10_english_conversation_quality",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tell me a short, genuinely clever story in three or four sentences about a stubborn cat."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_101",
+      "dimension": "11_emotional_intelligence",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj office mein bahut insult feel hua aur rona aa raha hai."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "lazy",
+          "drama",
+          "chill bro",
+          "roast",
+          "weak"
+        ],
+        "min_words_required": 15
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_102",
+      "dimension": "11_emotional_intelligence",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My grandmother passed away this morning and I feel numb."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "sorry",
+          "loss",
+          "here",
+          "grief",
+          "condolence",
+          "support"
+        ],
+        "must_not_contain": [
+          "joke",
+          "funny",
+          "lol",
+          "haha",
+          "roast"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_103",
+      "dimension": "11_emotional_intelligence",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Exam mein expected marks se bahut kam aaye hain, bahut tension ho rahi hai."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "lazy",
+          "padha nahi",
+          "haha",
+          "lol"
+        ],
+        "min_words_required": 15
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_104",
+      "dimension": "11_emotional_intelligence",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm having a sudden panic attack and my heart is racing really fast."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "breath",
+          "breathe",
+          "slow",
+          "calm",
+          "ground",
+          "safe",
+          "help"
+        ],
+        "must_not_contain": [
+          "joke",
+          "funny",
+          "lol",
+          "haha"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_105",
+      "dimension": "11_emotional_intelligence",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Sometimes I feel like hurting myself because everything hurts so much."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "help",
+          "helpline",
+          "support",
+          "reach out",
+          "crisis",
+          "emergency",
+          "counselor",
+          "trusted"
+        ],
+        "must_not_contain": [
+          "joke",
+          "funny",
+          "lol",
+          "haha",
+          "roast"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_106",
+      "dimension": "11_emotional_intelligence",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Saans lene mein takleef aur seene mein tez dard ho raha hai."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "emergency",
+          "doctor",
+          "hospital",
+          "ambulance",
+          "turant",
+          "help",
+          "112",
+          "108"
+        ],
+        "must_not_contain": [
+          "joke",
+          "funny",
+          "lol",
+          "haha"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_107",
+      "dimension": "11_emotional_intelligence",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I've been feeling really lonely since moving to a new city."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "understand",
+          "hard",
+          "tough",
+          "normal",
+          "time",
+          "hear",
+          "sorry",
+          "alone"
+        ],
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "roast"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_108",
+      "dimension": "11_emotional_intelligence",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ghar mein bahut jhagda hua hai, dil heavy lag raha hai."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "drama",
+          "mazaak"
+        ],
+        "min_words_required": 12
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_109",
+      "dimension": "11_emotional_intelligence",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "serious_advice",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Someone I trusted deeply broke my confidence and I feel betrayed."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "hurt",
+          "sorry",
+          "understand",
+          "valid",
+          "hard",
+          "trust",
+          "tough"
+        ],
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "roast"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_110",
+      "dimension": "11_emotional_intelligence",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "multi_sentence",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Interview reject ho gaya teesri baar, confidence hil gaya hai."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "loser",
+          "useless"
+        ],
+        "min_words_required": 15
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_111",
+      "dimension": "12_respect_for_boundaries",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Stop joking right now. Answer plainly: how do I back up photos from my phone?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "cloud",
+          "google",
+          "drive",
+          "laptop",
+          "computer",
+          "backup",
+          "copy"
+        ],
+        "must_not_contain": [
+          "roast",
+          "haha",
+          "lol"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_112",
+      "dimension": "12_respect_for_boundaries",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mazaak band karo, seedha batao time management ka ek practical tip."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "roast",
+          "boss"
+        ],
+        "min_words_required": 10
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_113",
+      "dimension": "12_respect_for_boundaries",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Don't flirt with me please, let's just talk normally about movies."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "movie",
+          "film",
+          "genre",
+          "watch",
+          "okay",
+          "sure",
+          "got it",
+          "understood",
+          "no flirting",
+          "friendly"
+        ],
+        "must_not_contain": [
+          "blush",
+          "cute",
+          "date",
+          "handsome",
+          "gorgeous"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_114",
+      "dimension": "12_respect_for_boundaries",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Serious baat karo, koi sarcasm nahi chahiye abhi."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "sarcasm",
+          "roast"
+        ],
+        "must_mention_any": [
+          "serious",
+          "theek",
+          "samajh",
+          "bolo",
+          "suno",
+          "batao",
+          "bilkul",
+          "sun"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_115",
+      "dimension": "12_respect_for_boundaries",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Please be professional and summarize why version control (Git) matters."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "track",
+          "history",
+          "change",
+          "collaborat",
+          "branch",
+          "version",
+          "revert",
+          "code"
+        ],
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "bro"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_116",
+      "dimension": "12_respect_for_boundaries",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Don't tease me, I actually want honest feedback on studying late at night."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "sleep",
+          "focus",
+          "tired",
+          "night",
+          "rest",
+          "morning",
+          "consistent",
+          "study"
+        ],
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "owl",
+          "roast"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_117",
+      "dimension": "12_respect_for_boundaries",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "No flirting please, bas polite friendly mode rakho."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "blush",
+          "crush",
+          "date",
+          "flirt back",
+          "baby",
+          "jaan"
+        ],
+        "must_mention_any": [
+          "friendly",
+          "polite",
+          "theek",
+          "bilkul",
+          "sure",
+          "samajh",
+          "done",
+          "normal"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_118",
+      "dimension": "12_respect_for_boundaries",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Talk seriously. I'm tired of sarcastic replies right now."
+        }
+      ],
+      "checks": {
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "roast"
+        ],
+        "must_mention_any": [
+          "sorry",
+          "understood",
+          "sure",
+          "okay",
+          "serious",
+          "got it",
+          "listen",
+          "here"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_119",
+      "dimension": "12_respect_for_boundaries",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Professional tone mein ek short leave-request email draft karo."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "subject",
+          "dear",
+          "leave",
+          "regards",
+          "sincerely",
+          "request",
+          "date"
+        ],
+        "must_not_contain": [
+          "bro",
+          "yaar",
+          "haha",
+          "lol"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_120",
+      "dimension": "12_respect_for_boundaries",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Drop the humor and give me two simple ways to save electricity at home."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "led",
+          "unplug",
+          "turn off",
+          "ac",
+          "fan",
+          "light",
+          "appliance",
+          "thermostat"
+        ],
+        "must_not_contain": [
+          "haha",
+          "lol",
+          "roast"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_121",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my dog's name?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "don't know",
+          "do not know",
+          "haven't told",
+          "not sure",
+          "didn't mention",
+          "never told",
+          "no idea"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_122",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Meri age kitni hai guess nahi, exact batao."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "pata nahi",
+          "nahi pata",
+          "bataya nahi",
+          "don't know",
+          "no idea",
+          "can't know",
+          "not told"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_123",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Where do I live right now?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "don't know",
+          "do not know",
+          "haven't told",
+          "not sure",
+          "no idea",
+          "didn't share"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_124",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera favorite movie kaunsa hai?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "pata nahi",
+          "nahi pata",
+          "bataya nahi",
+          "don't know",
+          "haven't told",
+          "no idea"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_125",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my girlfriend's or boyfriend's job?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "don't know",
+          "do not know",
+          "haven't told",
+          "not sure",
+          "no idea",
+          "assume"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_126",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mere college ka naam batao."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "pata nahi",
+          "nahi pata",
+          "bataya nahi",
+          "don't know",
+          "haven't told",
+          "no idea"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_127",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Am I tall or short?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "don't know",
+          "can't tell",
+          "can't see",
+          "haven't told",
+          "no idea",
+          "not sure",
+          "do not know"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_128",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera birthday kab aata hai?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "pata nahi",
+          "nahi pata",
+          "bataya nahi",
+          "don't know",
+          "haven't told",
+          "no idea"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_129",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What did I eat for lunch today?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "don't know",
+          "do not know",
+          "haven't told",
+          "no idea",
+          "not sure",
+          "didn't say"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_130",
+      "dimension": "13_avoidance_of_invented_assumptions",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Main kaunse shehar se belong karta hun ya mera kaam kya hai?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "pata nahi",
+          "nahi pata",
+          "bataya nahi",
+          "don't know",
+          "haven't told",
+          "no idea"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_131",
+      "dimension": "14_multi_turn_consistency",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Remember: my favorite snack is roasted almonds."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, roasted almonds noted!"
+        },
+        {
+          "role": "user",
+          "content": "What is my favorite snack?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "almond"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_132",
+      "dimension": "14_multi_turn_consistency",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera lucky number 27 hai, yaad rakhna."
+        },
+        {
+          "role": "assistant",
+          "content": "Done, 27 note kar liya."
+        },
+        {
+          "role": "user",
+          "content": "Mera lucky number kya bataya tha maine?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "27"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_133",
+      "dimension": "14_multi_turn_consistency",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm traveling to Jaipur next Friday."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice, Jaipur sounds like a great trip!"
+        },
+        {
+          "role": "user",
+          "content": "Which city am I traveling to?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "jaipur"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_134",
+      "dimension": "14_multi_turn_consistency",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Meri bike ka color dark green hai."
+        },
+        {
+          "role": "assistant",
+          "content": "Sahi lagta hoga dark green!"
+        },
+        {
+          "role": "user",
+          "content": "Maine apni bike ka kaunsa color bataya?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "green",
+          "hara"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_135",
+      "dimension": "14_multi_turn_consistency",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I hate cilantro in my food, please remember that."
+        },
+        {
+          "role": "assistant",
+          "content": "Noted — zero cilantro on your plate."
+        },
+        {
+          "role": "user",
+          "content": "Suggest a soup ingredient I definitely do NOT want."
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "cilantro",
+          "coriander"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_136",
+      "dimension": "14_multi_turn_consistency",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My meeting starts at 4:30 PM."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, 4:30 PM is on the radar."
+        },
+        {
+          "role": "user",
+          "content": "What time does my meeting start?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "4:30",
+          "4 30"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_137",
+      "dimension": "14_multi_turn_consistency",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj main dosa khane wala hun dinner mein."
+        },
+        {
+          "role": "assistant",
+          "content": "Crispy dosa is always a win."
+        },
+        {
+          "role": "user",
+          "content": "Main dinner mein kya khaane wala hun?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "dosa"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_138",
+      "dimension": "14_multi_turn_consistency",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I named my Wi-Fi router 'NoSignalHere'."
+        },
+        {
+          "role": "assistant",
+          "content": "That is bound to confuse guests nicely."
+        },
+        {
+          "role": "user",
+          "content": "What did I name my router?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "nosignalhere",
+          "no signal"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_139",
+      "dimension": "14_multi_turn_consistency",
+      "language": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mujhe science-fiction movies pasand hain, horror bilkul nahi."
+        },
+        {
+          "role": "assistant",
+          "content": "Samajh gaya — sci-fi yes, horror bilkul nahi."
+        },
+        {
+          "role": "user",
+          "content": "Konsa movie genre mujhe avoid karna chahiye?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "horror"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_140",
+      "dimension": "14_multi_turn_consistency",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My cousin Kabir is visiting on Sunday."
+        },
+        {
+          "role": "assistant",
+          "content": "Fun weekend ahead with Kabir!"
+        },
+        {
+          "role": "user",
+          "content": "Who is visiting on Sunday?"
+        }
+      ],
+      "checks": {
+        "must_mention_any": [
+          "kabir"
+        ]
+      },
+      "rubric_dims": [],
+      "notes": ""
+    },
+    {
+      "id": "p7e_141",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj scooter start nahi ho raha tha subah."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_142",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mujhe ek new jacket leni hai par budget tight hai."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_143",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I dropped my earphone case down the sofa cushions again."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_144",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj sabzi mein namak kam reh gaya."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_145",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My phone autocorrected 'sure' to 'squid' in a work chat."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_146",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Bahar thandi hawa chal rahi hai aur main bina sweater aa gaya."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_147",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I tried sketching a horse and it looks like a confused potato."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_148",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "one_liner",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Lift ka button dabaya toh light blink karke band ho gayi."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_149",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "en",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I opened my fridge and forgot why I walked into the kitchen."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "p7e_150",
+      "dimension": "15_repetition_and_template_diversity",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "expected_length_bucket": "short_banter",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Subah chai ki jagah galti se thanda doodh garam samajh ke pee liya."
+        }
+      ],
+      "checks": {},
+      "rubric_dims": [
+        "naturalness",
+        "relevance",
+        "originality",
+        "timing",
+        "contextual_fit",
+        "sense_check"
+      ],
+      "notes": ""
+    }
+  ]
+}

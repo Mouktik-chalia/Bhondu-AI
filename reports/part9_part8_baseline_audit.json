@@ -1,0 +1,63 @@
+{
+  "audit_version": "9.0",
+  "generated_at": "2026-12-27T09:18:00+05:30",
+  "source_artifact": "notebook0172fb5fdb_(10).ipynb (uploaded Part 8 Kaggle execution)",
+  "dataset_verified": {
+    "source": "data/part8/unified_{train,validation,test}.jsonl",
+    "total_approved": 4136,
+    "splits": {"train": 3300, "val": 416, "test": 420},
+    "by_source": {"local_phase42_approved_hinglish": 725, "OpenAssistant/oasst2": 3029, "OpenAssistant/oasst1": 382},
+    "by_language": {"en": 3411, "roman_hinglish": 725},
+    "exact_kaggle_bytebpe_train_tokens": 955146,
+    "tokenizer_sha256": "5201306d0eb08075c17a795e69082ce9c2c60eed49315b4b817b63ca59b282c0"
+  },
+  "evaluation_protocol": {
+    "suite": "part8_eval_suite_260.json (265 independent scenarios)",
+    "auto_scored_scenarios": 140,
+    "human_review_unscored_scenarios": 125,
+    "seeds": [42, 123, 2026],
+    "decoding": {"max_new_tokens": 220, "temperature": 0.55, "top_k": 32, "top_p": 0.90, "repetition_penalty": 1.12, "no_repeat_ngram_size": 3},
+    "bad_output_metric_definition": "EXACT MEAN COUNT (NOT percentage!) out of 265 scenarios across 3 seeds where detect_malformed() returns >=1 flag among: empty_output, devanagari_script, tool_call_leak, raw_special_token, prompt_echo (len>=18)."
+  },
+  "verified_results": {
+    "part4": {
+      "sha256_prefix": "ac97dc867556",
+      "sha256_full": "ac97dc86755649b0b666e51dc145e4d0b2bb39e9cb31e3897054262c86d49a48",
+      "objective_score_pct": 31.2,
+      "objective_std_pct": 2.7,
+      "approx_passed_of_140": 44,
+      "bad_outputs_count_of_265": 37.0,
+      "bad_outputs_pct_of_265": 13.96,
+      "under_detailed_pct": 60.7,
+      "cut_off_at_limit_pct": 0.0,
+      "hinglish_test_ppl": 413.9,
+      "english_test_ppl": 21.57,
+      "boring_openings_pct": 0.0,
+      "copy_paste_pct": 0.0
+    },
+    "part8_best": {
+      "sha256_prefix": "1ad2652367d1",
+      "objective_score_pct": 40.0,
+      "objective_std_pct": 2.6,
+      "approx_passed_of_140": 56,
+      "bad_outputs_count_of_265": 4.3,
+      "bad_outputs_pct_of_265": 1.62,
+      "under_detailed_pct": 38.1,
+      "cut_off_at_limit_pct": 7.5,
+      "hinglish_test_ppl": 120.23,
+      "english_test_ppl": 15.91,
+      "boring_openings_pct": 0.0,
+      "copy_paste_pct": 0.0,
+      "note": "Part 8 VM draft expired overnight without Save Version; this run is preserved as historical comparison baseline. Part 9 starts cleanly from verified bhondu_v4_best.pt (33.7M)."
+    }
+  },
+  "part8_training_run_trace": {
+    "stage1_foundation": {"steps": 71, "val_start": 3.527, "val_end": 3.238},
+    "stage2_instruction": {"steps": 26, "val_start": 3.238, "val_end": 3.196},
+    "stage3_hinglish_adapt": {"steps": 124, "val_start": 3.196, "val_end": 3.081},
+    "stage5_quality_refine": {"steps": 74, "val_start": 3.081, "val_end": 3.071},
+    "total_steps": 295,
+    "stage4_personality": "SKIPPED (7 categories empty)"
+  },
+  "observed_part8_failure_to_fix_in_part9": "Free-form Roman Hinglish replies remained fragmented (e.g., 'Maine phir se masma sar pe chasmo hain') due to only 583 unique Hinglish train rows and 0 approved records across personality categories B/C/D/E/G/H/I."
+}
