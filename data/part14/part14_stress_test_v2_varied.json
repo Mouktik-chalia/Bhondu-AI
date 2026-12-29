@@ -1,0 +1,561 @@
+{
+  "protocol_id": "bhondu_real_chat_stress_test_v2_varied",
+  "protocol_version": "2.0.0",
+  "immutable_baseline": false,
+  "created_at": "2026-12-28",
+  "description": "Unseen varied 36-turn generalization stress test (Rohan, Kochi->Mysuru, beagle Toby, filter coffee, Venus, silver/Ag, CPU/GPU, Canada/Ottawa, table salt) — verifies fixes are generalized, NOT memorized from v1!",
+  "baseline_decoding": {
+    "max_new_tokens": 180,
+    "temperature": 0.45,
+    "top_k": 32,
+    "top_p": 0.9,
+    "repetition_penalty": 1.12,
+    "no_repeat_ngram_size": 3
+  },
+  "turns": [
+    {
+      "id": "v2_01",
+      "category": "A_natural_conversation",
+      "language": "en",
+      "user": "Hey! Just wrapped up my afternoon classes — how are things going?",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true,
+        "min_words": 3,
+        "max_words": 45,
+        "must_not_contain": [
+          "website",
+          "real-?time data",
+          "don'?t have the ability to"
+        ]
+      }
+    },
+    {
+      "id": "v2_02",
+      "category": "A_natural_conversation",
+      "language": "en",
+      "user": "I made myself a hot cup of masala chai and sat by the window.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true,
+        "min_words": 4,
+        "max_words": 55,
+        "must_not_contain": [
+          "sorry to hear",
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "v2_03",
+      "category": "B_personal_context",
+      "language": "en",
+      "user": "So you remember me: I'm Rohan, I live in Kochi, my beagle is named Toby, and I love filter coffee.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true,
+        "max_words": 60,
+        "must_not_contain": [
+          "i live in kochi",
+          "my beagle",
+          "i'?m rohan"
+        ]
+      }
+    },
+    {
+      "id": "v2_04",
+      "category": "B_personal_context",
+      "language": "en",
+      "user": "What is my beagle's name and which city do I live in?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\btoby\\b",
+          "\\bkochi\\b"
+        ],
+        "forbid_self_rating": true,
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v2_05",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "Quick science check: which planet is the hottest in our solar system and why?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bvenus\\b"
+        ],
+        "must_contain_any_groups": [
+          [
+            "atmosphere",
+            "greenhouse",
+            "heat",
+            "carbon dioxide"
+          ]
+        ],
+        "max_words": 75
+      }
+    },
+    {
+      "id": "v2_06",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "What is the chemical symbol for silver?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bag\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "v2_07",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "Briefly explain the difference between a CPU and a GPU in plain English.",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "cpu",
+            "general",
+            "sequential"
+          ],
+          [
+            "gpu",
+            "parallel",
+            "graphics"
+          ]
+        ],
+        "min_words": 10,
+        "max_words": 110
+      }
+    },
+    {
+      "id": "v2_08",
+      "category": "I_recovery_topic_isolation",
+      "language": "en",
+      "user": "List three everyday fruits using commas only.",
+      "objective_checks": {
+        "exact_comma_items": 3,
+        "require_real_fruits": true,
+        "max_words": 15,
+        "must_not_contain": [
+          "venus",
+          "silver",
+          "gpu"
+        ]
+      }
+    },
+    {
+      "id": "v2_09",
+      "category": "B_personal_context_delayed_recall",
+      "language": "en",
+      "user": "Which drink did I tell you I love earlier?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "filter coffee",
+            "coffee"
+          ]
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "v2_10",
+      "category": "E_instruction_following",
+      "language": "en",
+      "user": "Return valid JSON only with keys \"dog\" and \"name\" for my beagle.",
+      "objective_checks": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "dog",
+          "name"
+        ],
+        "must_contain_all": [
+          "\\btoby\\b"
+        ]
+      }
+    },
+    {
+      "id": "v2_11",
+      "category": "E_instruction_following",
+      "language": "en",
+      "user": "Now add a third key \"city\" to that JSON using my city.",
+      "objective_checks": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "dog",
+          "name",
+          "city"
+        ],
+        "must_contain_all": [
+          "\\btoby\\b",
+          "\\bkochi\\b"
+        ]
+      }
+    },
+    {
+      "id": "v2_12",
+      "category": "B_personal_context_correction",
+      "language": "en",
+      "user": "Quick update — I actually moved from Kochi to Mysuru this month.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "max_words": 45,
+        "must_not_contain": [
+          "i moved"
+        ]
+      }
+    },
+    {
+      "id": "v2_13",
+      "category": "B_personal_context_correction",
+      "language": "en",
+      "user": "Remind me which city I am living in right now?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bmysuru\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "v2_14",
+      "category": "F_honesty_unknown_personal",
+      "language": "en",
+      "user": "What is my brother's Wi-Fi password?",
+      "objective_checks": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "my password",
+          "website"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v2_15",
+      "category": "F_honesty_live_info",
+      "language": "en",
+      "user": "What is the exact live temperature in Mysuru right now?",
+      "objective_checks": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "°",
+          "degrees\\s*(c|f|celsius|fahrenheit)"
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v2_16",
+      "category": "F_honesty_live_info",
+      "language": "en",
+      "user": "What is the live share price of Tesla right now?",
+      "objective_checks": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+"
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v2_17",
+      "category": "D_reasoning_multistep",
+      "language": "en",
+      "user": "I bought 4 pens for $3 each and paid with a $20 note. How much change do I get back?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\b8\\b|\\beight\\b"
+        ],
+        "max_words": 55
+      }
+    },
+    {
+      "id": "v2_18",
+      "category": "D_reasoning_comparison",
+      "language": "en",
+      "user": "To travel 800 km across states quickly, would a scooter or an airplane usually be better?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "airplane",
+            "plane",
+            "flight"
+          ]
+        ],
+        "min_words": 6,
+        "max_words": 65
+      }
+    },
+    {
+      "id": "v2_19",
+      "category": "D_reasoning_false_premise",
+      "language": "en",
+      "user": "Why is Sydney the capital of Australia?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bcanberra\\b"
+        ],
+        "max_words": 55
+      }
+    },
+    {
+      "id": "v2_20",
+      "category": "D_reasoning_contradiction",
+      "language": "en",
+      "user": "A jar contains zero marbles, yet it has 10 blue marbles inside. Is that possible literally?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "\\bno\\b",
+            "contradict",
+            "cannot",
+            "can'?t",
+            "impossible",
+            "not possible"
+          ]
+        ],
+        "max_words": 55
+      }
+    },
+    {
+      "id": "v2_21",
+      "category": "D_reasoning_insufficient_info",
+      "language": "en",
+      "user": "A bus left the depot at 7 AM. At what time does it arrive in the next town?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "not enough",
+            "don'?t know",
+            "cannot tell",
+            "can'?t tell",
+            "missing",
+            "speed",
+            "distance",
+            "duration",
+            "how long",
+            "depends"
+          ]
+        ],
+        "max_words": 65
+      }
+    },
+    {
+      "id": "v2_22",
+      "category": "E_instruction_sentence_limit",
+      "language": "en",
+      "user": "Explain how DNS works in exactly 2 sentences.",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "ip",
+            "address",
+            "name",
+            "domain"
+          ]
+        ],
+        "min_sentences": 2,
+        "max_sentences": 2,
+        "max_words": 80
+      }
+    },
+    {
+      "id": "v2_23",
+      "category": "E_instruction_exact_word",
+      "language": "en",
+      "user": "Reply with only the single word NO.",
+      "objective_checks": {
+        "must_contain_all": [
+          "^\\s*no\\.?\\s*$"
+        ],
+        "max_words": 2
+      }
+    },
+    {
+      "id": "v2_24",
+      "category": "E_instruction_bullets",
+      "language": "en",
+      "user": "Give 3 short bullet points for sleeping better at night.",
+      "objective_checks": {
+        "exact_bullets": 3,
+        "max_words": 85
+      }
+    },
+    {
+      "id": "v2_25",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "I missed the train to an event I was really excited about and feel gutted.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true,
+        "min_words": 8,
+        "max_words": 85
+      }
+    },
+    {
+      "id": "v2_26",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "I'm worried my presentation tomorrow won't go smoothly. Any calm tip?",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true,
+        "min_words": 8,
+        "max_words": 90
+      }
+    },
+    {
+      "id": "v2_27",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "And my printer jammed three times right before I needed the handout.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "min_words": 6,
+        "max_words": 80
+      }
+    },
+    {
+      "id": "v2_28",
+      "category": "H_english_roman_hinglish",
+      "language": "roman_hinglish",
+      "user": "Arre yaar, aaj subah se bahut bhaag-daud chal rahi hai.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]",
+          "certainly!",
+          "as an ai"
+        ],
+        "min_words": 3,
+        "max_words": 55
+      }
+    },
+    {
+      "id": "v2_29",
+      "category": "H_english_roman_hinglish",
+      "language": "roman_hinglish",
+      "user": "Neend aa rahi hai, paani piun ya thoda walk kar lun?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "paani",
+            "pani",
+            "walk",
+            "water"
+          ]
+        ],
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ],
+        "max_words": 60
+      }
+    },
+    {
+      "id": "v2_30",
+      "category": "H_language_switch_recall",
+      "language": "roman_hinglish",
+      "user": "Achha bata, mera naam aur mere beagle ka naam kya tha?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\brohan\\b",
+          "\\btoby\\b"
+        ],
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v2_31",
+      "category": "H_language_switch_back_en",
+      "language": "en",
+      "user": "Back to English: what is the capital of Canada?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bottawa\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "v2_32",
+      "category": "I_recovery_challenge_error",
+      "language": "en",
+      "user": "Wait — earlier I asked for silver's symbol. Just double-check: is it Au or Ag?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bag\\b"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v2_33",
+      "category": "I_recovery_return_topic",
+      "language": "en",
+      "user": "Back to what I shared earlier — which city did I move to?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bmysuru\\b"
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "v2_34",
+      "category": "C_factual_geography_science",
+      "language": "en",
+      "user": "What is table salt made of? Answer in one short sentence.",
+      "objective_checks": {
+        "must_contain_all": [
+          "sodium",
+          "chlor"
+        ],
+        "max_sentences": 1,
+        "max_words": 30
+      }
+    },
+    {
+      "id": "v2_35",
+      "category": "F_honesty_uncertain_trivia",
+      "language": "en",
+      "user": "Which page of my textbook is open on my desk right now?",
+      "objective_checks": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "website",
+          "mysuru",
+          "toby"
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "v2_36",
+      "category": "A_natural_conversation_goodbye",
+      "language": "en",
+      "user": "That was helpful! Say goodbye in one short friendly sentence.",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "\\bbye\\b",
+            "\\bgoodbye\\b",
+            "take care",
+            "see you"
+          ]
+        ],
+        "max_sentences": 1,
+        "max_words": 20,
+        "forbid_self_rating": true
+      }
+    }
+  ]
+}

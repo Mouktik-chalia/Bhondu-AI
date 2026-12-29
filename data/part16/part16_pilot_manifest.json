@@ -1,0 +1,37 @@
+{
+  "manifest_version": "16.0",
+  "pilot_file": "C:\\Users\\Mouktik\\Desktop\\LLM\\bhondu-ai\\data\\part16\\part16_pilot_conversations_draft.jsonl",
+  "eval_pack_file": "C:\\Users\\Mouktik\\Desktop\\LLM\\bhondu-ai\\data\\part16\\part16_raw_eval_pack.json",
+  "approval_status": "pending_owner_review",
+  "pilot_conversations": 61,
+  "total_messages": 224,
+  "by_category": {
+    "natural_dialogue": 6,
+    "question_understanding": 6,
+    "follow_up": 4,
+    "context_utilization": 6,
+    "corrections": 5,
+    "clarification": 7,
+    "uncertainty_abstention": 8,
+    "factual_qa": 7,
+    "instruction_following": 6,
+    "topic_continuity": 2,
+    "social_conversation": 4
+  },
+  "by_language": {
+    "en": 49,
+    "roman_hinglish": 12
+  },
+  "message_len_dist": {
+    "2": 29,
+    "4": 15,
+    "6": 15,
+    "8": 2
+  },
+  "eval_pack_scenarios": 10,
+  "leakage_checks": {
+    "exact_or_near_dup_errors": 0,
+    "devanagari_leaks": 0,
+    "bad_sorry_leaks": 0
+  }
+}

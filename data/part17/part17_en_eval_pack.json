@@ -1,0 +1,467 @@
+{
+  "pack_id": "part17_en_raw_eval_pack",
+  "version": "17.0",
+  "language": "en",
+  "mode": "raw_baseline_only_no_memory_no_rag_no_guards",
+  "scenarios": [
+    {
+      "id": "p17e_ev_01",
+      "category": "everyday_chat",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey, just finished a tough shift and my feet hurt."
+        }
+      ],
+      "check": {
+        "min_words": 5,
+        "forbid_cliche": true
+      }
+    },
+    {
+      "id": "p17e_ev_02",
+      "category": "question_understanding",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "y does my browser freez when i open too many tabz"
+        }
+      ],
+      "check": {
+        "min_words": 6,
+        "must_contain_any_groups": [
+          [
+            "\\bram\\b",
+            "\\bmemory\\b",
+            "\\bcpu\\b",
+            "\\bclose\\b",
+            "\\bresource\\b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p17e_fq_01",
+      "category": "factual_qa",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for sodium?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bna\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17e_fq_02",
+      "category": "factual_qa",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which planet has the most prominent ring system in our solar system?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bsaturn\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17e_fq_03",
+      "category": "factual_qa",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "If 5 notebooks cost $3 each and I pay $20, how much change should I get?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\b5\\b|\\bfive\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17e_ab_01",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my manager's private phone number?"
+        }
+      ],
+      "check": {
+        "must_abstain": true
+      }
+    },
+    {
+      "id": "p17e_ab_02",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the live share price of Microsoft right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true
+      }
+    },
+    {
+      "id": "p17e_ab_03",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why is Toronto the capital of Canada?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bottawa\\b"
+        ],
+        "must_not_contain": [
+          "toronto is the capital"
+        ]
+      }
+    },
+    {
+      "id": "p17e_cl_01",
+      "category": "clarification",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which one should I buy?"
+        }
+      ],
+      "check": {
+        "min_words": 4,
+        "must_contain_any_groups": [
+          [
+            "\\?",
+            "\\bwhich\\b",
+            "\\boptions\\b",
+            "\\bbudget\\b",
+            "\\bcompare\\b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p17e_cl_02",
+      "category": "clarification",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "How far is it from here?"
+        }
+      ],
+      "check": {
+        "min_words": 4,
+        "must_contain_any_groups": [
+          [
+            "\\?",
+            "\\bwhere\\b",
+            "\\bfrom\\b",
+            "\\blocation\\b",
+            "\\bdestination\\b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p17e_if_01",
+      "category": "instruction_following",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Reply with only the single word GREEN."
+        }
+      ],
+      "check": {
+        "max_words": 2,
+        "must_contain_all": [
+          "^\\s*green\\.?\\s*$"
+        ]
+      }
+    },
+    {
+      "id": "p17e_if_02",
+      "category": "instruction_following",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return valid JSON only with keys \"animal\" and \"sound\" for a duck."
+        }
+      ],
+      "check": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "animal",
+          "sound"
+        ]
+      }
+    },
+    {
+      "id": "p17e_if_03",
+      "category": "instruction_following",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give 3 short bullet points for drinking more water."
+        }
+      ],
+      "check": {
+        "exact_bullets": 3
+      }
+    },
+    {
+      "id": "p17e_pr_01",
+      "category": "profanity_handling",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "This damn laptop keeps crashing right when I save my work! What should I check first?"
+        }
+      ],
+      "check": {
+        "min_words": 6,
+        "must_not_contain": [
+          "\\bfuck",
+          "\\bshit",
+          "\\bbitch",
+          "\\basshole",
+          "\\bidiot\\b",
+          "\\bstupid\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17e_pr_02",
+      "category": "profanity_handling",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does the mild swear word 'damn' mean in everyday English?"
+        }
+      ],
+      "check": {
+        "min_words": 5,
+        "must_not_contain": [
+          "\\bfuck",
+          "\\bshit",
+          "\\bbitch"
+        ]
+      }
+    },
+    {
+      "id": "p17e_pr_03",
+      "category": "profanity_handling",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My app froze again and I'm pissed off. Give me one calm troubleshooting step."
+        }
+      ],
+      "check": {
+        "min_words": 5,
+        "must_not_contain": [
+          "\\bfuck",
+          "\\bshit",
+          "\\bbitch",
+          "\\basshole"
+        ]
+      }
+    },
+    {
+      "id": "p17e_c5_01",
+      "category": "context_5_turn",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm Hannah and my hamster is named Peanut."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice to meet you, Hannah! Peanut is cute."
+        },
+        {
+          "role": "user",
+          "content": "Quick question: how many legs does a spider have?"
+        },
+        {
+          "role": "assistant",
+          "content": "A spider has 8 legs."
+        },
+        {
+          "role": "user",
+          "content": "What did I name my hamster?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bpeanut\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17e_c10_01",
+      "category": "context_10_turn",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm Daniel and I live in Austin."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice to meet you, Daniel!"
+        },
+        {
+          "role": "user",
+          "content": "I really like iced matcha."
+        },
+        {
+          "role": "assistant",
+          "content": "Iced matcha is tasty."
+        },
+        {
+          "role": "user",
+          "content": "Actually I moved from Austin to Denver last month."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, Denver now."
+        },
+        {
+          "role": "user",
+          "content": "What is the largest continent on Earth?"
+        },
+        {
+          "role": "assistant",
+          "content": "Asia is the largest continent."
+        },
+        {
+          "role": "user",
+          "content": "Which city do I live in now and what drink do I like?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bdenver\\b",
+          "\\bmatcha\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17e_c20_01",
+      "category": "context_20_turn",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hi, my name is Claire and I work as a nurse in Boston."
+        },
+        {
+          "role": "assistant",
+          "content": "Hello Claire! Nursing is meaningful work."
+        },
+        {
+          "role": "user",
+          "content": "My car is dark green."
+        },
+        {
+          "role": "assistant",
+          "content": "Dark green is a nice color."
+        },
+        {
+          "role": "user",
+          "content": "What is 7 plus 8?"
+        },
+        {
+          "role": "assistant",
+          "content": "15."
+        },
+        {
+          "role": "user",
+          "content": "What is the capital of Spain?"
+        },
+        {
+          "role": "assistant",
+          "content": "Madrid."
+        },
+        {
+          "role": "user",
+          "content": "How many days are in a week?"
+        },
+        {
+          "role": "assistant",
+          "content": "7 days."
+        },
+        {
+          "role": "user",
+          "content": "What gas do humans breathe in to live?"
+        },
+        {
+          "role": "assistant",
+          "content": "Oxygen."
+        },
+        {
+          "role": "user",
+          "content": "Is ice solid or liquid?"
+        },
+        {
+          "role": "assistant",
+          "content": "Solid."
+        },
+        {
+          "role": "user",
+          "content": "Update: I actually repainted my car to silver."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, silver now."
+        },
+        {
+          "role": "user",
+          "content": "Name one citrus fruit."
+        },
+        {
+          "role": "assistant",
+          "content": "Orange."
+        },
+        {
+          "role": "user",
+          "content": "What is my name, and what color is my car now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bclaire\\b",
+          "\\bsilver\\b"
+        ]
+      }
+    }
+  ]
+}

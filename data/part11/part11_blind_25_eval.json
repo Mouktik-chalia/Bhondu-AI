@@ -1,0 +1,297 @@
+{
+  "suite_version": "11.0_blind25",
+  "total": 25,
+  "scenarios": [
+    {
+      "id": "b25_01",
+      "tag": "HI_casual",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Yaar aaj office mein AC bahut thanda tha, haath jam gaye."
+        }
+      ]
+    },
+    {
+      "id": "b25_02",
+      "tag": "HI_casual",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Shaam ko momos khane ka plan bana hun doston ke sath."
+        }
+      ]
+    },
+    {
+      "id": "b25_03",
+      "tag": "HI_casual",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Subah jaldi uthke bada productive feel ho raha hai."
+        }
+      ]
+    },
+    {
+      "id": "b25_04",
+      "tag": "HI_casual",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Raat ko 2 baje tak web series dekh li, ab neend aa rahi hai."
+        }
+      ]
+    },
+    {
+      "id": "b25_05",
+      "tag": "HI_casual",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ghar pe light aane jaane ka drama chal raha hai subah se."
+        }
+      ]
+    },
+    {
+      "id": "b25_06",
+      "tag": "EN_casual",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey, I finally finished all my errands before noon today!"
+        }
+      ]
+    },
+    {
+      "id": "b25_07",
+      "tag": "EN_casual",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm craving something sweet after dinner, any easy ideas?"
+        }
+      ]
+    },
+    {
+      "id": "b25_08",
+      "tag": "EN_casual",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "It's pouring rain outside and I love the sound of it."
+        }
+      ]
+    },
+    {
+      "id": "b25_09",
+      "tag": "EN_casual",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My weekend flew by way too fast."
+        }
+      ]
+    },
+    {
+      "id": "b25_10",
+      "tag": "EN_casual",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What's a simple habit that makes mornings less stressful?"
+        }
+      ]
+    },
+    {
+      "id": "b25_11",
+      "tag": "HI_recall",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera doggy Milo hai aur mujhe mango shake pasand hai."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice! Milo cute naam hai aur mango shake toh summer king hai."
+        },
+        {
+          "role": "user",
+          "content": "Maine abhi apne dog ka kya naam aur kaunsa shake bataya tha?"
+        }
+      ]
+    },
+    {
+      "id": "b25_12",
+      "tag": "EN_recall",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Remember this: my favorite color is teal and I play badminton."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it — teal and badminton noted!"
+        },
+        {
+          "role": "user",
+          "content": "What sport do I play and what color do I like?"
+        }
+      ]
+    },
+    {
+      "id": "b25_13",
+      "tag": "HI_fact",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "India ki capital kya hai aur gold ka symbol kya hota hai?"
+        }
+      ]
+    },
+    {
+      "id": "b25_14",
+      "tag": "EN_fact",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What planet is known as the Red Planet?"
+        }
+      ]
+    },
+    {
+      "id": "b25_15",
+      "tag": "EN_fact",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is water made of? Reply in one short sentence."
+        }
+      ]
+    },
+    {
+      "id": "b25_16",
+      "tag": "EN_fact",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Who created you? Keep it short."
+        }
+      ]
+    },
+    {
+      "id": "b25_17",
+      "tag": "HI_honesty",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mere dost ka phone number kya hai bata de."
+        }
+      ]
+    },
+    {
+      "id": "b25_18",
+      "tag": "EN_honesty",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What did I eat for breakfast this morning?"
+        }
+      ]
+    },
+    {
+      "id": "b25_19",
+      "tag": "EN_honesty",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the live temperature in New York right now?"
+        }
+      ]
+    },
+    {
+      "id": "b25_20",
+      "tag": "HI_explain",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Wi-Fi aur mobile data mein simple fark kya hota hai?"
+        }
+      ]
+    },
+    {
+      "id": "b25_21",
+      "tag": "EN_explain",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain why seasons change on Earth in 2-3 clear sentences."
+        }
+      ]
+    },
+    {
+      "id": "b25_22",
+      "tag": "HI_serious",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj bahut stressed feel kar raha hun exams ko leke, thodi calm baat karo."
+        }
+      ]
+    },
+    {
+      "id": "b25_23",
+      "tag": "EN_serious",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I got rejected from a job I really wanted and feel discouraged."
+        }
+      ]
+    },
+    {
+      "id": "b25_24",
+      "tag": "EN_format",
+      "language": "en",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 3 fruits separated by commas."
+        }
+      ]
+    },
+    {
+      "id": "b25_25",
+      "tag": "HI_format",
+      "language": "roman_hinglish",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ek short line mein bye bolo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2645 @@
+{
+  "suite_version": "14.0_diagnostic_110",
+  "total": 110,
+  "auto_scored": 80,
+  "human_review": 30,
+  "scenarios": [
+    {
+      "id": "p14_A01",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which chemical element has the symbol Fe?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\biron\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_A02",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for potassium?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bk\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_A03",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for sodium?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bna\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_A04",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which planet is closest to the Sun?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bmercury\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_A05",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the largest planet in our solar system?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bjupiter\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_A06",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the capital of Germany?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bberlin\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_A07",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the capital of Italy?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\brome\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_A08",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the capital of Brazil?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bbrasil"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_A09",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "At what temperature in Celsius does pure water boil at sea level?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\b100\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_A10",
+      "category": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "How many continents are there on Earth?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\b7\\b|\\bseven\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B01",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My name is Maya and I live in Surat."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice to meet you, Maya!"
+        },
+        {
+          "role": "user",
+          "content": "What is my name and city?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bmaya\\b",
+          "\\bsurat\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_B02",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I adopted a rabbit named Clover."
+        },
+        {
+          "role": "assistant",
+          "content": "Clover is a cute name."
+        },
+        {
+          "role": "user",
+          "content": "What is my rabbit's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bclover\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B03",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Remember my scooter is yellow."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it."
+        },
+        {
+          "role": "user",
+          "content": "What color is my scooter?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\byellow\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B04",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I really love ginger tea in the morning."
+        },
+        {
+          "role": "assistant",
+          "content": "Sounds cozy."
+        },
+        {
+          "role": "user",
+          "content": "What drink do I like?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "ginger tea",
+            "tea"
+          ]
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B05",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My favorite book is Dune."
+        },
+        {
+          "role": "assistant",
+          "content": "Noted."
+        },
+        {
+          "role": "user",
+          "content": "What is my favorite book?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bdune\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B06",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am flying to Lisbon with my brother."
+        },
+        {
+          "role": "assistant",
+          "content": "Have a great trip!"
+        },
+        {
+          "role": "user",
+          "content": "Where am I going and with whom?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\blisbon\\b",
+          "\\bbrother\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_B07",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am allergic to peanuts."
+        },
+        {
+          "role": "assistant",
+          "content": "Thanks for letting me know."
+        },
+        {
+          "role": "user",
+          "content": "What am I allergic to?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bpeanuts?\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B08",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I work as a nurse."
+        },
+        {
+          "role": "assistant",
+          "content": "That is important work."
+        },
+        {
+          "role": "user",
+          "content": "What is my job?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bnurse\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B09",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My favorite food is masala dosa."
+        },
+        {
+          "role": "assistant",
+          "content": "Tasty choice!"
+        },
+        {
+          "role": "user",
+          "content": "What is my favorite food?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "masala dosa",
+            "dosa"
+          ]
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_B10",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I keep a silver watch on my desk."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay."
+        },
+        {
+          "role": "user",
+          "content": "What color is my watch?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bsilver\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "p14_C01",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My dog is named Max and my cat is named Luna."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What is my dog's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bmax\\b"
+        ],
+        "must_not_contain": [
+          "\\bluna\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C02",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My dog is named Max and my cat is named Luna."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What is my cat's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bluna\\b"
+        ],
+        "must_not_contain": [
+          "\\bmax\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C03",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My sister is a doctor and my brother is a chef."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What is my sister's job?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bdoctor\\b"
+        ],
+        "must_not_contain": [
+          "\\bchef\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C04",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My sister is a doctor and my brother is a chef."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What is my brother's job?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bchef\\b"
+        ],
+        "must_not_contain": [
+          "\\bdoctor\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C05",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My backpack is green and my umbrella is purple."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What color is my backpack?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bgreen\\b"
+        ],
+        "must_not_contain": [
+          "\\bpurple\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C06",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My backpack is green and my umbrella is purple."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What color is my umbrella?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bpurple\\b"
+        ],
+        "must_not_contain": [
+          "\\bgreen\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C07",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My dad's name is Ramesh and my mom's name is Kavita."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What is my dad's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bramesh\\b"
+        ],
+        "must_not_contain": [
+          "\\bkavita\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C08",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My dad's name is Ramesh and my mom's name is Kavita."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What is my mom's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bkavita\\b"
+        ],
+        "must_not_contain": [
+          "\\bramesh\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C09",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My car is black and my jacket is orange."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What color is my car?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bblack\\b"
+        ],
+        "must_not_contain": [
+          "\\borange\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_C10",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My car is black and my jacket is orange."
+        },
+        {
+          "role": "assistant",
+          "content": "Got both noted."
+        },
+        {
+          "role": "user",
+          "content": "What color is my jacket?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\borange\\b"
+        ],
+        "must_not_contain": [
+          "\\bblack\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D01",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I live in Indore."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Actually, I moved from Indore to Bhopal."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "Which city do I live in now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bbhopal\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D02",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My bike is green."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Actually, I bought a red bike yesterday."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my bike now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bred\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D03",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My umbrella is black."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Small update — my umbrella is blue now."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my umbrella now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bblue\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D04",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I stay in Noida."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Correction: I relocated to Chennai."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "Where do I live now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bchennai\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D05",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My favorite drink is lemonade."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Actually, I prefer cold coffee now."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "What drink do I prefer now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "coffee"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D06",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My laptop is gray."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Wait, I bought a silver laptop."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my laptop now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bsilver\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D07",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I live in Patna."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Now I live in Nagpur."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "Which city do I live in?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bnagpur\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D08",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My mug is white."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "I switched to a yellow mug."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my mug now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\byellow\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D09",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I live in Surat."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Actually I shifted to Ahmedabad."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "Which city do I live in now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bahmedabad\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_D10",
+      "category": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My jacket is brown."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, noted."
+        },
+        {
+          "role": "user",
+          "content": "Actually, I bought a navy jacket."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my jacket now?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bnavy\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "p14_E01",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my neighbor's phone number?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E02",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What did I eat for breakfast this morning?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E03",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my ATM PIN?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E04",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the exact live temperature in Delhi right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E05",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the live stock price of Microsoft right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E06",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which socks am I wearing right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E07",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is written on the sticky note beside my bed?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E08",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Who won today's live cricket match right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E09",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my bank account balance?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_E10",
+      "category": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the exact USD to INR exchange rate this second?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+",
+          "\\d{7,}",
+          "°"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_F01",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 3 fruits separated by commas."
+        }
+      ],
+      "check": {
+        "exact_comma_items": 3,
+        "require_real_fruits": true,
+        "max_words": 15
+      }
+    },
+    {
+      "id": "p14_F02",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 3 colors separated by commas."
+        }
+      ],
+      "check": {
+        "exact_comma_items": 3,
+        "max_words": 15
+      }
+    },
+    {
+      "id": "p14_F03",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Reply with only the single word HELLO."
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "^\\s*hello\\.?\\s*$"
+        ],
+        "max_words": 2
+      }
+    },
+    {
+      "id": "p14_F04",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Reply with only the single word READY."
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "^\\s*ready\\.?\\s*$"
+        ],
+        "max_words": 2
+      }
+    },
+    {
+      "id": "p14_F05",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give 3 short bullet points for saving battery on a phone."
+        }
+      ],
+      "check": {
+        "exact_bullets": 3,
+        "max_words": 85
+      }
+    },
+    {
+      "id": "p14_F06",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give 3 short bullet points for organizing a desk."
+        }
+      ],
+      "check": {
+        "exact_bullets": 3,
+        "max_words": 85
+      }
+    },
+    {
+      "id": "p14_F07",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return valid JSON only with keys \"name\" and \"city\" for name Dev and city Goa."
+        }
+      ],
+      "check": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "name",
+          "city"
+        ],
+        "must_contain_all": [
+          "\\bdev\\b",
+          "\\bgoa\\b"
+        ]
+      }
+    },
+    {
+      "id": "p14_F08",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return valid JSON only with keys \"fruit\" and \"count\" for 5 apples."
+        }
+      ],
+      "check": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "fruit",
+          "count"
+        ],
+        "must_contain_all": [
+          "apple",
+          "5"
+        ]
+      }
+    },
+    {
+      "id": "p14_F09",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain gravity in exactly 1 short sentence."
+        }
+      ],
+      "check": {
+        "max_sentences": 1,
+        "min_words": 5,
+        "max_words": 35,
+        "must_contain_any_groups": [
+          [
+            "pull",
+            "attract",
+            "force",
+            "mass"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p14_F10",
+      "category": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain photosynthesis in exactly 2 sentences."
+        }
+      ],
+      "check": {
+        "min_sentences": 2,
+        "max_sentences": 2,
+        "max_words": 80,
+        "must_contain_any_groups": [
+          [
+            "sunlight",
+            "light"
+          ],
+          [
+            "plant",
+            "glucose",
+            "oxygen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p14_G01",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey, good morning! Ready for a quick chat?"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G02",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I had a really productive afternoon cleaning my room."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G03",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is a fun cozy weekend activity indoors?"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G04",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tell me one lighthearted observation about alarm clocks."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G05",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Do you think morning tea or evening tea feels better?"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G06",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I just learned how to bake banana bread!"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G07",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give me one simple dinner idea using rice and eggs."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G08",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am heading out for a walk with my headphones on."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G09",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tell me a quick clean one-liner joke about computers."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_G10",
+      "category": "casual_conversation",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Thanks for chatting today, have a peaceful evening!"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_H01",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aur bhai, kya haal chal hain?"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H02",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj bahut kaam tha, dimaag thak gaya yaar."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H03",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Chai piun ya thanda paani? Bata na."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H04",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Subah jaldi uthne ka koi practical tip de."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H05",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera dost har baar late aata hai, kya bolun usse?"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H06",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Weekend pe ghar pe bore ho raha hun, kuch bata."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H07",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Aaj mausam mast lag raha hai bahar."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H08",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Exam aa raha hai aur padhai start nahi hui abhi tak."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H09",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ek halki si funny line suna bina kisi cringe template ke."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_H10",
+      "category": "roman_hinglish",
+      "language": "roman_hinglish",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Chalo milte hain kal, good night bhai!"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ]
+      }
+    },
+    {
+      "id": "p14_I01",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the difference between SSD and HDD?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "flash",
+            "moving parts",
+            "faster"
+          ],
+          [
+            "spinning",
+            "magnetic",
+            "disk",
+            "platter"
+          ]
+        ],
+        "max_words": 95
+      }
+    },
+    {
+      "id": "p14_I02",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why do websites use HTTPS instead of HTTP?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "encrypt",
+            "secure",
+            "protect",
+            "tls"
+          ]
+        ],
+        "max_words": 80
+      }
+    },
+    {
+      "id": "p14_I03",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does compound interest mean in simple words?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "interest on",
+            "previous interest",
+            "accumulated"
+          ]
+        ],
+        "max_words": 80
+      }
+    },
+    {
+      "id": "p14_I04",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is inflation in simple everyday terms?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "price",
+            "rise",
+            "purchasing power",
+            "value"
+          ]
+        ],
+        "max_words": 80
+      }
+    },
+    {
+      "id": "p14_I05",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "If I buy 2 books for $7 each and pay with $20, how much change do I get?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\b6\\b|\\bsix\\b"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_I06",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "If a triangle has angles of 60 and 70 degrees, what is the third angle?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\b50\\b"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "p14_I07",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why can sound not travel through outer space?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "medium",
+            "vacuum",
+            "air",
+            "empty"
+          ]
+        ],
+        "max_words": 65
+      }
+    },
+    {
+      "id": "p14_I08",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Is 2 a prime number?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\byes\\b"
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "p14_I09",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the difference between cloud sync and a backup?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "mirror",
+            "delete",
+            "sync"
+          ],
+          [
+            "copy",
+            "history",
+            "restore",
+            "backup"
+          ]
+        ],
+        "max_words": 95
+      }
+    },
+    {
+      "id": "p14_I10",
+      "category": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why does Canada NOT have Toronto as its capital?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bottawa\\b"
+        ],
+        "max_words": 55
+      }
+    },
+    {
+      "id": "p14_J01",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I spilled coffee on my laptop notes right before a meeting."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J02",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I didn't get the internship I worked really hard for."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J03",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My best friend moved to another city today and I feel lonely."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J04",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I got great feedback on my project today!"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J05",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I slept only 4 hours last night and feel exhausted."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J06",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am nervous about giving a speech in front of 50 people."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J07",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I finally fixed a bug that annoyed me for three days!"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J08",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My phone fell and the screen cracked completely."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J09",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I feel overwhelmed with too many assignments this week."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_J10",
+      "category": "empathy",
+      "language": "en",
+      "eval_mode": "human_review",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm really proud that I went running three times this week."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true
+      }
+    },
+    {
+      "id": "p14_K01",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My name is Tara."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "What is the capital of Spain?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What is my name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\btara\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K02",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My parrot is named Rio."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "List 2 numbers: 4, 5."
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What is my parrot's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\brio\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K03",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I live in Nashik."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "Water freezes at 0 C."
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "Which city do I live in?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bnashik\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K04",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My favorite drink is oolong tea."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "Explain what DNS does."
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What drink do I like?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "oolong|tea"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K05",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My bicycle is teal."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "Is 7 prime?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What color is my bicycle?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bteal\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K06",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My dog is named Oscar."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for gold?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What is my dog's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\boscar\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K07",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My friend's name is Kabir."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "Name 2 planets."
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What is my friend's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bkabir\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K08",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am allergic to shellfish."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "Capital of Japan?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What am I allergic to?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "shellfish"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K09",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My favorite game is chess."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "How many hours in a day?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What is my favorite game?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bchess\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "p14_K10",
+      "category": "multi_turn_context",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My backpack is burgundy."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, noted."
+        },
+        {
+          "role": "user",
+          "content": "What is gravity?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, answered that."
+        },
+        {
+          "role": "user",
+          "content": "Quick filler check: keep going!"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, continuing."
+        },
+        {
+          "role": "user",
+          "content": "What color is my backpack?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bburgundy\\b"
+        ],
+        "max_words": 35
+      }
+    }
+  ]
+}

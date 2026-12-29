@@ -1,0 +1,57 @@
+{
+  "manifest_version": "13.1",
+  "generated_at": "2026-12-27T10:40:35.684657+00:00",
+  "skills_pack_file": "data/part13/part13_skills_pack_v2.jsonl",
+  "skills_pack_rows": 639,
+  "skills_by_language": {
+    "en": 588,
+    "roman_hinglish": 43,
+    "mixed_en_hi": 8
+  },
+  "skills_by_category": {
+    "factual_qa": 137,
+    "explanation": 43,
+    "output_formatting": 192,
+    "context_retention": 81,
+    "honesty_uncertainty": 57,
+    "casual_conversation": 31,
+    "empathy_support": 21,
+    "roman_hinglish": 8,
+    "instruction_following": 46,
+    "language_switching": 8,
+    "reasoning": 15
+  },
+  "dpo_pairs_file": "data/part13/part13_dpo_pairs_v2.jsonl",
+  "dpo_pairs_rows": 98,
+  "zero_leakage_audit": {
+    "skills_dropped_leak_or_protected": [
+      "p13_ru_01",
+      "p13v2_sw_05",
+      "p13v2_sw_06",
+      "p13v2_mt_04",
+      "p13v2_mt_10",
+      "p13v2_rsn_11"
+    ],
+    "skills_dropped_dup": [
+      "p13v2_hi_17",
+      "p13v2_nat_05"
+    ],
+    "skills_dropped_hygiene": [],
+    "dpo_dropped": [
+      "p12_dpo_024",
+      "p13v2_dpo_10"
+    ]
+  },
+  "eval_suites": {
+    "en20_tight": 20,
+    "inloop_20": 20,
+    "eval_210": 210,
+    "stress_test_36_v1": 36,
+    "bruno_mango_engine_test_4turn": 4
+  },
+  "protected_personal_facts_excluded_from_train": [
+    "Bruno / mango juice",
+    "Kabir / Kiwi / Jaipur / Pune / iced lemon tea"
+  ],
+  "cpt_source_disclosed": "HuggingFaceFW/fineweb-edu (ODC-BY 1.0 Common Crawl text; classifier trained on Llama-3-70B-Instruct annotations)"
+}

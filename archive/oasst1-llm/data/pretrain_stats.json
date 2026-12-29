@@ -1,0 +1,10 @@
+{
+  "source": "c:\\Users\\Mouktik\\Desktop\\LLM\\data 1\\external\\english_corpus\\fineweb_edu_10bt\\sample\\10BT",
+  "num_shards_available": 14,
+  "min_score": 4,
+  "scanned_rows": 152546,
+  "train_docs": 16862,
+  "val_docs": 689,
+  "train_mb": 50.0,
+  "val_mb": 2.0
+}

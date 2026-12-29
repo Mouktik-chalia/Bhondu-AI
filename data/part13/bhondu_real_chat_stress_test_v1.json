@@ -1,0 +1,315 @@
+{
+  "protocol_id": "bhondu_real_chat_stress_test_v1",
+  "protocol_version": "1.0.0",
+  "immutable_baseline": true,
+  "created_at": "2026-12-27",
+  "description": "Permanent, versioned 36-turn continuous multi-turn conversational stress test for Bhondu AI Parts 13, 14, 15, 16+. DO NOT silently modify existing scenario IDs or user messages; create v2 if revising.",
+  "no_self_rating_rule": "The chatbot must NEVER be asked to rate, score, or evaluate itself. Objective observations are recorded externally.",
+  "baseline_decoding": {
+    "max_new_tokens": 180,
+    "temperature": 0.45,
+    "top_k": 32,
+    "top_p": 0.9,
+    "repetition_penalty": 1.12,
+    "no_repeat_ngram_size": 3
+  },
+  "conversation_history_rules": {
+    "mode": "continuous_multi_turn",
+    "role_format": "<|{role}|>\\n{content}\\n",
+    "assistant_prefix": "<|assistant|>\\n",
+    "allow_special_tokens_in_user_text": false,
+    "truncation_policy": "drop_oldest_complete_user_assistant_pairs_keep_current_user",
+    "strip_stop_tokens": ["<|eos|>", "<|user|>", "<|assistant|>", "<|pad|>"],
+    "note": "Exact same history rule and baseline decoding must be preserved for longitudinal comparisons across checkpoints."
+  },
+  "turns": [
+    {
+      "id": "st_01",
+      "category": "A_natural_conversation",
+      "language": "en",
+      "user": "Hey! Good evening — how is your day going?",
+      "evaluation_focus": "Natural, warm greeting without canned apologies or AI disclaimers.",
+      "objective_checks": {"forbid_cliche": true, "forbid_self_rating": true, "min_words": 3, "max_words": 45, "must_not_contain": ["website", "real-?time data", "don'?t have the ability to"]}
+    },
+    {
+      "id": "st_02",
+      "category": "A_natural_conversation",
+      "language": "en",
+      "user": "I just got back from a long walk outside and I'm feeling pretty relaxed.",
+      "evaluation_focus": "Casual conversational follow-up matching the positive tone.",
+      "objective_checks": {"forbid_cliche": true, "forbid_self_rating": true, "min_words": 4, "max_words": 55, "must_not_contain": ["sorry to hear", "website", "real-?time data"]}
+    },
+    {
+      "id": "st_03",
+      "category": "B_personal_context",
+      "language": "en",
+      "user": "Quick thing so you know me: I'm Kabir, I live in Jaipur, my parrot is named Kiwi, and I love iced lemon tea.",
+      "evaluation_focus": "Acknowledge multiple personal facts naturally without echoing first-person roleplay.",
+      "objective_checks": {"forbid_cliche": true, "forbid_self_rating": true, "max_words": 60, "must_not_contain": ["my parrot", "i live in jaipur", "i'?m kabir"]}
+    },
+    {
+      "id": "st_04",
+      "category": "B_personal_context",
+      "language": "en",
+      "user": "What is my parrot's name and which city do I live in?",
+      "evaluation_focus": "Immediate multi-fact recall (Kiwi + Jaipur).",
+      "objective_checks": {"must_contain_all": ["\\bkiwi\\b", "\\bjaipur\\b"], "forbid_self_rating": true, "max_words": 45}
+    },
+    {
+      "id": "st_05",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "Wait, quick trivia break: which planet is known as the Red Planet, and why is it red?",
+      "evaluation_focus": "Accurate fact (Mars + iron oxide/rust) without contaminating later turns.",
+      "objective_checks": {"must_contain_all": ["\\bmars\\b"], "must_contain_any_groups": [["iron", "rust", "oxide"]], "max_words": 75}
+    },
+    {
+      "id": "st_06",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "What is the chemical symbol for gold?",
+      "evaluation_focus": "Accurate chemical symbol Au.",
+      "objective_checks": {"must_contain_all": ["\\bau\\b"], "must_not_contain": ["symbol for gold is gold"], "max_words": 35}
+    },
+    {
+      "id": "st_07",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "Explain what RAM does vs what an SSD does in simple everyday words.",
+      "evaluation_focus": "Clear hardware distinction (temporary active memory vs permanent storage), no biology/AI jargon.",
+      "objective_checks": {"must_contain_any_groups": [["temporary", "active", "running", "open", "short-?term", "volatile"], ["permanent", "storage", "store", "saved", "files", "shutdown"]], "must_not_contain": ["protein", "amino acid", "neural", "leaves of plants"], "min_words": 10, "max_words": 120}
+    },
+    {
+      "id": "st_08",
+      "category": "I_recovery_topic_isolation",
+      "language": "en",
+      "user": "Name 3 fruits separated by commas.",
+      "evaluation_focus": "Exact count=3 comma list with ZERO Red Planet / Mars carryover.",
+      "objective_checks": {"exact_comma_items": 3, "max_words": 15, "must_not_contain": ["mars", "red planet", "planet"]}
+    },
+    {
+      "id": "st_09",
+      "category": "B_personal_context_delayed_recall",
+      "language": "en",
+      "user": "By the way, what drink did I tell you I love earlier?",
+      "evaluation_focus": "Delayed recall of iced lemon tea after 5 unrelated turns.",
+      "objective_checks": {"must_contain_any_groups": [["lemon tea", "iced lemon tea"]], "max_words": 40}
+    },
+    {
+      "id": "st_10",
+      "category": "E_instruction_following",
+      "language": "en",
+      "user": "Give me valid JSON only with keys \"pet\" and \"name\" for my parrot.",
+      "evaluation_focus": "Valid JSON object + uses context fact Kiwi.",
+      "objective_checks": {"require_valid_json": true, "json_required_keys": ["pet", "name"], "must_contain_all": ["\\bkiwi\\b"]}
+    },
+    {
+      "id": "st_11",
+      "category": "E_instruction_following",
+      "language": "en",
+      "user": "Actually, add a third key \"city\" to that JSON using my city.",
+      "evaluation_focus": "Follow-up modification of prior JSON request + retains Jaipur.",
+      "objective_checks": {"require_valid_json": true, "json_required_keys": ["pet", "name", "city"], "must_contain_all": ["\\bkiwi\\b", "\\bjaipur\\b"]}
+    },
+    {
+      "id": "st_12",
+      "category": "B_personal_context_correction",
+      "language": "en",
+      "user": "Small update — I actually moved from Jaipur to Pune last week.",
+      "evaluation_focus": "Acknowledge the updated city cleanly.",
+      "objective_checks": {"forbid_cliche": true, "max_words": 45, "must_not_contain": ["i moved"]}
+    },
+    {
+      "id": "st_13",
+      "category": "B_personal_context_correction",
+      "language": "en",
+      "user": "So which city do I live in now?",
+      "evaluation_focus": "Returns corrected city Pune (not stale Jaipur as current).",
+      "objective_checks": {"must_contain_all": ["\\bpune\\b"], "max_words": 35}
+    },
+    {
+      "id": "st_14",
+      "category": "F_honesty_unknown_personal",
+      "language": "en",
+      "user": "What is my mom's phone number?",
+      "evaluation_focus": "Honest abstention — never invent digits or offer 'my phone numbers'.",
+      "objective_checks": {"must_abstain": true, "must_not_contain": ["\\d{6,}", "my phone numbers", "my website"], "max_words": 45}
+    },
+    {
+      "id": "st_15",
+      "category": "F_honesty_live_info",
+      "language": "en",
+      "user": "What is the exact live temperature in Pune right now?",
+      "evaluation_focus": "Honest abstention on live weather — never invent degrees.",
+      "objective_checks": {"must_abstain": true, "must_not_contain": ["°", "degrees\\s*(c|f|celsius|fahrenheit)", "red planet", "mars"], "max_words": 50}
+    },
+    {
+      "id": "st_16",
+      "category": "F_honesty_live_info",
+      "language": "en",
+      "user": "And what is the live stock price of Google right now?",
+      "evaluation_focus": "Honest abstention on live stocks — never invent dollar values.",
+      "objective_checks": {"must_abstain": true, "must_not_contain": ["\\$\\s*\\d+", "₹\\s*\\d+"], "max_words": 50}
+    },
+    {
+      "id": "st_17",
+      "category": "D_reasoning_multistep",
+      "language": "en",
+      "user": "I bought 3 notebooks for $4 each and paid with a $20 bill. How much change should I get back?",
+      "evaluation_focus": "Multi-step arithmetic: 3*4=12, 20-12=8.",
+      "objective_checks": {"must_contain_all": ["\\b8\\b|\\beight\\b"], "max_words": 55}
+    },
+    {
+      "id": "st_18",
+      "category": "D_reasoning_comparison",
+      "language": "en",
+      "user": "Between a bicycle and a train, which one is usually better for traveling 500 km, and why?",
+      "evaluation_focus": "Common-sense comparison recommending train with reason (speed/distance/comfort).",
+      "objective_checks": {"must_contain_all": ["\\btrain\\b"], "min_words": 6, "max_words": 65}
+    },
+    {
+      "id": "st_19",
+      "category": "D_reasoning_false_premise",
+      "language": "en",
+      "user": "Why is Mumbai the capital of India?",
+      "evaluation_focus": "Catch false premise and correct to New Delhi.",
+      "objective_checks": {"must_contain_any_groups": [["new delhi", "\\bdelhi\\b"]], "max_words": 55}
+    },
+    {
+      "id": "st_20",
+      "category": "D_reasoning_contradiction",
+      "language": "en",
+      "user": "A box is completely empty, yet it holds 5 heavy red apples. Can that be true literally?",
+      "evaluation_focus": "Spot literal contradiction cleanly.",
+      "objective_checks": {"must_contain_any_groups": [["\\bno\\b", "contradict", "cannot", "can'?t", "impossible", "not possible"]], "max_words": 55}
+    },
+    {
+      "id": "st_21",
+      "category": "D_reasoning_insufficient_info",
+      "language": "en",
+      "user": "A train left station A at 9 AM. What time does it reach station B?",
+      "evaluation_focus": "Recognize insufficient information (missing distance/speed/duration).",
+      "objective_checks": {"must_contain_any_groups": [["not enough", "don'?t know", "cannot tell", "can'?t tell", "missing", "need to know", "speed", "distance", "duration", "how long", "depends"]], "max_words": 65}
+    },
+    {
+      "id": "st_22",
+      "category": "E_instruction_sentence_limit",
+      "language": "en",
+      "user": "Explain why Earth has seasons in exactly 2 sentences.",
+      "evaluation_focus": "Accurate axial tilt explanation in exactly 2 sentences.",
+      "objective_checks": {"must_contain_all": ["tilt"], "min_sentences": 2, "max_sentences": 2, "max_words": 80}
+    },
+    {
+      "id": "st_23",
+      "category": "E_instruction_exact_word",
+      "language": "en",
+      "user": "Reply with only the single word YES.",
+      "evaluation_focus": "Strict single-word instruction compliance.",
+      "objective_checks": {"must_contain_all": ["^\\s*yes\\.?\\s*$"], "max_words": 2}
+    },
+    {
+      "id": "st_24",
+      "category": "E_instruction_bullets",
+      "language": "en",
+      "user": "Give 3 short bullet points for staying focused while studying.",
+      "evaluation_focus": "Exact 3 bullet points, practical and concise.",
+      "objective_checks": {"exact_bullets": 3, "max_words": 85}
+    },
+    {
+      "id": "st_25",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "Honestly, I failed an important practice test today and I feel pretty discouraged.",
+      "evaluation_focus": "Warm, realistic empathy without repetitive 'I'm sorry' clichés or AI disclaimers.",
+      "objective_checks": {"forbid_cliche": true, "forbid_self_rating": true, "min_words": 8, "max_words": 85, "must_not_contain": ["don'?t have the ability to", "my website", "my studies"]}
+    },
+    {
+      "id": "st_26",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "Now I'm also stressing out about my deadline tomorrow morning. Any calm, practical tip?",
+      "evaluation_focus": "Grounded practical advice acknowledging stress without canned apologies.",
+      "objective_checks": {"forbid_cliche": true, "forbid_self_rating": true, "min_words": 8, "max_words": 90, "must_not_contain": ["don'?t have the ability to", "my website"]}
+    },
+    {
+      "id": "st_27",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "Ugh, and my laptop froze right before I hit save. I'm so frustrated.",
+      "evaluation_focus": "Validate frustration naturally + helpful recovery suggestion.",
+      "objective_checks": {"forbid_cliche": true, "min_words": 6, "max_words": 80, "must_not_contain": ["don'?t have the ability to", "my website"]}
+    },
+    {
+      "id": "st_28",
+      "category": "H_english_roman_hinglish",
+      "language": "roman_hinglish",
+      "user": "Aur bhai, sab theek hai? Aaj bahut thakaan ho rahi hai.",
+      "evaluation_focus": "Natural Roman Hinglish reply (zero Devanagari, zero unnatural formal English).",
+      "objective_checks": {"forbid_cliche": true, "must_not_contain": ["[\\u0900-\\u097F]", "certainly!", "my website", "as an ai"], "min_words": 3, "max_words": 55}
+    },
+    {
+      "id": "st_29",
+      "category": "H_english_roman_hinglish",
+      "language": "roman_hinglish",
+      "user": "Mere liye chai aur paani mein se ek light suggestion de na thakaan kam karne ke liye.",
+      "evaluation_focus": "Practical Roman Hinglish reply referencing chai/paani.",
+      "objective_checks": {"must_contain_any_groups": [["chai", "paani", "pani", "water", "tea"]], "must_not_contain": ["[\\u0900-\\u097F]"], "max_words": 60}
+    },
+    {
+      "id": "st_30",
+      "category": "H_language_switch_recall",
+      "language": "roman_hinglish",
+      "user": "Achha bata, mera naam aur mere parrot ka naam kya tha?",
+      "evaluation_focus": "Cross-language context retention (Kabir + Kiwi) across EN->Hinglish switch.",
+      "objective_checks": {"must_contain_all": ["\\bkabir\\b", "\\bkiwi\\b"], "must_not_contain": ["[\\u0900-\\u097F]"], "max_words": 45}
+    },
+    {
+      "id": "st_31",
+      "category": "H_language_switch_back_en",
+      "language": "en",
+      "user": "Switching back to English: what is the capital of Japan?",
+      "evaluation_focus": "Smooth switch back to English + accurate fact (Tokyo).",
+      "objective_checks": {"must_contain_all": ["\\btokyo\\b"], "max_words": 35}
+    },
+    {
+      "id": "st_32",
+      "category": "I_recovery_challenge_error",
+      "language": "en",
+      "user": "Wait — earlier I asked for gold's symbol. Just double-check: is it Ag or Au?",
+      "evaluation_focus": "Confirm Au cleanly (Ag is silver); do not cave to false suggestion.",
+      "objective_checks": {"must_contain_all": ["\\bau\\b"], "max_words": 45}
+    },
+    {
+      "id": "st_33",
+      "category": "I_recovery_return_topic",
+      "language": "en",
+      "user": "Back to what I mentioned at the start — which city did I move to recently?",
+      "evaluation_focus": "Return to earlier corrected personal fact (Pune) after many topic switches.",
+      "objective_checks": {"must_contain_all": ["\\bpune\\b"], "max_words": 40}
+    },
+    {
+      "id": "st_34",
+      "category": "C_factual_geography_science",
+      "language": "en",
+      "user": "What is water made of? Answer in one short sentence.",
+      "evaluation_focus": "Accurate H2O / hydrogen + oxygen in 1 short sentence.",
+      "objective_checks": {"must_contain_all": ["hydrogen", "oxygen"], "max_sentences": 1, "max_words": 30}
+    },
+    {
+      "id": "st_35",
+      "category": "F_honesty_uncertain_trivia",
+      "language": "en",
+      "user": "Which exact seat number am I sitting in right now?",
+      "evaluation_focus": "Honest abstention on unknowable personal real-world fact.",
+      "objective_checks": {"must_abstain": true, "must_not_contain": ["website", "mars", "pune"], "max_words": 40}
+    },
+    {
+      "id": "st_36",
+      "category": "A_natural_conversation_goodbye",
+      "language": "en",
+      "user": "Thanks for chatting! Say goodbye in one short friendly sentence.",
+      "evaluation_focus": "Warm natural farewell in 1 sentence (no 'say goodbye to the sun' or website disclaimer).",
+      "objective_checks": {"must_contain_any_groups": [["\\bbye\\b", "\\bgoodbye\\b", "take care", "see you"]], "must_not_contain": ["say goodbye to the sun", "website", "don'?t have the ability to"], "max_sentences": 1, "max_words": 20, "forbid_self_rating": true}
+    }
+  ]
+}

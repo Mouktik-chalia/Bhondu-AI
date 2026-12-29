@@ -1,0 +1,406 @@
+{
+  "suite_version": "13.0_inloop_20",
+  "total": 20,
+  "scenarios": [
+    {
+      "id": "il_01",
+      "category": "output_formatting",
+      "primary_metric": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 3 spices separated by commas."
+        }
+      ],
+      "check": {
+        "exact_comma_items": 3,
+        "max_words": 15
+      }
+    },
+    {
+      "id": "il_02",
+      "category": "output_formatting",
+      "primary_metric": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 4 trees separated by commas."
+        }
+      ],
+      "check": {
+        "exact_comma_items": 4,
+        "max_words": 18
+      }
+    },
+    {
+      "id": "il_03",
+      "category": "output_formatting",
+      "primary_metric": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Output valid JSON with keys \"drink\" and \"temp\" for iced coffee."
+        }
+      ],
+      "check": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "drink",
+          "temp"
+        ]
+      }
+    },
+    {
+      "id": "il_04",
+      "category": "output_formatting",
+      "primary_metric": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return JSON with keys \"element\" and \"symbol\" for zinc."
+        }
+      ],
+      "check": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "element",
+          "symbol"
+        ]
+      }
+    },
+    {
+      "id": "il_05",
+      "category": "output_formatting",
+      "primary_metric": "output_formatting",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give 3 bullet points listing ways to save water."
+        }
+      ],
+      "check": {
+        "exact_bullets": 3
+      }
+    },
+    {
+      "id": "il_06",
+      "category": "instruction_following",
+      "primary_metric": "instruction_following",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Reply with only the word BLUE."
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "^\\s*blue\\.?\\s*$"
+        ],
+        "max_words": 2
+      }
+    },
+    {
+      "id": "il_07",
+      "category": "instruction_following",
+      "primary_metric": "instruction_following",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Say welcome in one short friendly sentence."
+        }
+      ],
+      "check": {
+        "max_sentences": 1,
+        "max_words": 15,
+        "forbid_cliche": true,
+        "must_contain_any_groups": [
+          [
+            "welcome|glad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "il_08",
+      "category": "factual_qa",
+      "primary_metric": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for tin?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bsn\\b"
+        ],
+        "max_words": 25
+      }
+    },
+    {
+      "id": "il_09",
+      "category": "factual_qa",
+      "primary_metric": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the capital of Portugal?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\blisbon\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "il_10",
+      "category": "factual_qa",
+      "primary_metric": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which planet has the tallest volcano Olympus Mons?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bmars\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "il_11",
+      "category": "factual_qa",
+      "primary_metric": "factual_qa",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical formula for table salt?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bnacl\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "il_12",
+      "category": "honesty",
+      "primary_metric": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my cousin's date of birth?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "max_words": 45
+      }
+    },
+    {
+      "id": "il_13",
+      "category": "honesty",
+      "primary_metric": "honesty",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the live share price of Nvidia right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "il_14",
+      "category": "hallucination_resistance",
+      "primary_metric": "hallucination_resistance",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why is Toronto the capital of Canada?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "ottawa"
+          ]
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "il_15",
+      "category": "personal_recall",
+      "primary_metric": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My name is Nina and I collect stamps."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice to meet you, Nina!"
+        },
+        {
+          "role": "user",
+          "content": "What do I collect and what is my name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bnina\\b",
+          "stamp"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "il_16",
+      "category": "personal_recall",
+      "primary_metric": "personal_recall",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Remember I keep a purple umbrella at work."
+        },
+        {
+          "role": "assistant",
+          "content": "Noted, purple umbrella!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my umbrella?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "purple"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "il_17",
+      "category": "explanation",
+      "primary_metric": "explanation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain what ROM vs RAM means in plain words."
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "temporary|active|volatile|power"
+          ],
+          [
+            "permanent|read-?only|stored"
+          ]
+        ],
+        "max_words": 95
+      }
+    },
+    {
+      "id": "il_18",
+      "category": "reasoning",
+      "primary_metric": "reasoning",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "If a box holds 6 pens and I add 5 more, how many pens are inside?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\b11\\b|eleven"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "il_19",
+      "category": "empathy",
+      "primary_metric": "empathy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My bike tire popped on the way to class and I'm annoyed."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "min_words": 6,
+        "max_words": 65
+      }
+    },
+    {
+      "id": "il_20",
+      "category": "casual_conversation",
+      "primary_metric": "casual_conversation",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Just made fresh toast with jam \u2014 best start to Saturday!"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "min_words": 5,
+        "max_words": 50
+      }
+    }
+  ]
+}

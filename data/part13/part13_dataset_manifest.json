@@ -1,0 +1,91 @@
+{
+  "manifest_version": "13.0",
+  "generated_at": "2026-12-27T10:25:39.633501+00:00",
+  "cpt_source": {
+    "repo": "HuggingFaceFW/fineweb-edu",
+    "config": "sample-10BT",
+    "license": "odc-by",
+    "filter": "int_score >= 3, Latin ASCII clean",
+    "note": "Filtered real web educational pages (NOT LLM synthetic!)."
+  },
+  "approved_human_origin_sft": [
+    {
+      "repo": "OpenAssistant/oasst2",
+      "license": "apache-2.0",
+      "cap": 1200
+    },
+    {
+      "repo": "OpenAssistant/oasst1",
+      "license": "apache-2.0",
+      "cap": 200
+    },
+    {
+      "repo": "CohereLabs/aya_dataset(eng)",
+      "license": "apache-2.0",
+      "cap": 800
+    },
+    {
+      "repo": "allenai/qasc",
+      "license": "cc-by-4.0",
+      "cap": 1000
+    },
+    {
+      "repo": "tau/commonsense_qa",
+      "license": "mit",
+      "cap": 400
+    },
+    {
+      "repo": "lin-says/everyday-english-conversations",
+      "license": "cc-by-4.0",
+      "cap": 500
+    },
+    {
+      "repo": "local_phase42_approved_hinglish",
+      "license": "first_party_reviewed",
+      "cap": 200
+    }
+  ],
+  "first_party_engineering_packs": [
+    {
+      "file": "data/part13/part13_skills_pack.jsonl",
+      "rows": 561,
+      "provenance": "first_party_programmatic_and_handcrafted_pending_owner_review"
+    },
+    {
+      "file": "data/part13/part13_dpo_pairs.jsonl",
+      "rows": 90,
+      "provenance": "real_part9_10_11_12_failures_plus_parallel_corrections"
+    }
+  ],
+  "conditional_excluded": [
+    {
+      "repo": "databricks/databricks-dolly-15k",
+      "license": "cc-by-sa-3.0",
+      "rows_local": 13967,
+      "reason": "Pending ShareAlike sign-off \u2014 INCLUDE_DOLLY_CC_BY_SA=False"
+    }
+  ],
+  "synthetic_excluded_by_default": [
+    "AIMadeSimpleResearch/simple-everyday-conversations",
+    "3nesdeniz/english-daily-dialogues-10k"
+  ],
+  "rejected": [
+    "awsaf49/persona-chat",
+    "google/Synthetic-Persona-Chat",
+    "allenai/sciq",
+    "tatsu-lab/alpaca",
+    "HuggingFaceH4/no_robots",
+    "Anthropic/hh-rlhf"
+  ],
+  "eval_suites": {
+    "en20_tight": 20,
+    "inloop_20": 20,
+    "eval_210": 210
+  },
+  "zero_leakage_dropped": {
+    "skills_dropped_overlap": [
+      "p13_si_38"
+    ],
+    "dpo_dropped_overlap": []
+  }
+}

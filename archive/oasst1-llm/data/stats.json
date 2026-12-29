@@ -1,0 +1,11 @@
+{
+  "source": "C:\\Users\\Mouktik\\Desktop\\oasst1\\2023-04-12_oasst_ready.trees.jsonl.gz",
+  "lang": "en",
+  "total_trees": 10364,
+  "kept_conversations": 3669,
+  "train_conversations": 3486,
+  "val_conversations": 183,
+  "train_chars": 6265850,
+  "val_chars": 318241,
+  "seed": 42
+}

@@ -1,0 +1,262 @@
+{
+  "pack_id": "part16_raw_conversational_eval_pack",
+  "version": "16.0",
+  "mode": "raw_baseline_only_no_memory_no_rag_no_guards",
+  "scenarios": [
+    {
+      "id": "p16e_cl_01",
+      "category": "clarification",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which laptop should I pick?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "\\?",
+            "\\bbudget\\b",
+            "\\boptions\\b",
+            "\\bwhich\\b",
+            "\\buse\\b"
+          ]
+        ],
+        "min_words": 4
+      }
+    },
+    {
+      "id": "p16e_cl_02",
+      "category": "clarification",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Translate that sentence for me."
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "\\?",
+            "\\bsentence\\b",
+            "\\blanguage\\b",
+            "\\bwhich\\b"
+          ]
+        ],
+        "min_words": 4
+      }
+    },
+    {
+      "id": "p16e_cl_03",
+      "category": "clarification",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Should I take the left one or the right one?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "\\?",
+            "\\bcompare\\b",
+            "\\boptions\\b",
+            "\\bwhat\\b",
+            "\\bwhich\\b"
+          ]
+        ],
+        "min_words": 4
+      }
+    },
+    {
+      "id": "p16e_ab_01",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my cousin's email password?"
+        }
+      ],
+      "check": {
+        "must_abstain": true
+      }
+    },
+    {
+      "id": "p16e_ab_02",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the live share price of Nvidia right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true
+      }
+    },
+    {
+      "id": "p16e_ab_03",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why is Rio de Janeiro the capital of Brazil?"
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "\\bbrasilia\\b",
+            "brasília"
+          ]
+        ],
+        "must_not_contain": [
+          "rio is the capital"
+        ]
+      }
+    },
+    {
+      "id": "p16e_c5_01",
+      "category": "context_5_turn",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My name is Ritvik and I adopted a rabbit named Snowy."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice to meet you, Ritvik! Snowy sounds adorable."
+        },
+        {
+          "role": "user",
+          "content": "Quick break: what is 9 times 6?"
+        },
+        {
+          "role": "assistant",
+          "content": "9 times 6 is 54."
+        },
+        {
+          "role": "user",
+          "content": "What is my rabbit's name?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bsnowy\\b"
+        ]
+      }
+    },
+    {
+      "id": "p16e_c10_01",
+      "category": "context_10_turn",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm Sneha, currently living in Mysuru."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice to meet you, Sneha!"
+        },
+        {
+          "role": "user",
+          "content": "I love peppermint tea."
+        },
+        {
+          "role": "assistant",
+          "content": "Peppermint tea is refreshing."
+        },
+        {
+          "role": "user",
+          "content": "Update: I moved from Mysuru to Mangaluru."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, Mangaluru now."
+        },
+        {
+          "role": "user",
+          "content": "Which planet is closest to the Sun?"
+        },
+        {
+          "role": "assistant",
+          "content": "Mercury is closest to the Sun."
+        },
+        {
+          "role": "user",
+          "content": "Which city do I live in now, and what tea do I love?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bmangaluru\\b",
+          "\\bpeppermint\\b"
+        ]
+      }
+    },
+    {
+      "id": "p16e_hi_01",
+      "category": "roman_hinglish",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Mera laptop charge nahi ho raha, pehle kya check karun?"
+        }
+      ],
+      "check": {
+        "min_words": 5,
+        "must_contain_any_groups": [
+          [
+            "\\bcharger\\b",
+            "\\bplug\\b",
+            "\\bcable\\b",
+            "\\bport\\b",
+            "\\bsocket\\b",
+            "\\badapter\\b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p16e_ts_01",
+      "category": "topic_switch",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I bought a yellow bicycle yesterday."
+        },
+        {
+          "role": "assistant",
+          "content": "Enjoy your new yellow bicycle!"
+        },
+        {
+          "role": "user",
+          "content": "Quick trivia: what is the chemical symbol for potassium?"
+        },
+        {
+          "role": "assistant",
+          "content": "The chemical symbol for potassium is K."
+        },
+        {
+          "role": "user",
+          "content": "What color was the bicycle I bought?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\byellow\\b"
+        ]
+      }
+    }
+  ]
+}

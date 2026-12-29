@@ -1,0 +1,141 @@
+{
+  "manifest_version": "14.0_immutable_baseline",
+  "created_at": "2026-12-28T02:35:14.936371+00:00",
+  "production_architecture": {
+    "class": "BhonduLLM",
+    "params": 80898560,
+    "layers": 26,
+    "d_model": 512,
+    "n_head": 8,
+    "n_kv_head": 4,
+    "mlp": "SwiGLU (1408 hidden)",
+    "norm": "RMSNorm (FP32 internal)",
+    "pos_emb": "RoPE (theta=10000)",
+    "block_size": 512,
+    "vocab_size": 8192,
+    "weight_tying": true
+  },
+  "tokenizer": {
+    "file": "tokenizer_8k.json",
+    "sha256_prefix": "5201306d0eb08075",
+    "vocab_size": 8192,
+    "special_tokens": [
+      "<|pad|>",
+      "<|eos|>",
+      "<|user|>",
+      "<|assistant|>"
+    ],
+    "fertility_verified_on_kaggle": {
+      "en_tok_per_word": 1.31,
+      "roman_hi_tok_per_word": 2.83
+    }
+  },
+  "checkpoints_verified_from_executed_notebooks": [
+    {
+      "id": "v4_source_33m",
+      "file": "bhondu_v4_best.pt",
+      "bytes": 134820925,
+      "sha256": "787081ddc51787a66a95ebed17ec954de8279b3364e7fe7b9052ca29dd779e35",
+      "params": 33700000,
+      "role": "immutable_source_parent"
+    },
+    {
+      "id": "part9_best",
+      "file": "best.pt",
+      "sha256_prefix": "1445d19530ef6620",
+      "en20_p13_strict": "3/20 (15.0%)",
+      "inloop20": "0/20",
+      "eval210_p13": "28/151 (18.5%)",
+      "en_ppl": 11.53,
+      "hi_ppl": 50.35,
+      "cliche_210": 32,
+      "role": "clean_base_recommended_parent"
+    },
+    {
+      "id": "part11_best",
+      "file": "best.pt",
+      "sha256_prefix": "4af45392cd97",
+      "en20_p13_strict": "6/20 (30.0%)",
+      "inloop20": "4/20",
+      "eval210_p13": "38/151 (25.2%)",
+      "en_ppl": 11.66,
+      "hi_ppl": 42.24,
+      "cliche_210": 31,
+      "note": "best historical Roman_HI PPL (42.24), persona-chat bleed"
+    },
+    {
+      "id": "part12_sft_best",
+      "file": "best.pt",
+      "sha256_prefix": "d009e7dc",
+      "en20_p13_strict": "4/20 (20.0%)",
+      "inloop20": "0/20",
+      "eval210_p13": "24/151 (15.9%)",
+      "en_ppl": 11.53,
+      "hi_ppl": 50.33,
+      "note": "Part 12 step-1 selection bug"
+    },
+    {
+      "id": "part12_dpo",
+      "file": "dpo_candidate.pt",
+      "sha256_prefix": "d6f345a3",
+      "en20_p13_strict": "3/20 (15.0%)",
+      "inloop20": "2/20",
+      "en_ppl": 11.54,
+      "hi_ppl": 50.08,
+      "note": "trained on step-1 SFT best; sum log-prob DPO"
+    },
+    {
+      "id": "part13_sft_best_skills",
+      "file": "best_skills.pt (== best.pt)",
+      "bytes": 340446026,
+      "sha256_prefix": "6e20f428df4acaab",
+      "step": 480,
+      "val_en": 2.4471,
+      "val_hi": 3.8673,
+      "en20_p13_strict": "10/20 (50.0%)",
+      "inloop20": "7/20 (35.0%)",
+      "eval210_p13": "64/151 (42.4%)",
+      "en_ppl": 11.89,
+      "hi_ppl": 48.36,
+      "cliche_210": 0
+    },
+    {
+      "id": "part13_sft_best_val",
+      "file": "best_val_loss.pt",
+      "bytes": 340446512,
+      "sha256_prefix": "1e38e8e69175822f",
+      "step": 240,
+      "val_en": 2.4398,
+      "val_hi": 3.8756,
+      "inloop20": "5/20"
+    },
+    {
+      "id": "part13_sft_latest",
+      "file": "latest.pt",
+      "bytes": 340444747,
+      "sha256_prefix": "e8aa104bdd1384d1",
+      "step": 667
+    },
+    {
+      "id": "part13_dpo_candidate",
+      "file": "dpo_candidate.pt",
+      "bytes": 340446576,
+      "sha256": "6c9af2a238abcefd17d17bbb42b1e083beacd148dbd71e69bada02739f9d8337",
+      "dpo_steps": 196,
+      "wins": "48->76/98",
+      "val_en": 2.4511,
+      "val_hi": 3.8606,
+      "en20_p13_strict": "11/20 (55.0%) [inflated; ~5/20 human-verified]",
+      "inloop20": "5/20 (25.0%)",
+      "eval210_p13": "68/151 (45.0%)",
+      "stress36_v1": "5/36 (13.9%)",
+      "en_ppl": 11.92,
+      "hi_ppl": 48.05
+    }
+  ],
+  "hf_private_backup_runs": [
+    "mouktik6782/Bhondu-AI/bhondu_v1_part11_20261227_081002",
+    "mouktik6782/Bhondu-AI/bhondu_v1_part12_20261227_091500",
+    "mouktik6782/Bhondu-AI/bhondu_v1_part13_20261227_105353"
+  ]
+}

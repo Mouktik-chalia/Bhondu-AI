@@ -1,0 +1,168 @@
+{
+  "audit_version": "13.0",
+  "verified_date": "2026-12-27",
+  "generated_at": "2026-12-27T10:40:35.684657+00:00",
+  "supported_languages": [
+    "en",
+    "roman_hinglish"
+  ],
+  "forbidden_scripts": [
+    "Devanagari",
+    "Gurmukhi",
+    "Tamil",
+    "Telugu",
+    "Cyrillic",
+    "Arabic"
+  ],
+  "approved_external_for_training": [
+    {
+      "source": "HuggingFaceFW/fineweb-edu",
+      "subset": "sample-10BT (streamed slice, int_score>=3, ASCII Latin)",
+      "role": "Stage 0 Educational CPT (optional, auto-rollback)",
+      "license": "ODC-BY 1.0",
+      "commercial_use": "Permitted with attribution to Common Crawl and FineWeb-Edu",
+      "share_alike": false,
+      "origin_url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+      "provenance_note": "Web text originates from Common Crawl; quality classifier was trained using Llama-3-70B-Instruct annotations (disclosed transparently!).",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "OpenAssistant/oasst2",
+      "role": "SFT core multi-turn EN (length-capped & de-disclaimered)",
+      "license": "Apache-2.0",
+      "commercial_use": "Permitted with license/notice",
+      "share_alike": false,
+      "origin_url": "https://huggingface.co/datasets/OpenAssistant/oasst2",
+      "provenance_note": "100% human-crowdsourced conversation trees (LAION/OpenAssistant).",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "OpenAssistant/oasst1",
+      "role": "SFT core multi-turn EN (length-capped & de-disclaimered)",
+      "license": "Apache-2.0",
+      "commercial_use": "Permitted with license/notice",
+      "share_alike": false,
+      "origin_url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+      "provenance_note": "100% human-crowdsourced conversation trees.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "CohereLabs/aya_dataset",
+      "subset": "eng (+ strict Latin-only quality-filtered hin if present)",
+      "role": "SFT human Q&A and instructions",
+      "license": "Apache-2.0",
+      "commercial_use": "Permitted with attribution/notice",
+      "share_alike": false,
+      "origin_url": "https://huggingface.co/datasets/CohereLabs/aya_dataset",
+      "provenance_note": "204K human-annotated pairs collected via Aya Annotation Platform (May-Dec 2023).",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "allenai/qasc",
+      "role": "SFT elementary/middle science multi-hop QA (fact1+fact2+combinedfact)",
+      "license": "CC-BY-4.0",
+      "commercial_use": "Permitted with attribution",
+      "share_alike": false,
+      "origin_url": "https://huggingface.co/datasets/allenai/qasc",
+      "provenance_note": "Khot et al. (AAAI 2020), human-crowdsourced sentence composition QA.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "tau/commonsense_qa",
+      "role": "SFT option-selection & everyday commonsense reasoning",
+      "license": "MIT",
+      "commercial_use": "Permitted with copyright/license notice",
+      "share_alike": false,
+      "origin_url": "https://huggingface.co/datasets/tau/commonsense_qa",
+      "provenance_note": "Talmor et al. (NAACL 2019), crowdsourced from ConceptNet.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "local_phase42_approved_hinglish",
+      "role": "SFT Roman Hinglish retention",
+      "license": "first_party_reviewed",
+      "commercial_use": "First-party reviewed local corpus (verify Phase 42 records)",
+      "share_alike": false,
+      "origin_url": "local://data/part8/unified_train.jsonl",
+      "provenance_note": "583 train / 71 val / 71 test Roman Hinglish rows carried from Phase 42.",
+      "verified_date": "2026-12-27"
+    }
+  ],
+  "first_party_engineering_packs_pending_owner_review": [
+    {
+      "file": "data/part13/part13_skills_pack_v2.jsonl",
+      "rows": 639,
+      "provenance_type": "assistant_drafted_first_party_engineering_pack_pending_owner_review",
+      "commercial_clearance": "NOT_EXTERNALLY_CLEARED_PENDING_OWNER_REVIEW",
+      "note": "Transparently labeled; contains skills, Roman Hinglish, EN<->HI switching, distractor-interleaved recall, reasoning, honesty & non-cliche empathy."
+    },
+    {
+      "file": "data/part13/part13_dpo_pairs_v2.jsonl",
+      "rows": 98,
+      "provenance_type": "real_part9_10_11_12_failures_plus_parallel_corrections",
+      "commercial_clearance": "FIRST_PARTY_EXPERIMENTAL_DPO_ONLY"
+    }
+  ],
+  "conditional_held_separate": [
+    {
+      "source": "lin-says/everyday-english-conversations",
+      "license": "CC-BY-4.0",
+      "origin_url": "https://huggingface.co/datasets/lin-says/everyday-english-conversations",
+      "reason": "Reclassified from auto-approved human-only to CONDITIONAL pending line-by-line verification of human vs synthetic ESL authorship in upstream GitHub repo (Part 13 research check found pedagogical framework but did not confirm 100% human authorship!). Still optional toggle FETCH_LIN_SAYS_CONDITIONAL.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "databricks/databricks-dolly-15k",
+      "license": "CC-BY-SA-3.0",
+      "rows_local": 13967,
+      "origin_url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+      "reason": "Commercial use permitted per Databricks release; ShareAlike applies to modified dataset distributions (weights legal debate noted). Kept opt-in (INCLUDE_DOLLY_CC_BY_SA=False) until owner approves.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "OpenLLM-France/claire-dialogue-english-cc-by-sa",
+      "license": "CC-BY-SA",
+      "reason": "Present locally (~1.45 GB arrow cache); ShareAlike review pending."
+    },
+    {
+      "source": "HuggingFaceTB/smoltalk",
+      "license": "Apache-2.0 (per-component)",
+      "origin_url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk",
+      "reason": "Synthetic mixture (Smol-Magpie-Ultra generated by Llama-3.1-405B + mixed third-party subsets). Excluded by default; requires per-subset legal review.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "source": "zaltahir/roman-urdu-parl-clean",
+      "license": "Apache-2.0",
+      "reason": "Roman Urdu grammar CPT candidate (optional future Hinglish phase)."
+    }
+  ],
+  "quarantined_synthetic_excluded": [
+    "AIMadeSimpleResearch/simple-everyday-conversations (gemma-4-26b-a4b-it synthetic)",
+    "3nesdeniz/english-daily-dialogues-10k (deterministic synthetic, local cache)",
+    "shirshatzman/flirtflip-dataset (MIT repo tag, synthetic upstream ToS unverified)"
+  ],
+  "rejected": [
+    "awsaf49/persona-chat (caused first-person roleplay confusion in Part 11)",
+    "google/Synthetic-Persona-Chat (roleplay confusion + placeholder bleed)",
+    "allenai/sciq (CC-BY-NC-3.0)",
+    "tatsu-lab/alpaca (CC-BY-NC-4.0)",
+    "HuggingFaceH4/no_robots (CC-BY-NC-4.0)",
+    "Anthropic/hh-rlhf (README forbids SFT dialogue training)",
+    "ConvLab/dailydialog (CC-BY-NC-SA-4.0)",
+    "Abhishekcr448/Hinglish-Everyday-Conversations-1M (GPT-4o-mini ToS)"
+  ],
+  "local_part8_train_audit": {
+    "rows": 3300,
+    "languages": {
+      "roman_hinglish": 583,
+      "en": 2717
+    },
+    "sources": {
+      "local_phase42_approved_hinglish": 583,
+      "OpenAssistant/oasst2": 2421,
+      "OpenAssistant/oasst1": 296
+    },
+    "script_leaks": 0
+  }
+}

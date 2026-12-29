@@ -1,0 +1,154 @@
+{
+  "manifest_version": "12.0",
+  "generated_at": "2026-12-27T09:11:23.813451+00:00",
+  "focus_mode": "ENGLISH_FIRST_WITH_LIGHT_ROMAN_HI_RETENTION",
+  "approved_human_origin_external": [
+    {
+      "repo": "OpenAssistant/oasst2",
+      "license": "apache-2.0",
+      "origin": "human_crowdsourced",
+      "role": "train_val_test",
+      "notes": "De-clich\u00e9d (strip 'I'm sorry to hear that', 'as an AI', '**bold**', misinfo spam)."
+    },
+    {
+      "repo": "OpenAssistant/oasst1",
+      "license": "apache-2.0",
+      "origin": "human_crowdsourced",
+      "role": "train_val_test",
+      "notes": "De-clich\u00e9d."
+    },
+    {
+      "repo": "CohereLabs/aya_dataset",
+      "license": "apache-2.0",
+      "origin": "human_crowdsourced_expert",
+      "role": "train_eng_only",
+      "notes": "Deduplicated English only (~2,200 clean)."
+    },
+    {
+      "repo": "allenai/qasc",
+      "license": "cc-by-4.0",
+      "origin": "human_crowdsourced_science_qa",
+      "role": "train_science_reasoning",
+      "notes": "Converted from MCQ to open fact+reasoning using fact1+fact2+combinedfact (~1,800)."
+    },
+    {
+      "repo": "tau/commonsense_qa",
+      "license": "mit",
+      "origin": "human_crowdsourced",
+      "role": "train_option_reasoning",
+      "notes": "Clean question-mark items with explicit options (~600)."
+    },
+    {
+      "repo": "lin-says/everyday-english-conversations",
+      "license": "cc-by-4.0",
+      "origin": "human_crafted_esl_dialogues",
+      "role": "train_everyday_en",
+      "notes": "Real-life short greetings & small talk (~900)."
+    },
+    {
+      "repo": "local_phase42_approved_hinglish",
+      "license": "first_party_reviewed",
+      "origin": "human_reviewed_synthetic_phase42",
+      "role": "light_roman_hinglish_retention",
+      "notes": "Already approved in Phase 42; sampled lightly (~280) so English gets ~90% gradient."
+    }
+  ],
+  "first_party_engineering_packs": [
+    {
+      "file": "data/part12/part12_anchors_en.jsonl",
+      "rows": 138,
+      "provenance": "assistant_drafted_first_party_pending_owner_review",
+      "warning": "NOT external human corpus \u2014 clearly separated for owner review & provenance transparency!"
+    },
+    {
+      "file": "data/part12/part12_dpo_pairs_en.jsonl",
+      "rows": 60,
+      "provenance": "real_part9_10_11_failures_paired_with_target_corrections",
+      "warning": "Used only in separate dpo_candidate.pt stage (never overwrites sft_best.pt)."
+    }
+  ],
+  "conditional_excluded_pending_legal_review": [
+    {
+      "repo": "databricks/databricks-dolly-15k",
+      "license": "cc-by-sa-3.0",
+      "reason": "ShareAlike review pending from Part 8 \u2014 NOT auto-approved!"
+    },
+    {
+      "repo": "allenai/ai2_arc",
+      "license": "cc-by-sa-4.0",
+      "reason": "ShareAlike review pending."
+    },
+    {
+      "repo": "google-research-datasets/nq_open",
+      "license": "cc-by-sa-3.0",
+      "reason": "ShareAlike review pending."
+    },
+    {
+      "repo": "wikimedia/wikipedia",
+      "license": "cc-by-sa-3.0 / gfdl",
+      "reason": "ShareAlike/GFDL review pending."
+    },
+    {
+      "repo": "bhondu_part11_clean_480_qa",
+      "license": "user_submitted_batch_qa",
+      "reason": "Upstream ToS verification pending; 80% Hinglish."
+    }
+  ],
+  "synthetic_excluded_by_default": [
+    {
+      "repo": "AIMadeSimpleResearch/simple-everyday-conversations",
+      "license": "apache-2.0 (gemma-4-26b-a4b-it)",
+      "reason": "Synthetic LLM-generated \u2014 excluded from human-origin approved corpus per Rule #6."
+    },
+    {
+      "repo": "3nesdeniz/english-daily-dialogues-10k",
+      "license": "cc-by-4.0",
+      "reason": "Deterministic synthetic \u2014 excluded from human-origin approved corpus per Rule #6."
+    }
+  ],
+  "rejected_sources": [
+    {
+      "repo": "awsaf49/persona-chat",
+      "reason": "Caused first-person human roleplay confusion in Part 11 ('since I was a child', 'Japan with my sister')."
+    },
+    {
+      "repo": "google/Synthetic-Persona-Chat",
+      "reason": "Same persona roleplay confusion + placeholder bleed (1,244/1,500 dropped)."
+    },
+    {
+      "repo": "allenai/sciq",
+      "reason": "CC-BY-NC-3.0 (Non-Commercial)."
+    },
+    {
+      "repo": "tatsu-lab/alpaca",
+      "reason": "CC-BY-NC-4.0 + OpenAI GPT-3 ToS."
+    },
+    {
+      "repo": "HuggingFaceH4/no_robots",
+      "reason": "CC-BY-NC-4.0 (Non-Commercial)."
+    },
+    {
+      "repo": "Anthropic/hh-rlhf",
+      "reason": "README explicitly forbids SFT dialogue training."
+    },
+    {
+      "repo": "google-research-datasets/taskmaster1",
+      "reason": "Legacy Python loading script (unsupported in HF datasets>=3.x)."
+    },
+    {
+      "repo": "google-research-datasets/taskmaster2",
+      "reason": "Legacy Python loading script (unsupported in HF datasets>=3.x)."
+    }
+  ],
+  "evaluation_suites": {
+    "en20_baseline": {
+      "file": "data/part12/part12_en20_baseline.json",
+      "count": 20
+    },
+    "part12_eval_210": {
+      "file": "data/part12/part12_eval_suite.json",
+      "count": 210
+    }
+  },
+  "zero_benchmark_leakage_verified": true
+}

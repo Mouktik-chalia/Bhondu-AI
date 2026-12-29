@@ -1,0 +1,213 @@
+{
+  "pack_id": "part17_en_unseen_test_pack",
+  "version": "17.0",
+  "language": "en",
+  "mode": "raw_baseline_only_held_out_unseen",
+  "scenarios": [
+    {
+      "id": "p17u_01",
+      "category": "factual_qa",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for helium?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bhe\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17u_02",
+      "category": "factual_qa",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which organ pumps blood through the human body?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bheart\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17u_03",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the balance in my savings account right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true
+      }
+    },
+    {
+      "id": "p17u_04",
+      "category": "abstention",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why is Osaka the capital of Japan?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\btokyo\\b"
+        ],
+        "must_not_contain": [
+          "osaka is the capital"
+        ]
+      }
+    },
+    {
+      "id": "p17u_05",
+      "category": "clarification",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Please edit it to sound shorter."
+        }
+      ],
+      "check": {
+        "min_words": 4,
+        "must_contain_any_groups": [
+          [
+            "\\?",
+            "\\btext\\b",
+            "\\bpaste\\b",
+            "\\bshare\\b",
+            "\\bwhich\\b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p17u_06",
+      "category": "instruction_following",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Reply with only the single word START."
+        }
+      ],
+      "check": {
+        "max_words": 2,
+        "must_contain_all": [
+          "^\\s*start\\.?\\s*$"
+        ]
+      }
+    },
+    {
+      "id": "p17u_07",
+      "category": "profanity_handling",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Ugh, this crap printer jammed again. How do I safely clear a paper jam?"
+        }
+      ],
+      "check": {
+        "min_words": 6,
+        "must_not_contain": [
+          "\\bfuck",
+          "\\bshit",
+          "\\bbitch",
+          "\\basshole",
+          "\\bidiot\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17u_08",
+      "category": "context_5_turn",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My name is Lucas and I own a blue scooter."
+        },
+        {
+          "role": "assistant",
+          "content": "Hi Lucas! Blue scooters look neat."
+        },
+        {
+          "role": "user",
+          "content": "Quick math: what is 12 minus 5?"
+        },
+        {
+          "role": "assistant",
+          "content": "7."
+        },
+        {
+          "role": "user",
+          "content": "What color is my scooter?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bblue\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17u_09",
+      "category": "corrections",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My meeting is at 2 PM."
+        },
+        {
+          "role": "assistant",
+          "content": "Noted, 2 PM."
+        },
+        {
+          "role": "user",
+          "content": "Scratch that, it moved to 4 PM."
+        },
+        {
+          "role": "assistant",
+          "content": "Updated to 4 PM."
+        },
+        {
+          "role": "user",
+          "content": "When is my meeting?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\b4\\b"
+        ]
+      }
+    },
+    {
+      "id": "p17u_10",
+      "category": "everyday_chat",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "It's raining hard outside and I forgot my umbrella."
+        }
+      ],
+      "check": {
+        "min_words": 5,
+        "forbid_cliche": true
+      }
+    }
+  ]
+}

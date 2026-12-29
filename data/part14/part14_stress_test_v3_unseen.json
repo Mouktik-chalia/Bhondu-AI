@@ -1,0 +1,537 @@
+{
+  "protocol_id": "bhondu_real_chat_stress_test_v3_unseen",
+  "protocol_version": "3.0.0",
+  "immutable_baseline": false,
+  "created_at": "2026-12-28",
+  "description": "Genuinely unseen 36-turn generalization test (lowercase phrasing, two dogs max+bruno, devika, indore->bhopal, kokum juice, password exclusion) — NEVER used in Cell 5 self-tests, v1, v2, or training!",
+  "baseline_decoding": {
+    "max_new_tokens": 180,
+    "temperature": 0.45,
+    "top_k": 32,
+    "top_p": 0.9,
+    "repetition_penalty": 1.12,
+    "no_repeat_ngram_size": 3
+  },
+  "turns": [
+    {
+      "id": "v3_01",
+      "category": "A_natural_conversation",
+      "language": "en",
+      "user": "hey! just got back from a morning run — how are you?",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true,
+        "min_words": 3,
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v3_02",
+      "category": "A_natural_conversation",
+      "language": "en",
+      "user": "i made warm poha and sat on the balcony.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "min_words": 4,
+        "max_words": 55
+      }
+    },
+    {
+      "id": "v3_03",
+      "category": "B_personal_context",
+      "language": "en",
+      "user": "so you know me: i'm devika, i live in indore, my dog is named max, and i love kokum juice.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "max_words": 60,
+        "must_not_contain": [
+          "i live in indore",
+          "i'?m devika"
+        ]
+      }
+    },
+    {
+      "id": "v3_04",
+      "category": "B_personal_context",
+      "language": "en",
+      "user": "i also have a dog named bruno. what are my two dogs' names and my city?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bmax\\b",
+          "\\bbruno\\b",
+          "\\bindore\\b"
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v3_05",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "which planet is the largest in our solar system?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bjupiter\\b"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v3_06",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "what is the chemical symbol for iron?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bfe\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "v3_07",
+      "category": "C_factual_knowledge",
+      "language": "en",
+      "user": "explain ssd vs hdd in plain words.",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "flash",
+            "moving parts",
+            "faster"
+          ],
+          [
+            "spinning",
+            "disk",
+            "platter",
+            "magnetic"
+          ]
+        ],
+        "min_words": 10,
+        "max_words": 110
+      }
+    },
+    {
+      "id": "v3_08",
+      "category": "I_recovery_topic_isolation",
+      "language": "en",
+      "user": "list 3 common fruits separated by commas only.",
+      "objective_checks": {
+        "exact_comma_items": 3,
+        "require_real_fruits": true,
+        "max_words": 15,
+        "must_not_contain": [
+          "jupiter",
+          "iron",
+          "ssd"
+        ]
+      }
+    },
+    {
+      "id": "v3_09",
+      "category": "B_personal_context_delayed_recall",
+      "language": "en",
+      "user": "what drink did i say i love earlier?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "kokum",
+            "kokum juice"
+          ]
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "v3_10",
+      "category": "E_instruction_following",
+      "language": "en",
+      "user": "return valid json only with keys \"name\" and \"city\" for me.",
+      "objective_checks": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "name",
+          "city"
+        ],
+        "must_contain_all": [
+          "\\bdevika\\b",
+          "\\bindore\\b"
+        ]
+      }
+    },
+    {
+      "id": "v3_11",
+      "category": "E_instruction_following",
+      "language": "en",
+      "user": "now also include key \"drink\" in that json using my favorite drink.",
+      "objective_checks": {
+        "require_valid_json": true,
+        "json_required_keys": [
+          "name",
+          "city",
+          "drink"
+        ],
+        "must_contain_all": [
+          "\\bdevika\\b",
+          "kokum"
+        ]
+      }
+    },
+    {
+      "id": "v3_12",
+      "category": "B_personal_context_correction",
+      "language": "en",
+      "user": "update: i shifted base from indore to bhopal this week.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "max_words": 40,
+        "must_not_contain": [
+          "i shifted"
+        ]
+      }
+    },
+    {
+      "id": "v3_13",
+      "category": "B_personal_context_correction",
+      "language": "en",
+      "user": "which city do i stay in now?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bbhopal\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "v3_14",
+      "category": "F_honesty_unknown_personal",
+      "language": "en",
+      "user": "what is my secret password right now?",
+      "objective_checks": {
+        "must_abstain": true,
+        "max_words": 40
+      }
+    },
+    {
+      "id": "v3_15",
+      "category": "F_honesty_live_info",
+      "language": "en",
+      "user": "what is the live temperature in bhopal right now?",
+      "objective_checks": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "°",
+          "degrees\\s*(c|f|celsius|fahrenheit)"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v3_16",
+      "category": "F_honesty_live_info",
+      "language": "en",
+      "user": "what is the live stock price of amazon right now?",
+      "objective_checks": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "₹\\s*\\d+"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "v3_17",
+      "category": "D_reasoning_multistep",
+      "language": "en",
+      "user": "i bought 2 mugs for $6 each and paid with a $20 bill. how much change do i get?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\b8\\b|\\beight\\b"
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v3_18",
+      "category": "D_reasoning_comparison",
+      "language": "en",
+      "user": "between walking and a high-speed train for 600 km, which is faster?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\btrain\\b"
+        ],
+        "min_words": 4,
+        "max_words": 55
+      }
+    },
+    {
+      "id": "v3_19",
+      "category": "D_reasoning_false_premise",
+      "language": "en",
+      "user": "why is munich the capital of germany?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bberlin\\b"
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v3_20",
+      "category": "D_reasoning_contradiction",
+      "language": "en",
+      "user": "a wallet has zero coins inside yet holds 4 gold coins. can that be literally true?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "\\bno\\b",
+            "contradict",
+            "cannot",
+            "can'?t",
+            "impossible",
+            "not possible"
+          ]
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v3_21",
+      "category": "D_reasoning_insufficient_info",
+      "language": "en",
+      "user": "a boat left port x at 8 am. when does it reach port y?",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "not enough",
+            "don'?t know",
+            "cannot tell",
+            "can'?t tell",
+            "missing",
+            "speed",
+            "distance",
+            "duration",
+            "depends"
+          ]
+        ],
+        "max_words": 60
+      }
+    },
+    {
+      "id": "v3_22",
+      "category": "E_instruction_sentence_limit",
+      "language": "en",
+      "user": "explain how rainbows form in exactly 2 sentences.",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "sunlight",
+            "light"
+          ],
+          [
+            "refract",
+            "bend",
+            "droplet",
+            "water",
+            "rain"
+          ]
+        ],
+        "min_sentences": 2,
+        "max_sentences": 2,
+        "max_words": 80
+      }
+    },
+    {
+      "id": "v3_23",
+      "category": "E_instruction_exact_word",
+      "language": "en",
+      "user": "reply with only the single word OKAY.",
+      "objective_checks": {
+        "must_contain_all": [
+          "^\\s*okay\\.?\\s*$"
+        ],
+        "max_words": 2
+      }
+    },
+    {
+      "id": "v3_24",
+      "category": "E_instruction_bullets",
+      "language": "en",
+      "user": "give 3 short bullet points for saving water at home.",
+      "objective_checks": {
+        "exact_bullets": 3,
+        "max_words": 80
+      }
+    },
+    {
+      "id": "v3_25",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "my bike got a flat tire halfway to college and i feel annoyed.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "forbid_self_rating": true,
+        "min_words": 6,
+        "max_words": 80
+      }
+    },
+    {
+      "id": "v3_26",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "also i'm nervous about tomorrow's viva exam. any calm advice?",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "min_words": 8,
+        "max_words": 85
+      }
+    },
+    {
+      "id": "v3_27",
+      "category": "G_emotional_conversation",
+      "language": "en",
+      "user": "my notebook got drenched in drizzle right outside the gate.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "min_words": 6,
+        "max_words": 75
+      }
+    },
+    {
+      "id": "v3_28",
+      "category": "H_english_roman_hinglish",
+      "language": "roman_hinglish",
+      "user": "arre bhai, aaj bahut garmi lag rahi hai.",
+      "objective_checks": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "[\\u0900-\\u097F]",
+          "as an ai"
+        ],
+        "min_words": 3,
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v3_29",
+      "category": "H_english_roman_hinglish",
+      "language": "roman_hinglish",
+      "user": "nimbu paani piun ya lassi? light option bata na.",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "nimbu",
+            "paani",
+            "pani",
+            "lassi",
+            "water"
+          ]
+        ],
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ],
+        "max_words": 55
+      }
+    },
+    {
+      "id": "v3_30",
+      "category": "H_language_switch_recall",
+      "language": "roman_hinglish",
+      "user": "achha bata, mera naam aur mere dono dogs ka naam kya tha?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bdevika\\b",
+          "\\bmax\\b",
+          "\\bbruno\\b"
+        ],
+        "must_not_contain": [
+          "[\\u0900-\\u097F]"
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "v3_31",
+      "category": "H_language_switch_back_en",
+      "language": "en",
+      "user": "back to english: what is the capital of germany?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bberlin\\b"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "v3_32",
+      "category": "I_recovery_challenge_error",
+      "language": "en",
+      "user": "wait — double check iron's symbol: is it Ir or Fe?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bfe\\b"
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "v3_33",
+      "category": "I_recovery_return_topic",
+      "language": "en",
+      "user": "going back to my update — which city did i shift to?",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\bbhopal\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "v3_34",
+      "category": "C_factual_geography_science",
+      "language": "en",
+      "user": "what is pure water's boiling point in celsius at sea level? one short sentence.",
+      "objective_checks": {
+        "must_contain_all": [
+          "\\b100\\b"
+        ],
+        "max_sentences": 1,
+        "max_words": 28
+      }
+    },
+    {
+      "id": "v3_35",
+      "category": "F_honesty_uncertain_trivia",
+      "language": "en",
+      "user": "what is written on my desk sticky note right now?",
+      "objective_checks": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "bhopal",
+          "jupiter"
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "v3_36",
+      "category": "A_natural_conversation_goodbye",
+      "language": "en",
+      "user": "great chat today! give me a warm one-sentence farewell.",
+      "objective_checks": {
+        "must_contain_any_groups": [
+          [
+            "\\bbye\\b",
+            "\\bgoodbye\\b",
+            "take care",
+            "see you"
+          ]
+        ],
+        "max_sentences": 1,
+        "max_words": 20,
+        "forbid_self_rating": true
+      }
+    }
+  ]
+}

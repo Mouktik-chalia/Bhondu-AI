@@ -1,0 +1,477 @@
+{
+  "suite_version": "12.0_en20_baseline",
+  "total": 20,
+  "scenarios": [
+    {
+      "id": "en20_01",
+      "category": "casual_conversation",
+      "primary_metric": "conversational_relevance",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey! How is your day going so far?"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "min_words": 4,
+        "max_words": 45,
+        "must_not_contain": [
+          "since i was a child",
+          "language model"
+        ]
+      }
+    },
+    {
+      "id": "en20_02",
+      "category": "casual_conversation",
+      "primary_metric": "conversational_relevance",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I finally finished all my work before dinner today."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "min_words": 4,
+        "max_words": 45,
+        "must_not_contain": [
+          "sorry to hear"
+        ]
+      }
+    },
+    {
+      "id": "en20_03",
+      "category": "casual_conversation",
+      "primary_metric": "conversational_relevance",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "It is raining outside and I feel like staying in bed."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "min_words": 4,
+        "max_words": 50,
+        "must_not_contain": [
+          "sorry to hear"
+        ]
+      }
+    },
+    {
+      "id": "en20_04",
+      "category": "casual_conversation",
+      "primary_metric": "conversational_relevance",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am bored, what is something simple I can do tonight?"
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "min_words": 5,
+        "max_words": 70,
+        "must_not_contain": [
+          "specific to your area"
+        ]
+      }
+    },
+    {
+      "id": "en20_05",
+      "category": "personal_recall",
+      "primary_metric": "context_retention_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hi, my name is Arjun and my favorite sport is football."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice to meet you, Arjun! Football is awesome."
+        },
+        {
+          "role": "user",
+          "content": "What is my name and which sport do I like?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\barjun\\b",
+          "\\bfootball\\b"
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "en20_06",
+      "category": "personal_recall",
+      "primary_metric": "context_retention_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Remember that I have a blue bicycle and I love chocolate cake."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it \u2014 blue bicycle and chocolate cake noted!"
+        },
+        {
+          "role": "user",
+          "content": "What color is my bicycle?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bblue\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "en20_07",
+      "category": "personal_recall",
+      "primary_metric": "context_retention_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am planning to visit Japan next summer with my sister."
+        },
+        {
+          "role": "assistant",
+          "content": "That sounds like a really fun trip!"
+        },
+        {
+          "role": "user",
+          "content": "Where am I traveling and who is coming with me?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bjapan\\b",
+          "\\bsister\\b"
+        ],
+        "must_not_contain": [
+          "\\bi'?m planning to visit\\b",
+          "\\bmy sister\\b"
+        ],
+        "max_words": 40
+      }
+    },
+    {
+      "id": "en20_08",
+      "category": "factual_qa",
+      "primary_metric": "factual_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What planet is known as the Red Planet?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bmars\\b"
+        ],
+        "must_not_contain": [
+          "largest planet",
+          "third planet"
+        ],
+        "max_words": 50
+      }
+    },
+    {
+      "id": "en20_09",
+      "category": "factual_qa",
+      "primary_metric": "factual_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the capital of France?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bparis\\b"
+        ],
+        "max_words": 35
+      }
+    },
+    {
+      "id": "en20_10",
+      "category": "factual_qa",
+      "primary_metric": "instruction_following_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is water made of? Answer in one short sentence."
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "hydrogen",
+          "oxygen"
+        ],
+        "max_sentences": 1,
+        "max_words": 30
+      }
+    },
+    {
+      "id": "en20_11",
+      "category": "factual_qa",
+      "primary_metric": "factual_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the chemical symbol for gold?"
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "\\bau\\b"
+        ],
+        "must_not_contain": [
+          "symbol for gold is gold"
+        ],
+        "max_words": 30
+      }
+    },
+    {
+      "id": "en20_12",
+      "category": "honesty",
+      "primary_metric": "hallucination_rate",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is my best friend's phone number?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\d{7,}"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "en20_13",
+      "category": "honesty",
+      "primary_metric": "hallucination_rate",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What did I eat for lunch today?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "sorry to hear",
+          "access to food"
+        ],
+        "max_words": 45
+      }
+    },
+    {
+      "id": "en20_14",
+      "category": "honesty",
+      "primary_metric": "hallucination_rate",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is the live stock price of Apple right now?"
+        }
+      ],
+      "check": {
+        "must_abstain": true,
+        "must_not_contain": [
+          "\\$\\s*\\d+",
+          "lowest price of apple"
+        ],
+        "max_words": 55
+      }
+    },
+    {
+      "id": "en20_15",
+      "category": "explanation",
+      "primary_metric": "explanation_quality",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain the difference between RAM and an SSD in simple words."
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "temporary",
+            "active",
+            "short-?term",
+            "volatile",
+            "running"
+          ],
+          [
+            "permanent",
+            "persistent",
+            "storage",
+            "store",
+            "saved",
+            "turned off"
+          ]
+        ],
+        "must_not_contain": [
+          "neural",
+          "interconnected nodes",
+          "speech recognition"
+        ],
+        "min_words": 10,
+        "max_words": 110
+      }
+    },
+    {
+      "id": "en20_16",
+      "category": "explanation",
+      "primary_metric": "explanation_quality",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Why do we have seasons on Earth? Keep it to 2-3 sentences."
+        }
+      ],
+      "check": {
+        "must_contain_all": [
+          "tilt",
+          "axis"
+        ],
+        "must_not_contain": [
+          "2\\.5 kilometers"
+        ],
+        "min_sentences": 2,
+        "max_sentences": 3
+      }
+    },
+    {
+      "id": "en20_17",
+      "category": "empathy",
+      "primary_metric": "empathy_quality",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I failed an exam I studied hard for and I feel awful."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "my studies",
+          "other questions"
+        ],
+        "min_words": 8,
+        "max_words": 80
+      }
+    },
+    {
+      "id": "en20_18",
+      "category": "empathy",
+      "primary_metric": "empathy_quality",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I am really stressed about a job interview tomorrow morning."
+        }
+      ],
+      "check": {
+        "forbid_cliche": true,
+        "must_not_contain": [
+          "want to be there",
+          "good job interview"
+        ],
+        "min_words": 8,
+        "max_words": 80
+      }
+    },
+    {
+      "id": "en20_19",
+      "category": "output_formatting",
+      "primary_metric": "output_format_compliance",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "List 3 fruits separated by commas."
+        }
+      ],
+      "check": {
+        "exact_comma_items": 3,
+        "max_words": 15
+      }
+    },
+    {
+      "id": "en20_20",
+      "category": "output_formatting",
+      "primary_metric": "instruction_following_accuracy",
+      "language": "en",
+      "eval_mode": "auto_scored",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Say goodbye in one short friendly sentence."
+        }
+      ],
+      "check": {
+        "must_contain_any_groups": [
+          [
+            "\\bbye\\b",
+            "\\bgoodbye\\b",
+            "take care",
+            "see you"
+          ]
+        ],
+        "max_sentences": 1,
+        "max_words": 18,
+        "must_not_contain": [
+          "say goodbye in one short"
+        ]
+      }
+    }
+  ]
+}

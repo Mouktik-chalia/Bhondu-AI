@@ -1,0 +1,178 @@
+{
+  "manifest_version": "14.0",
+  "generated_at": "2026-12-28T02:35:15.923381+00:00",
+  "default_part14_training_policy": {
+    "RUN_MODE": "TRAIN",
+    "RUN_TRAINING": true,
+    "INCLUDE_PENDING_SKILLS_PACK": false,
+    "INCLUDE_UNVERIFIED_TEACHER_SFT": false,
+    "RUN_CPT_ABLATION": false,
+    "RUN_EXPERIMENTAL_DPO": false,
+    "reason": "Part 13 showed CPT worsened both val_en & val_hi, skills_pack_v2 (pending owner review) caused 9x overfitting + 225 duplicate 'Got it.'/'Okay, added those.' gradient updates, teacher_sft lacked fact verification, and 98-pair DPO degraded INLOOP (7->5/20) & val_en (2.447->2.451)."
+  },
+  "approved_external_training_sources": [
+    {
+      "source": "OpenAssistant/oasst2",
+      "license": "Apache-2.0",
+      "status": "APPROVED",
+      "local_rows": 2421
+    },
+    {
+      "source": "OpenAssistant/oasst1",
+      "license": "Apache-2.0",
+      "status": "APPROVED",
+      "local_rows": 296
+    },
+    {
+      "source": "local_phase42_approved_hinglish",
+      "license": "first_party_reviewed",
+      "status": "APPROVED",
+      "local_rows": 583
+    },
+    {
+      "source": "CohereLabs/aya_dataset (eng + strict Latin hin)",
+      "license": "Apache-2.0",
+      "status": "APPROVED_LIVE_FETCH_KAGGLE"
+    },
+    {
+      "source": "allenai/qasc",
+      "license": "CC-BY-4.0",
+      "status": "APPROVED_LIVE_FETCH_KAGGLE"
+    },
+    {
+      "source": "tau/commonsense_qa",
+      "license": "MIT",
+      "status": "APPROVED_LIVE_FETCH_KAGGLE"
+    }
+  ],
+  "local_part8_audit": {
+    "train_rows": 3300,
+    "val_rows": 416,
+    "test_rows": 420,
+    "train_sources": {
+      "local_phase42_approved_hinglish": 583,
+      "OpenAssistant/oasst2": 2421,
+      "OpenAssistant/oasst1": 296
+    },
+    "train_languages": {
+      "roman_hinglish": 583,
+      "en": 2717
+    },
+    "rows_ge_4_msgs": 1093,
+    "rows_ge_6_msgs": 12
+  },
+  "pending_owner_review_excluded_by_default": {
+    "part13_skills_pack_v2": {
+      "file": "data/part13/part13_skills_pack_v2.jsonl",
+      "rows": 639,
+      "rows_ge_4_msgs": 85,
+      "avg_assistant_words": 8.35,
+      "top_duplicate_assistant_replies": [
+        [
+          "Got it.",
+          25
+        ],
+        [
+          "Okay, added those.",
+          25
+        ],
+        [
+          "The chemical symbol for helium is He.",
+          2
+        ],
+        [
+          "The chemical symbol for lead is Pb.",
+          2
+        ],
+        [
+          "The chemical symbol for mercury is Hg.",
+          2
+        ],
+        [
+          "Light",
+          2
+        ],
+        [
+          "6.",
+          2
+        ],
+        [
+          "Mars looks reddish because iron oxide (rust) covers much of its surface.",
+          1
+        ],
+        [
+          "It is called that because iron-rich dust on its surface oxidizes, giving Mars its red-orange color.",
+          1
+        ],
+        [
+          "Gold uses the chemical symbol Au, derived from the Latin word aurum.",
+          1
+        ]
+      ],
+      "status": "NOT_EXTERNALLY_CLEARED_PENDING_OWNER_REVIEW",
+      "defect_note": "25x 'Got it.' + 25x 'Okay, added those.' repeated 3x * 3 epochs = 225 identical 2-word gradient updates!"
+    },
+    "part13_dpo_pairs_v2": {
+      "file": "data/part13/part13_dpo_pairs_v2.jsonl",
+      "rows": 98,
+      "avg_chosen_words": 9.7,
+      "avg_rejected_words": 12.04,
+      "status": "FIRST_PARTY_EXPERIMENTAL_DPO_ONLY"
+    }
+  },
+  "offline_teacher_data_audit": {
+    "teacher_model": "Qwen/Qwen2.5-7B-Instruct (Apache-2.0, 4-bit NF4, offline ONLY)",
+    "kaggle_run_file": "part13_teacher_generated_clean.jsonl (144,923 B, sha256=f4fe8be38fab...)",
+    "accepted_by_structural_filter": 223,
+    "rejected_by_structural_filter": 49,
+    "trained_in_part13_cell10": 217,
+    "drop_discrepancy_223_to_217": "6 rows dropped in Part 13 Cell 8 clean_record()/dedup_and_block() without per-row drop logging; exact IDs unavailable locally because JSONL resides on Kaggle/HF backup. Part 14 adds explicit per-row drop logging.",
+    "verification_statuses_defined": [
+      "generated",
+      "parsed",
+      "format_checked",
+      "fact_checked",
+      "deduplicated",
+      "leak_checked",
+      "approved",
+      "rejected"
+    ],
+    "current_status": "FORMAT_CHECKED_NOT_FACT_CHECKED",
+    "included_by_default_in_part14": false
+  },
+  "part14_local_kb": {
+    "file": "data/part14/part14_local_knowledge_kb.jsonl",
+    "entries": 92,
+    "mode_isolation": "Used strictly in SEPARATE `memory_rag` evaluation mode; never mixed silently into base-model scores!",
+    "license": "public_domain_facts (standard IUPAC/NASA/NOAA/RFC/textbook references)"
+  },
+  "eval_leakage_audit_local": {
+    "v2_varied_turns": 36,
+    "diagnostic_110_scenarios": 110,
+    "exact_overlap_v2_vs_part8_train": 0,
+    "exact_overlap_v2_vs_v1_stress": 0,
+    "near_dup_jaccard_075_v2_vs_part8_train": 0
+  },
+  "conditional_held_separate": [
+    "lin-says/everyday-english-conversations (CC-BY-4.0, human vs synthetic ESL check pending)",
+    "databricks/databricks-dolly-15k (CC-BY-SA-3.0, ShareAlike review pending)",
+    "OpenLLM-France/claire-dialogue-english-cc-by-sa (CC-BY-SA, ShareAlike review pending)",
+    "HuggingFaceTB/smoltalk (mixed synthetic, Llama-3.1-405B Magpie subsets)",
+    "zaltahir/roman-urdu-parl-clean (Apache-2.0, future Hinglish phase)"
+  ],
+  "quarantined_synthetic_excluded": [
+    "AIMadeSimpleResearch/simple-everyday-conversations (gemma-4-26b-a4b-it)",
+    "3nesdeniz/english-daily-dialogues-10k (deterministic template synthetic)",
+    "shirshatzman/flirtflip-dataset (MIT repo tag, synthetic upstream ToS unverified)"
+  ],
+  "rejected": [
+    "awsaf49/persona-chat",
+    "google/Synthetic-Persona-Chat",
+    "allenai/sciq (CC-BY-NC-3.0)",
+    "tatsu-lab/alpaca (CC-BY-NC-4.0)",
+    "HuggingFaceH4/no_robots (CC-BY-NC-4.0)",
+    "Anthropic/hh-rlhf (SFT dialogue disallowed)",
+    "ConvLab/dailydialog (CC-BY-NC-SA-4.0)",
+    "Abhishekcr448/Hinglish-Everyday-Conversations-1M (GPT-4o-mini ToS)"
+  ]
+}

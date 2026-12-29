@@ -1,0 +1,72 @@
+{
+  "manifest_version": "17.0_english_only_strict_approved",
+  "language_policy": "ENGLISH_ONLY (no Roman Hinglish, no Devanagari, no mixed English-Hinglish)",
+  "splits": {
+    "train": 2226,
+    "val": 340,
+    "test": 349
+  },
+  "train_by_source": {
+    "OpenAssistant/oasst2": 1874,
+    "OpenAssistant/oasst1": 226,
+    "bhondu_part10_user_batch_qa": 83,
+    "bhondu_part11_clean_user_batch_qa": 13,
+    "bhondu_part11_anchors": 30
+  },
+  "train_by_role": {
+    "en_multiturn": 880,
+    "en_human": 1316,
+    "en_anchor_honesty": 30
+  },
+  "train_msg_len_dist": {
+    "2": 1346,
+    "4": 868,
+    "6": 12
+  },
+  "rejection_counts": {
+    "non_en_excluded:lang_tag": 815,
+    "source_excluded:local_phase42_approved_hinglish": 725,
+    "too_verbose_oasst": 559,
+    "source_excluded:shirshatzman/flirtflip-dataset": 288,
+    "duplicate_in_split": 82,
+    "cliche_or_bare_sorry": 38,
+    "exact_overlap_or_leak": 31,
+    "near_dup_075": 8,
+    "non_en_excluded:hinglish_markers": 2,
+    "profanity_or_slur_in_assistant_target": 1
+  },
+  "excluded_unapproved_or_quarantined_packs": {
+    "data/part16/part16_pilot_conversations_draft.jsonl": {
+      "rows": 61,
+      "reason": "pending_owner_review (61/61)"
+    },
+    "data/part13/part13_skills_pack_v2.jsonl": {
+      "rows": 639,
+      "reason": "NOT_EXTERNALLY_CLEARED_PENDING_OWNER_REVIEW (639)"
+    },
+    "data/part13/part13_dpo_pairs_v2.jsonl": {
+      "rows": 98,
+      "reason": "no_record_approval_and_contains_6_hinglish_pairs (98)"
+    },
+    "data/part12/part12_anchors_en.jsonl": {
+      "rows": 138,
+      "reason": "FIRST_PARTY_ENGINEERING_ANCHOR_not_APPROVED (138)"
+    },
+    "data/part10/approved/unified_train.jsonl::flirtflip": {
+      "rows": 288,
+      "reason": "quarantined_synthetic_upstream_tos_unverified"
+    }
+  },
+  "profanity_slur_assistant_targets_removed": 1,
+  "eval_packs": {
+    "part17_en_eval_pack": 19,
+    "part17_en_unseen_pack": 10
+  },
+  "rejected_slur_sample": [
+    {
+      "id": "OpenAssistant_oasst1_f6908eb8-1a29-49",
+      "file": "data/part8/unified_train.jsonl",
+      "reason": "profanity_or_slur_in_assistant_target"
+    }
+  ]
+}
