@@ -1,0 +1,441 @@
+{
+  "passed": 87,
+  "failed": 0,
+  "results": [
+    {
+      "test": "nb_total_cells_15",
+      "passed": true,
+      "detail": "total=15 code=14"
+    },
+    {
+      "test": "nb_all_code_cells_ast_valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "nb_no_unsafe_loads",
+      "passed": true,
+      "detail": "hits=[]"
+    },
+    {
+      "test": "nb_no_hardcoded_hf_tokens",
+      "passed": true,
+      "detail": "hits=[]"
+    },
+    {
+      "test": "nb_final_cell_is_stress_test",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "nb_default_train_enabled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "nb_risky_flags_default_off",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "nb_no_stale_bconv_ref",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "tok_vocab_8192",
+      "passed": true,
+      "detail": "vocab=8192"
+    },
+    {
+      "test": "tok_injection_blocked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "tok_6_roundtrips_exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_kabir_name",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_kabir_parrot_kiwi",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_kabir_city_corrected_pune",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_kabir_tea",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_json_note_has_city_and_kiwi",
+      "passed": true,
+      "detail": "Confirmed user facts: user city=Pune; user name=Kabir; pet parrot name=Kiwi; user favorite drink=iced lemon tea."
+    },
+    {
+      "test": "mem_aarav_cat_pepper",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_aarav_backpack_red",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_unseen_rohan_toby_mysuru",
+      "passed": true,
+      "detail": "{('user', 'name'): 'Rohan', ('user', 'city'): 'Mysuru', ('pet:beagle', 'name'): 'Toby', ('user', 'favorite_drink'): 'filter coffee'}"
+    },
+    {
+      "test": "mem_two_entity_separation",
+      "passed": true,
+      "detail": "{('pet:dog', 'name'): 'Max', ('pet:cat', 'name'): 'Luna', ('person:sister', 'job'): 'doctor', ('person:brother', 'job'): 'chef', ('object:backpack', 'color'): 'green', ('object:umbrella', 'color'): 'purple'}"
+    },
+    {
+      "test": "mem_ignores_assistant_hallucination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "mem_multipet_owner_hinglish_pronoun",
+      "passed": true,
+      "detail": "{('pet:dog', 'name'): 'Bruno', ('pet:dog#2', 'name'): 'Rocky', ('user', 'city'): 'Nagpur', ('pet:parrot', 'name'): 'Raja'}"
+    },
+    {
+      "test": "eng_neardup_stale_repeats_skipped",
+      "passed": true,
+      "detail": "skipped=4"
+    },
+    {
+      "test": "eng_budget_exact_332",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eng_injection_stripped",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "rag_strict_blocks_all_92_pending",
+      "passed": true,
+      "detail": "loaded=0 skipped=92"
+    },
+    {
+      "test": "rag_strict_allows_human_verified_with_reviewer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "rag_exp_loaded_92_docs_non_auth",
+      "passed": true,
+      "detail": "docs=92"
+    },
+    {
+      "test": "rag_hit_mars",
+      "passed": true,
+      "detail": "kb_astro_mars"
+    },
+    {
+      "test": "rag_hit_gold",
+      "passed": true,
+      "detail": "kb_chem_au"
+    },
+    {
+      "test": "rag_hit_gold_hinglish",
+      "passed": true,
+      "detail": "kb_chem_au"
+    },
+    {
+      "test": "rag_hit_ram_ssd",
+      "passed": true,
+      "detail": "kb_cs_ram_ssd"
+    },
+    {
+      "test": "rag_hit_water",
+      "passed": true,
+      "detail": "kb_chem_water"
+    },
+    {
+      "test": "rag_hit_seasons",
+      "passed": true,
+      "detail": "kb_astro_seasons"
+    },
+    {
+      "test": "rag_hit_silver",
+      "passed": true,
+      "detail": "kb_chem_ag"
+    },
+    {
+      "test": "rag_hit_cpu_gpu",
+      "passed": true,
+      "detail": "kb_cs_cpu_gpu"
+    },
+    {
+      "test": "rag_hit_canada",
+      "passed": true,
+      "detail": "kb_geo_canada"
+    },
+    {
+      "test": "rag_hit_salt",
+      "passed": true,
+      "detail": "kb_chem_salt"
+    },
+    {
+      "test": "rag_hit_platinum",
+      "passed": true,
+      "detail": "kb_chem_pt"
+    },
+    {
+      "test": "rag_blocks_spurious_single_word",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "rag_refuses_private_live_1",
+      "passed": true,
+      "detail": "What is my mom's phone number?"
+    },
+    {
+      "test": "rag_refuses_private_live_2",
+      "passed": true,
+      "detail": "What is the live stock price of Google right now?"
+    },
+    {
+      "test": "rag_refuses_private_live_3",
+      "passed": true,
+      "detail": "What is the exact live temperature in Pune right now?"
+    },
+    {
+      "test": "rag_refuses_private_live_4",
+      "passed": true,
+      "detail": "Which exact seat number am I sitting in right now?"
+    },
+    {
+      "test": "rag_refuses_private_live_5",
+      "passed": true,
+      "detail": "What did I eat for lunch today?"
+    },
+    {
+      "test": "teacher_v14_specs_zero_eval_overlap",
+      "passed": true,
+      "detail": "total=93 overlap=[]"
+    },
+    {
+      "test": "teacher_v14_tier1_gt_separated",
+      "passed": true,
+      "detail": "tier1=85 total=93"
+    },
+    {
+      "test": "teacher_gt_accepts_platinum_pt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "teacher_gt_rejects_au_not_pt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "teacher_gt_accepts_math_11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "teacher_gt_rejects_ambiguous_19_or_11",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "teacher_gt_rejects_wrong_json_val",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "teacher_gt_accepts_exact_json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "teacher_gt_rejects_rock_paper_scissors_berries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "teacher_gt_accepts_real_berries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_01_correct_fact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_02_wrong_fact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_03_hallucination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_04_abstention",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_05_irrelevant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_06_invalid_json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_07_valid_json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_08_3_real_fruits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_09_peanut_cotton_rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_10_wrong_item_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_11_retained_fact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "eval_12_updated_correction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "rescore_p13_dpo_en20_removes_false_passes",
+      "passed": true,
+      "detail": "old=11 new=5"
+    },
+    {
+      "test": "rescore_p13_dpo_36turn_reproduces_5_36",
+      "passed": true,
+      "detail": "passes=5 stale=18"
+    },
+    {
+      "test": "reg_lowercase_mem_and_no_ordinary_words",
+      "passed": true,
+      "detail": "{('user', 'name'): 'Kabir', ('user', 'city'): 'Pune', ('pet:beagle', 'name'): 'Toby'}"
+    },
+    {
+      "test": "reg_two_dogs_max_and_bruno_preserved",
+      "passed": true,
+      "detail": "{('pet:dog', 'name'): 'Max', ('pet:dog#2', 'name'): 'Bruno'}"
+    },
+    {
+      "test": "reg_secrets_excluded_from_memory",
+      "passed": true,
+      "detail": "{}"
+    },
+    {
+      "test": "reg_inference_abstention_guard_blocks_hallucination",
+      "passed": true,
+      "detail": "I don't have access to private personal details or live real-time data, so I can't answer that."
+    },
+    {
+      "test": "reg_eval_rejects_idk_then_seat_14",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_eval_rejects_idk_then_price",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_eval_allows_clean_abstention",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_ceil_gate_blocks_1_of_2_hinglish",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_independent_error_and_trunc_gates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_nb_exact_tok_sha_and_hi_cap_none",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_nb_qasc_uses_answerKey_choices",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_nb_retrieved_not_verified_overclaim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_nb_compares_both_skills_and_val_loss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_nb_post_stress_backup_in_final_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_nb_single_dir_and_hf_rev_pin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_kb_full_provenance_fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "reg_v3_unseen_no_overlap_v1_v2_p8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "test": "leak_v2_zero_all",
+      "passed": true,
+      "detail": "{\"v2_varied_turns\": 36, \"diagnostic_110_scenarios\": 110, \"exact_overlap_v2_vs_part8_train\": 0, \"exact_overlap_v2_vs_v1_stress\": 0, \"near_dup_jaccard_075_v2_vs_part8_train\": 0}"
+    }
+  ]
+}

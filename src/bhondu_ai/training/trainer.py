@@ -71,10 +71,10 @@ def build_optimizer(model: nn.Module, config: ProjectConfig) -> torch.optim.Adam
     decay_params: list[nn.Parameter] = []
     no_decay_params: list[nn.Parameter] = []
 
-    for param in model.parameters():
+    for name, param in model.named_parameters():
         if not param.requires_grad:
             continue
-        if param.ndim >= 2:
+        if param.ndim >= 2 and "embedding" not in name and "tok_emb" not in name:
             decay_params.append(param)
         else:
             no_decay_params.append(param)
@@ -170,6 +170,7 @@ class Trainer:
         total_loss_sum = 0.0
         total_tokens_for_loss = 0
         tokens_processed = 0
+        ignore_index = self.pad_token_id if self.pad_token_id is not None else -100
 
         for input_ids, targets in micro_batches:
             input_ids = input_ids.to(self.device, non_blocking=(self.device.type == "cuda"))
@@ -191,42 +192,49 @@ class Trainer:
             else:
                 scaled_loss.backward()
 
-            batch_tokens = int(targets.numel())
-            total_loss_sum += float(loss.detach().cpu().item()) * batch_tokens
-            total_tokens_for_loss += batch_tokens
+            batch_tokens = int((targets != ignore_index).sum().item())
+            if batch_tokens > 0:
+                total_loss_sum += float(loss.detach().cpu().item()) * batch_tokens
+                total_tokens_for_loss += batch_tokens
 
             if not torch.isfinite(loss.detach()):
                 raise FloatingPointError(
                     f"Non-finite training loss at step {self.global_step}: {loss.item()}"
                 )
 
-        if any(
-            param.grad is not None and not torch.isfinite(param.grad).all()
-            for param in self.model.parameters()
-        ):
-            raise FloatingPointError(f"Non-finite gradient at step {self.global_step}")
+        if self.scaler.is_enabled():
+            self.scaler.unscale_(self.optimizer)
+        else:
+            if any(
+                param.grad is not None and not torch.isfinite(param.grad).all()
+                for param in self.model.parameters()
+            ):
+                raise FloatingPointError(f"Non-finite gradient at step {self.global_step}")
 
         grad_norm = 0.0
         if self.config.training.grad_clip > 0.0:
-            if self.scaler.is_enabled():
-                self.scaler.unscale_(self.optimizer)
             grad_norm = float(torch.nn.utils.clip_grad_norm_(
                 self.model.parameters(),
                 self.config.training.grad_clip,
             ).detach().cpu().item())
 
+        current_lr = float(self.optimizer.param_groups[0]["lr"])
+        step_skipped = False
         if self.scaler.is_enabled():
+            old_scale = self.scaler.get_scale()
             self.scaler.step(self.optimizer)
             self.scaler.update()
+            # Per PyTorch AMP docs: skip lr_scheduler.step() when GradScaler skipped optimizer.step().
+            step_skipped = self.scaler.get_scale() < old_scale
         else:
             self.optimizer.step()
 
-        current_lr = float(self.optimizer.param_groups[0]["lr"])
-        self.scheduler.step()
+        if not step_skipped:
+            self.scheduler.step()
         self.global_step += 1
         self.total_tokens_seen += tokens_processed
 
-        mean_loss = total_loss_sum / float(total_tokens_for_loss)
+        mean_loss = total_loss_sum / float(max(1, total_tokens_for_loss))
         self._last_grad_norm = grad_norm
         return mean_loss, tokens_processed, current_lr
 
@@ -265,9 +273,10 @@ class Trainer:
                 raise FloatingPointError(
                     f"Non-finite validation loss at step {self.global_step}: {loss.item()}"
                 )
-            batch_tokens = int(targets.numel())
-            total_loss_sum += float(loss.detach().cpu().item()) * batch_tokens
-            total_tokens += batch_tokens
+            batch_tokens = int((targets != (self.pad_token_id if self.pad_token_id is not None else -100)).sum().item())
+            if batch_tokens > 0:
+                total_loss_sum += float(loss.detach().cpu().item()) * batch_tokens
+                total_tokens += batch_tokens
             batches_evaluated += 1
 
         if batches_evaluated == 0:

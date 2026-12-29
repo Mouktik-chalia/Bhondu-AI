@@ -283,6 +283,7 @@ def generate_tokens(
     model.eval()
     stopped_on_eos = False
 
+    prompt_len = input_ids.size(1)
     try:
         with torch.inference_mode():
             for _ in range(max_new_tokens):
@@ -294,8 +295,11 @@ def generate_tokens(
                 outputs = model(cond_ids)
                 logits = outputs[0] if isinstance(outputs, tuple) else outputs
                 next_logits = logits[:, -1, :]
-                next_logits = _apply_repetition_penalty(next_logits, input_ids, repetition_penalty)
-                next_logits = _ban_repeated_ngrams(next_logits, input_ids, no_repeat_ngram_size)
+                # Penalize ONLY generated tokens so user prompt words/facts are never suppressed.
+                generated_ids = input_ids[:, prompt_len:]
+                if generated_ids.size(1) > 0:
+                    next_logits = _apply_repetition_penalty(next_logits, generated_ids, repetition_penalty)
+                    next_logits = _ban_repeated_ngrams(next_logits, generated_ids, no_repeat_ngram_size)
                 if valid_vocab_size is not None and valid_vocab_size < next_logits.size(-1):
                     next_logits = next_logits.clone()
                     next_logits[:, valid_vocab_size:] = float("-inf")
@@ -309,7 +313,7 @@ def generate_tokens(
                 )
                 input_ids = torch.cat([input_ids, next_token], dim=1)
 
-                generated_count = input_ids.size(1) - (prompt_ids.size(1) if isinstance(prompt_ids, torch.Tensor) and prompt_ids.ndim == 2 else len(prompt_ids))
+                generated_count = input_ids.size(1) - prompt_len
                 stopped_sequence = any(len(seq) and input_ids.size(1) >= len(seq) and input_ids[0, -len(seq):].tolist() == list(seq) for seq in (stop_token_sequences or []))
                 if generated_count >= min_new_tokens and eos_token_id is not None and bool(torch.all(next_token == eos_token_id).item()):
                     stopped_on_eos = True

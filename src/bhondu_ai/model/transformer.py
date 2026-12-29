@@ -61,7 +61,11 @@ class CausalSelfAttention(nn.Module):
             key_mask = attention_mask.to(dtype=torch.bool).view(batch_size, 1, 1, seq_len)
             scores = scores.masked_fill(~key_mask, float("-inf"))
 
-        weights = F.softmax(scores, dim=-1)
+        # Prevent NaN when an entire query row is masked out (all keys -inf).
+        all_masked = ~torch.isfinite(scores).any(dim=-1, keepdim=True)
+        safe_scores = torch.where(all_masked, torch.zeros_like(scores), scores)
+        weights = F.softmax(safe_scores, dim=-1)
+        weights = weights.masked_fill(all_masked, 0.0)
         weights = self.attn_dropout(weights)
 
         attn_out = weights @ v
@@ -200,8 +204,8 @@ class BhonduTransformerLM(nn.Module):
                 )
             ignore_index = pad_token_id if pad_token_id is not None else -100
             loss = F.cross_entropy(
-                logits.view(batch_size * seq_len, self.config.vocab_size),
-                targets.view(batch_size * seq_len),
+                logits.reshape(batch_size * seq_len, self.config.vocab_size),
+                targets.reshape(batch_size * seq_len),
                 ignore_index=ignore_index,
             )
 

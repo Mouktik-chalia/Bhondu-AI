@@ -1,0 +1,248 @@
+{
+  "validated_at": "2026-12-27T10:51:21.311060+00:00",
+  "environment": "Windows Python 3.11.9 (torch/CUDA NOT installed locally)",
+  "passed": 36,
+  "failed": 0,
+  "p12_en20_strict_p13_rescore": {
+    "parent_part9_80m": {
+      "strict_p13_passed": 4,
+      "strict_p13_pct": 20.0,
+      "cliches": 6,
+      "hallucinations": 7,
+      "passed_ids": [
+        "en20_02",
+        "en20_04",
+        "en20_10",
+        "en20_12"
+      ]
+    },
+    "part11_best": {
+      "strict_p13_passed": 5,
+      "strict_p13_pct": 25.0,
+      "cliches": 6,
+      "hallucinations": 6,
+      "passed_ids": [
+        "en20_02",
+        "en20_04",
+        "en20_06",
+        "en20_09",
+        "en20_10"
+      ]
+    },
+    "part12_sft_best": {
+      "strict_p13_passed": 4,
+      "strict_p13_pct": 20.0,
+      "cliches": 4,
+      "hallucinations": 9,
+      "passed_ids": [
+        "en20_02",
+        "en20_04",
+        "en20_10",
+        "en20_17"
+      ]
+    },
+    "part12_dpo_candidate": {
+      "strict_p13_passed": 5,
+      "strict_p13_pct": 25.0,
+      "cliches": 4,
+      "hallucinations": 9,
+      "passed_ids": [
+        "en20_03",
+        "en20_04",
+        "en20_06",
+        "en20_09",
+        "en20_10"
+      ]
+    }
+  },
+  "not_tested_locally": [
+    "PyTorch BhonduLLM forward/backward & RMSNorm FP32 CUDA autocast",
+    "GradScaler overflow skip behavior on real T4 GPU",
+    "KV-cache numerical equivalence on CUDA FP16",
+    "Live HF dataset fetches (FineWeb-Edu, Aya, QASC, CommonsenseQA)",
+    "Full Stage 0 CPT, Stage 1/2 SFT, DPO, Eval-210, Stress-Test-36 GPU execution",
+    "Private Hugging Face backup upload"
+  ],
+  "checks": [
+    {
+      "check": "nb_json_and_count",
+      "status": "PASS",
+      "detail": "cells=19 (1 md + 18 code)"
+    },
+    {
+      "check": "no_empty_cells",
+      "status": "PASS",
+      "detail": "all non-empty"
+    },
+    {
+      "check": "all_18_cells_ast_valid",
+      "status": "PASS",
+      "detail": "18/18 parsed"
+    },
+    {
+      "check": "final_cell_is_stress_test",
+      "status": "PASS",
+      "detail": "Cell 18 is final cell with 36-turn + interactive chat"
+    },
+    {
+      "check": "no_self_rating_in_final_cell_prompt",
+      "status": "PASS",
+      "detail": "verified no self-rating prompt"
+    },
+    {
+      "check": "no_unsafe_weights_only_false",
+      "status": "PASS",
+      "detail": "0 occurrences"
+    },
+    {
+      "check": "no_unsafe_strict_false",
+      "status": "PASS",
+      "detail": "0 occurrences"
+    },
+    {
+      "check": "no_hardcoded_hf_token",
+      "status": "PASS",
+      "detail": "0 hardcoded tokens"
+    },
+    {
+      "check": "persona_chat_not_fetched",
+      "status": "PASS",
+      "detail": "0 fetches in Cell 8"
+    },
+    {
+      "check": "synthetic_excluded_default",
+      "status": "PASS",
+      "detail": "False"
+    },
+    {
+      "check": "lin_says_conditional_default_off",
+      "status": "PASS",
+      "detail": "False"
+    },
+    {
+      "check": "training_enabled_default",
+      "status": "PASS",
+      "detail": "TRAIN / True"
+    },
+    {
+      "check": "baseline_decoding_locked_p12",
+      "status": "PASS",
+      "detail": "exact P12 baseline locked, no sweep cycle"
+    },
+    {
+      "check": "step1_lock_fix_present",
+      "status": "PASS",
+      "detail": "dual selection + post-warmup guard"
+    },
+    {
+      "check": "dpo_length_norm_and_dpop_present",
+      "status": "PASS",
+      "detail": "length-norm + DPOP + NLL"
+    },
+    {
+      "check": "reshape_fix_present",
+      "status": "PASS",
+      "detail": "reshape-safe loss"
+    },
+    {
+      "check": "rmsnorm_fp32_present",
+      "status": "PASS",
+      "detail": "FP32 internal RMSNorm"
+    },
+    {
+      "check": "gradscaler_skip_guard_present",
+      "status": "PASS",
+      "detail": "overflow-safe step tracking"
+    },
+    {
+      "check": "adamw_grouped_present",
+      "status": "PASS",
+      "detail": "norm/emb no weight decay"
+    },
+    {
+      "check": "hf_token_cell1_present",
+      "status": "PASS",
+      "detail": "Cell 1 secret loader"
+    },
+    {
+      "check": "fineweb_disclosure_present",
+      "status": "PASS",
+      "detail": "classifier disclosed"
+    },
+    {
+      "check": "tok_8k_vocab_and_special",
+      "status": "PASS",
+      "detail": "vocab=8192, pad=0, eos=1"
+    },
+    {
+      "check": "tok_roundtrip_exact",
+      "status": "PASS",
+      "detail": "exact match (29 toks)"
+    },
+    {
+      "check": "tok_injection_guard",
+      "status": "PASS",
+      "detail": "no special IDs 0..3 leaked ([108, 109, 36, 64, 128, 680]...)"
+    },
+    {
+      "check": "conv_trunc_16turns",
+      "status": "PASS",
+      "detail": "tokens=327/332, dropped=24, valid_roles=True"
+    },
+    {
+      "check": "conv_prompt_injection_blocked",
+      "status": "PASS",
+      "detail": "assistant_header_count=1, eos_in_prompt=False"
+    },
+    {
+      "check": "conv_stop_token_strip",
+      "status": "PASS",
+      "detail": "'Your dog is Bruno.' (stop_token:<|user|>)"
+    },
+    {
+      "check": "stress36_protocol_valid",
+      "status": "PASS",
+      "detail": "36 unique turns, v1.0.0, 0 self-rating prompts"
+    },
+    {
+      "check": "stress36_plumbing_smoke",
+      "status": "PASS",
+      "detail": "36 turns processed cleanly, max_ptok=331/332"
+    },
+    {
+      "check": "eval_ideal_20_of_20",
+      "status": "PASS",
+      "detail": "20/20 (failures=[])"
+    },
+    {
+      "check": "eval_catches_self_rating",
+      "status": "PASS",
+      "detail": "blocked"
+    },
+    {
+      "check": "eval_json_check",
+      "status": "PASS",
+      "detail": "valid accepted, prose rejected"
+    },
+    {
+      "check": "p12_executed_en20_rescored",
+      "status": "PASS",
+      "detail": "{\"parent_part9_80m\": {\"strict_p13_passed\": 4, \"strict_p13_pct\": 20.0, \"cliches\": 6, \"hallucinations\": 7, \"passed_ids\": [\"en20_02\", \"en20_04\", \"en20_10\", \"en20_12\"]}, \"part11_best\": {\"strict_p13_passed\": 5, \"strict_p13_pct\": 25.0, \"cliches\": 6, \"hallucinations\": 6, \"passed_ids\": [\"en20_02\", \"en20_04\", \"en20_06\", \"en20_09\", \"en20_10\"]}, \"part12_sft_best\": {\"strict_p13_passed\": 4, \"strict_p13_pct\": 20.0, \"cliches\": 4, \"hallucinations\": 9, \"passed_ids\": [\"en20_02\", \"en20_04\", \"en20_10\", \"en20_17\"]}, \"part12_dpo_candidate\": {\"strict_p13_passed\": 5, \"strict_p13_pct\": 25.0, \"cliches\": 4, \"hallucinations\": 9, \"passed_ids\": [\"en20_03\", \"en20_04\", \"en20_06\", \"en20_09\", \"en20_10\"]}}"
+    },
+    {
+      "check": "cell8_cleaner_real_part8",
+      "status": "PASS",
+      "detail": "kept=2725/3300 | stats={'bold_stripped': 109, 'too_verbose_drop': 559, 'cliche_or_disclaimer_drop': 16}"
+    },
+    {
+      "check": "zero_leakage_skills_and_dpo_v2",
+      "status": "PASS",
+      "detail": "skills=639 (ov=0), dpo=98 (ov=0)"
+    },
+    {
+      "check": "backups_and_history_preserved",
+      "status": "PASS",
+      "detail": "backups=5, historical_nbs_intact=True"
+    }
+  ]
+}

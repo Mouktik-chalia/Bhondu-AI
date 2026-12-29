@@ -53,6 +53,7 @@ def evaluate_model(
     device: str | torch.device | None = None,
     max_batches: int | None = None,
     amp_dtype: torch.dtype | None = None,
+    pad_token_id: int | None = None,
 ) -> EvaluationResult:
     """Evaluate ``model`` over ``dataloader`` without computing gradients.
 
@@ -93,7 +94,8 @@ def evaluate_model(
                     target_device,
                     non_blocking=(target_device.type == "cuda"),
                 )
-                batch_tokens = int(targets.numel())
+                ignore_index = pad_token_id if pad_token_id is not None else -100
+                batch_tokens = int((targets != ignore_index).sum().item())
                 if batch_tokens == 0:
                     continue
 
@@ -103,7 +105,10 @@ def evaluate_model(
                     else nullcontext()
                 )
                 with autocast_ctx:
-                    _, loss = model(input_ids, targets=targets)
+                    try:
+                        _, loss = model(input_ids, targets=targets, pad_token_id=pad_token_id)
+                    except TypeError:
+                        _, loss = model(input_ids, targets=targets)
 
                 if loss is None:
                     raise RuntimeError("Model returned loss=None when targets were provided.")

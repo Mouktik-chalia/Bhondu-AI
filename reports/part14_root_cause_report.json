@@ -1,0 +1,63 @@
+{
+  "report_version": "14.0",
+  "generated_at": "2026-12-28",
+  "source_artifact": "bhondu-ai_(3).ipynb (Part 13 executed Kaggle notebook, RUN_ID=bhondu_v1_part13_20261227_105353, Tesla T4 CC 7.5)",
+  "verified_part13_baselines": {
+    "part9_best_1445d195": {"en20_p13_spec": "3/20 (15.0%)", "inloop20": "0/20", "eval210_p13": "28/151 (18.5%)", "en_ppl": 11.53, "hi_ppl": 50.35},
+    "part11_best_4af45392": {"en20_p13_spec": "6/20 (30.0%)", "inloop20": "4/20", "eval210_p13": "38/151 (25.2%)", "en_ppl": 11.66, "hi_ppl": 42.24},
+    "part12_sft_best_d009e7dc": {"en20_p13_spec": "4/20 (20.0%)", "inloop20": "0/20", "eval210_p13": "24/151 (15.9%)", "en_ppl": 11.53, "hi_ppl": 50.33},
+    "part12_dpo_d6f345a3": {"en20_p13_spec": "3/20 (15.0%)", "inloop20": "2/20", "en_ppl": 11.54, "hi_ppl": 50.08},
+    "part13_sft_best_6e20f428": {"en20_p13_spec": "10/20 (50.0%)", "inloop20": "7/20 (35.0%)", "eval210_p13": "64/151 (42.4%)", "en_ppl": 11.89, "hi_ppl": 48.36},
+    "part13_dpo_6c9af2a2": {"en20_p13_spec": "11/20 (55.0%)", "en20_p14_strict_rescore": "5/20 (25.0%)", "inloop20": "5/20 (25.0%)", "eval210_p13": "68/151 (45.0%)", "stress36_v1": "5/36 (13.9%)", "stress36_stale_repeats": 18, "en_ppl": 11.92, "hi_ppl": 48.05}
+  },
+  "confirmed_root_causes": [
+    {
+      "id": "RC1",
+      "category": "context_window_truncation",
+      "evidence": "scripts/bhondu_conversation.py: prompt_budget = block_size(512) - max_new_tokens(180) = 332. By st_10 (ptok=311, drop=2), st_03 (Kabir/Jaipur/Kiwi/iced lemon tea) was dropped from prompt; by st_36, drop=54.",
+      "severity": "CRITICAL",
+      "part14_fix": "StructuredSessionMemory (application layer, separately benchmarked!) retains user-only entity-separated facts and corrections outside the 332-token tail window."
+    },
+    {
+      "id": "RC2",
+      "category": "induction_head_stale_turn_poisoning",
+      "evidence": "Occurred even at drop=0! Bruno/Mango T03 repeated 'Your dog's name is Bruno.'; 10-turn repeated 'Your cat's name is Pune.' 4x; 36-turn v1 repeated 'Ca' (3x, drop=0), 'You are Kabir's name in Jaipur.' (7x), 'Mumbai's phone number is Google.' (6x), 'Baata hai.' (4x), 'Good luck!' (3x); total stale_repeats=18/36.",
+      "severity": "CRITICAL",
+      "part14_fix": "ConversationEngineV14._filter_stale_history() omits repeated short assistant replies from prior model context (transcript preserved intact!), plus Part 14 SFT upsamples genuine human multi-turn dialogues 2x and drops low-entropy spam."
+    },
+    {
+      "id": "RC3",
+      "category": "cpt_regression_and_replay_bug",
+      "evidence": "Part 13 FineWeb-Edu CPT (150 steps, 2400 blocks, ~1.23M tokens) worsened BOTH val_en (2.4194 -> 2.4265, +0.0071) and val_hi (3.9164 -> 3.9453, +0.0289), yet was marked ACCEPTED due to loose +0.15 EN-only slack. Replay bug hardcoded g == ga_c - 1 (25% instead of 20%).",
+      "severity": "HIGH",
+      "part14_fix": "RUN_CPT_ABLATION=False by default. When enabled, stochastic replay matches replay_frac=0.20 and strict rollback triggers unless post_en < pre_en AND post_hi <= pre_hi."
+    },
+    {
+      "id": "RC4",
+      "category": "sft_overfitting_and_low_entropy_spam",
+      "evidence": "Part 13 stage1 train loss 2.269 -> 1.598 while val_en rose 2.419 -> 2.448; stage2 train loss 1.607 -> 1.087 while val_en rose 2.448 -> 2.460. Pending part13_skills_pack_v2 (639 rows, avg 8.3 words) contained 25x 'Got it.' + 25x 'Okay, added those.' repeated 3x * 3 epochs = 225 identical 2-word gradient updates. teacher_sft (217 trained vs 223 accepted; 6 dropped without per-row log) was unverified for factuality.",
+      "severity": "CRITICAL",
+      "part14_fix": "INCLUDE_PENDING_SKILLS_PACK=False and INCLUDE_UNVERIFIED_TEACHER_SFT=False by default; gentle LR 1.5e-5 over 1.2 epochs on approved human-origin corpora; LOW_ENTROPY_SPAM_RE drops spam replies; explicit per-row DROP_LOG added."
+    },
+    {
+      "id": "RC5",
+      "category": "dpo_degradation",
+      "evidence": "Part 13 DPO (98 pairs, 196 steps, wins 48->76/98) raised val_en (2.4471 -> 2.4511), dropped INLOOP-20 (7/20 -> 5/20), shrank replies (avg chosen 9.7 words), and collapsed on 36-turn v1 (5/36).",
+      "severity": "HIGH",
+      "part14_fix": "RUN_EXPERIMENTAL_DPO=False by default until diverse, verified preference data is built."
+    },
+    {
+      "id": "RC6",
+      "category": "evaluator_contradiction_and_false_passes",
+      "evidence": "Part 13 printed 'Hallucination Rate: 3/151 (2.0%)' (failures) alongside breakdown 'hallucination_rate: 16/30 (53.3%)' (passes). EN-20 passed 6 defective DPO answers ('Peanut, Pistachio, Cotton', 'Sleeping outside is a good way to stay dry', 'don't know your current day', 'live radio', 'live food or drinks', 'Sad, huh? A job interview is like a chatbot.'). Re-score with Part 14 strict evaluator: 11/20 -> 5/20.",
+      "severity": "HIGH",
+      "part14_fix": "part14_evaluation.py cleanly separates hallucination_failures vs abstention_passes vs wrong_premise_resistance_passes, adds COMMON_FRUITS check, extra false-positive forbids, and strict multi-category release gates (corrections requires 100%, total >= 27/36)."
+    }
+  ],
+  "proven_clean_components": [
+    "BhonduLLM 80,898,560-param forward & KV-cache (max_abs_logit_diff = 6.676e-06 on T4)",
+    "RMSNorm float32-internal stability",
+    "ByteBPETokenizer allow_special_tokens=False injection guard & 6/6 exact round-trips",
+    "strip_stop_tokens & weights_only=True strict checkpoint serialization"
+  ]
+}

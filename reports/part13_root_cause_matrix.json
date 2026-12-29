@@ -1,0 +1,86 @@
+{
+  "matrix_version": "13.0",
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "id": "rc_01",
+      "failure_pattern": "Part 12 SFT best.pt produced outputs nearly identical to parent_part9_80m (EN-20 strict 4/20 vs 4/20)",
+      "system_component": "Training checkpoint selection & validation split (Part 12 Cell 7)",
+      "evidence": "Executed bhondu-ai (1).ipynb Cell 7: NEW BEST saved at step 1/409 (lr=6.25e-7, bal=2.7921); steps 40-409 got bal=2.8048-2.7978 and were all discarded; Stage 2 early-stopped without saving.",
+      "classification": "CONFIRMED_REQUIRED_FIX",
+      "research_ref": "src_lima",
+      "fix_implemented": "Post-warmup gate (step_i >= warm_steps) + dual checkpoint saving (best_val_loss.pt & best_skills.pt) selecting on held-out INLOOP-20 skill score with bounded EN/HI PPL regression guard.",
+      "validation": "validate_part13.py: step1_lock_fix_present PASS (GPU execution pending Kaggle)."
+    },
+    {
+      "id": "rc_02",
+      "failure_pattern": "Red Planet not identified as Mars; Gold symbol not Au; RAM confused with proteins/AI; SSD explanation wrong",
+      "system_component": "Pretraining token budget & SFT data share + Stage 0 CPT crash",
+      "evidence": "part8/unified_train.jsonl has gold_au=0; Part 11 Cell 6 CPT crashed with RuntimeError (.view on non-contiguous slice) so 0 CPT ran; Part 12 anchors were only 3,123/1,120,334 supervised tokens (0.28%).",
+      "classification": "STRONGLY_SUPPORTED_IMPROVEMENT",
+      "research_ref": "src_chinchilla, src_smollm2, src_lima, src_fineweb_edu",
+      "fix_implemented": "Fixed .reshape(-1); enabled Stage 0 Educational CPT on ODC-BY FineWeb-Edu (sample-10BT, int_score>=3, 20% replay, auto-rollback); expanded diverse v2 skills pack to 639 rows at 1.85x weight & 3x repeat (~20-40% share).",
+      "validation": "reshape_fix_present & zero_leakage_skills_and_dpo_v2 PASS (GPU improvement pending Kaggle)."
+    },
+    {
+      "id": "rc_03",
+      "failure_pattern": "Loss of personal facts (dog Bruno, mango juice, Arjun/football, Japan/sister) & cross-turn Mars carryover into fruit/weather turns",
+      "system_component": "Conversation truncation, deployed app.py history drop, prompt repetition penalty, multi-turn training coverage",
+      "evidence": "bhondu-hf-space/app.py line 259 dropped history entirely; Part 12 Cell 9/10 sliced raw tokens [-(block_size-160):] mid-<|user|> and mismatched generate_kv room (352 vs 332); src/generation/generator.py penalized prompt tokens; Part 12 Cell 9 showed Mars leaking into Turns 4 & 7.",
+      "classification": "CONFIRMED_REQUIRED_FIX",
+      "research_ref": "src_multiturn_lost",
+      "fix_implemented": "Created bhondu_conversation.py with turn-boundary truncation, unified block_size-max_new_tokens budget, injection guard, full stop-token stripping; fixed app.py history + generator.py generated-only penalty; added distractor-interleaved multi-turn recall & correction training examples.",
+      "validation": "conv_trunc_16turns, conv_prompt_injection_blocked, conv_stop_token_strip, stress36_plumbing_smoke PASS."
+    },
+    {
+      "id": "rc_04",
+      "failure_pattern": "3-fruit request produced 16-22 numbered items; JSON failed; sentence limits ignored; greetings/goodbyes unnatural",
+      "system_component": "Training data distribution (OASST length & format sparsity) + weak validators",
+      "evidence": "part8/unified_train.jsonl has comma_list_mentions=2, json_mentions=22, assistant median=514 chars / p90=1,509 chars; Part 12 Cell 11 passed 'Say goodbye to the sun' and 'Los Angeles, France'.",
+      "classification": "CONFIRMED_REQUIRED_FIX",
+      "research_ref": "src_ifeval, src_lima",
+      "fix_implemented": "Capped extreme OASST essays at 1,400 chars (dropped 559 bloated rows); added diverse comma/JSON/bullet/sentence/word examples in skills_pack_v2; built strict part13_evaluation.py catching Part 12 false positives.",
+      "validation": "eval_ideal_20_of_20 PASS, cell8_cleaner_real_part8 PASS, p12_executed_en20_rescored exposed true 4/20 & 5/20 baselines."
+    },
+    {
+      "id": "rc_05",
+      "failure_pattern": "Live temperature/stock values invented; unknown personal info fabricated; irrelevant 'my website' / 'I'm sorry, but I don't have the ability' disclaimers",
+      "system_component": "Missing abstention training + incomplete BAD_ASST_RE filter",
+      "evidence": "part8/unified_train.jsonl had 89 assistant disclaimer hits while Part 12 BAD_ASST_RE dropped only 9; Part 12 Cell 9 answered 'information on my website' 3 times and invented $1.50 Apple stock / 78F NY temp.",
+      "classification": "CONFIRMED_REQUIRED_FIX",
+      "research_ref": "src_kalai_halluc, src_rtuning",
+      "fix_implemented": "Expanded BAD_ASST_RE (dropped 16 rows in part8); added 57 honesty/abstention rows + parallel DPO rejections in skills_pack_v2 and dpo_pairs_v2; enforced zero self-rating detector.",
+      "validation": "cell8_cleaner_real_part8 & eval_catches_self_rating PASS."
+    },
+    {
+      "id": "rc_06",
+      "failure_pattern": "Simple Roman Hinglish greetings received 'Certainly!' or unnatural English; unreliable language switching",
+      "system_component": "Tokenizer fertility asymmetry + low Roman Hinglish SFT share (8 rows in P12)",
+      "evidence": "Measured tokenizer_8k.json: Hinglish 2.27-2.81 tok/word (1/14 common words in vocab) vs EN 1.18-1.35 tok/word (9/14); Part 12 skills pack had only 8 Hinglish rows and hi_retention_cap=280.",
+      "classification": "STRONGLY_SUPPORTED_IMPROVEMENT",
+      "research_ref": "src_petrov_tok",
+      "fix_implemented": "Preserved tokenizer_8k.json for checkpoint compatibility (logged 16K bilingual tokenizer as V2 root fix); raised hi_retention_cap to 480 with 1.10x weight; added 43 Roman Hinglish + 8 mixed EN<->HI switching rows (zero Devanagari).",
+      "validation": "tok_8k_vocab_and_special, tok_roundtrip_exact, zero_leakage_skills_and_dpo_v2 PASS."
+    },
+    {
+      "id": "rc_07",
+      "failure_pattern": "DPO shifted style unevenly ('I'm so sorry to hear that... as a language model' on en20_02; 'Say goodbye to the sun' on en20_20)",
+      "system_component": "DPO loss formulation (Part 12 Cell 8)",
+      "evidence": "Part 12 Cell 8 used unnormalized SUM log-prob in FP32 without length normalization or DPOP protection, trained on step-1 SFT best.",
+      "classification": "EXPERIMENTAL_IMPROVEMENT",
+      "research_ref": "src_simpo, src_tulu3, src_smaug_dpop, src_iter_rpo",
+      "fix_implemented": "Switched to length-normalized mean log-prob DPO + Smaug DPOP hinge (lambda=0.05) + Iterative RPO NLL anchor (0.15) on 98 zero-leakage pairs; logged INLOOP-20 before recommending.",
+      "validation": "dpo_length_norm_and_dpop_present PASS (experimental Kaggle run pending)."
+    },
+    {
+      "id": "rc_08",
+      "failure_pattern": "FP16 training instability risks, padding bias in src/ loss, scheduler desync on overflow, weight decay on norms/embeddings",
+      "system_component": "src/bhondu_ai/training/trainer.py, model/transformer.py, evaluation/evaluator.py, BhonduLLM RMSNorm",
+      "evidence": "Code inspection: trainer.py weighted loss by targets.numel(), raised on scaled inf grads before unscale_, stepped scheduler on skipped updates; transformer.py softmax all-masked NaN; RMSNorm computed pow(2)/rsqrt in fp16.",
+      "classification": "CONFIRMED_REQUIRED_FIX",
+      "research_ref": "src_pytorch_amp",
+      "fix_implemented": "Backed up and patched all 4 src/ files + app.py + notebook Cell 5/6/10 (FP32 internal RMSNorm, grouped AdamW decay, non-pad token weighting, scale-checked scheduler.step).",
+      "validation": "AST valid on all 5 repaired files + notebook checks PASS (PyTorch runtime verification pending Kaggle T4)."
+    }
+  ]
+}

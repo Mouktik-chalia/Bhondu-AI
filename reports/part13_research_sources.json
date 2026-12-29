@@ -1,0 +1,168 @@
+{
+  "schema_version": "13.0",
+  "verified_date": "2026-12-27",
+  "sources": [
+    {
+      "id": "src_mobilellm",
+      "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+      "authors": "Zechun Liu et al. (Meta)",
+      "venue_or_id": "arXiv:2402.14905",
+      "url": "https://arxiv.org/abs/2402.14905",
+      "verified_date": "2026-12-27",
+      "key_finding": "Deep-and-thin Transformer architecture combined with embedding sharing, GQA, and SwiGLU substantially improves sub-billion parameter language models on reasoning and chat tasks."
+    },
+    {
+      "id": "src_smollm2",
+      "title": "SmolLM2: When Smol Goes Big — Data-Centric Training of a Small Language Model",
+      "authors": "Hugging Face SmolLM team",
+      "venue_or_id": "arXiv:2502.02737 / Hugging Face blog",
+      "url": "https://huggingface.co/blog/smollm2",
+      "verified_date": "2026-12-27",
+      "key_finding": "SmolLM2-135M (30L, d=576, 9H/3KV GQA, RMSNorm, SwiGLU, RoPE) trained on 2 trillion tokens using FineWeb-Edu, DCLM, FineMath, and Stack-Edu — illustrating how heavily data-dependent factual/reasoning ability is at ~100M scale."
+    },
+    {
+      "id": "src_chinchilla",
+      "title": "Training Compute-Optimal Large Language Models",
+      "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch et al. (DeepMind)",
+      "venue_or_id": "arXiv:2203.15556",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "verified_date": "2026-12-27",
+      "key_finding": "Compute-optimal pretraining requires roughly ~20 tokens per parameter (~1.6B tokens minimum for an 80.9M model), and small deployment models are commonly overtrained far beyond that."
+    },
+    {
+      "id": "src_tinystories",
+      "title": "TinyStories: How Small Can Language Models Be and Still Speak Coherent English?",
+      "authors": "Ronen Eldan and Yuanzhi Li (Microsoft Research)",
+      "venue_or_id": "arXiv:2305.07759",
+      "url": "https://arxiv.org/abs/2305.07759",
+      "verified_date": "2026-12-27",
+      "key_finding": "Sub-10M models can speak coherent English when entropy/noise is constrained to clean domain data, demonstrating that data quality and breadth—not just parameter count—drive small-model coherence."
+    },
+    {
+      "id": "src_llamapro",
+      "title": "LLaMA Pro: Progressive LLaMA with Block Expansion",
+      "authors": "Chengyue Wu et al.",
+      "venue_or_id": "arXiv:2401.02415",
+      "url": "https://arxiv.org/abs/2401.02415",
+      "verified_date": "2026-12-27",
+      "key_finding": "Zero-initializing output projections of appended residual blocks yields an exact identity mapping at step 0, preserving pretrained behavior during continued pretraining."
+    },
+    {
+      "id": "src_lima",
+      "title": "LIMA: Less Is More for Alignment",
+      "authors": "Chunting Zhou et al. (Meta AI)",
+      "venue_or_id": "arXiv:2305.11206",
+      "url": "https://arxiv.org/abs/2305.11206",
+      "verified_date": "2026-12-27",
+      "key_finding": "Superficial Alignment Hypothesis: most factual knowledge is acquired during pretraining, while SFT teaches style, formatting, and conversational interaction patterns."
+    },
+    {
+      "id": "src_smaug_dpop",
+      "title": "Smaug: Fixing Failure Modes of Preference Optimisation with DPO-Positive",
+      "authors": "Arka Pal, Deep Karkhanis, Samuel Dooley, Manley Roberts, Siddartha Naidu, Colin White",
+      "venue_or_id": "arXiv:2402.13228",
+      "url": "https://arxiv.org/abs/2402.13228",
+      "verified_date": "2026-12-27",
+      "key_finding": "Standard DPO can reduce absolute likelihood of chosen responses (especially with low edit distance); adding a DPOP hinge penalty on chosen log-prob drops mitigates collapse."
+    },
+    {
+      "id": "src_simpo",
+      "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+      "authors": "Yu Meng, Mengzhou Xia, Danqi Chen (Princeton)",
+      "venue_or_id": "arXiv:2405.14734",
+      "url": "https://arxiv.org/abs/2405.14734",
+      "verified_date": "2026-12-27",
+      "key_finding": "Unnormalized summed log-probabilities introduce length bias; length-normalized average log-probability removes verbosity preference and stabilizes training."
+    },
+    {
+      "id": "src_iter_rpo",
+      "title": "Iterative Reasoning Preference Optimization",
+      "authors": "Richard Yuanzhe Pang, Weizhe Yuan, Kyunghyun Cho, He He, Sainbayar Sukhbaatar, Jason Weston",
+      "venue_or_id": "arXiv:2404.19733",
+      "url": "https://arxiv.org/abs/2404.19733",
+      "verified_date": "2026-12-27",
+      "key_finding": "Augmenting DPO loss with an NLL term on winning completions anchors generative quality and prevents reasoning/format degradation."
+    },
+    {
+      "id": "src_tulu3",
+      "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "authors": "Allen AI Tulu 3 team",
+      "venue_or_id": "arXiv:2411.15124",
+      "url": "https://arxiv.org/abs/2411.15124",
+      "verified_date": "2026-12-27",
+      "key_finding": "In ablations comparing sum vs length-normalized DPO, length-normalized DPO consistently outperformed standard sum-based DPO and was selected for final post-training."
+    },
+    {
+      "id": "src_ifeval",
+      "title": "Instruction-Following Evaluation for Large Language Models (IFEval)",
+      "authors": "Jeffrey Zhou et al. (Google / Yale)",
+      "venue_or_id": "arXiv:2311.07911",
+      "url": "https://arxiv.org/abs/2311.07911",
+      "verified_date": "2026-12-27",
+      "key_finding": "Programmatically verifiable deterministic checks (counts, formatting, sentence bounds, exact words) avoid subjectivity and false positives of heuristic/self-eval scoring."
+    },
+    {
+      "id": "src_petrov_tok",
+      "title": "Language Model Tokenizers Introduce Unfairness Between Languages",
+      "authors": "Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr, Adel Bibi",
+      "venue_or_id": "NeurIPS 2023 / arXiv:2305.15425",
+      "url": "https://arxiv.org/abs/2305.15425",
+      "verified_date": "2026-12-27",
+      "key_finding": "Uneven tokenization fertility inflates sequence lengths, reduces effective context window, and increases quadratic attention cost for under-represented languages."
+    },
+    {
+      "id": "src_kalai_halluc",
+      "title": "Calibrated Language Models Must Hallucinate",
+      "authors": "Adam Tauman Kalai and Santosh S. Vempala",
+      "venue_or_id": "STOC 2024 / arXiv:2311.14648",
+      "url": "https://arxiv.org/abs/2311.14648",
+      "verified_date": "2026-12-27",
+      "key_finding": "Calibrated pretraining statistically forces guessing on arbitrary rare/unknown facts (monofacts); explicit post-training abstention intervention is required."
+    },
+    {
+      "id": "src_rtuning",
+      "title": "R-Tuning: Instructing Large Language Models to Say 'I Don't Know'",
+      "authors": "Hanning Zhang et al.",
+      "venue_or_id": "NAACL / arXiv:2311.09677",
+      "url": "https://arxiv.org/abs/2311.09677",
+      "verified_date": "2026-12-27",
+      "key_finding": "Training models explicitly to abstain on unknown/out-of-knowledge prompts reduces hallucinations and generalizes refusal as a meta-skill."
+    },
+    {
+      "id": "src_multiturn_lost",
+      "title": "LLMs Get Lost In Multi-Turn Conversation",
+      "authors": "Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville (Microsoft Research)",
+      "venue_or_id": "arXiv:2505.06120",
+      "url": "https://arxiv.org/abs/2505.06120",
+      "verified_date": "2026-12-27",
+      "key_finding": "Multi-turn conversations show large degradation (~39% average) driven by premature wrong answers and failure to recover; early wrong turns anchor subsequent replies."
+    },
+    {
+      "id": "src_pytorch_amp",
+      "title": "PyTorch Automatic Mixed Precision (GradScaler) & RMSNorm Documentation",
+      "authors": "PyTorch",
+      "venue_or_id": "Official PyTorch Documentation",
+      "url": "https://pytorch.org/docs/stable/amp.html",
+      "verified_date": "2026-12-27",
+      "key_finding": "When GradScaler skips an optimizer step due to FP16 overflow, scaler.get_scale() drops; lr_scheduler.step() should be gated on scale >= old_scale. RMSNorm reductions should accumulate in float32."
+    },
+    {
+      "id": "src_minimind",
+      "title": "MiniMind: Train a 26M-64M LLM from Scratch in Native PyTorch",
+      "authors": "Jingyao Gong",
+      "venue_or_id": "GitHub Open-Source Repository",
+      "url": "https://github.com/jingyaogong/minimind",
+      "verified_date": "2026-12-27",
+      "key_finding": "Demonstrates clean white-box native PyTorch pretraining, SFT, LoRA, and DPO pipelines at tiny scale (~26M-64M) — studied for engineering structure only (no weights or datasets imported)."
+    },
+    {
+      "id": "src_fineweb_edu",
+      "title": "FineWeb-Edu Dataset Card",
+      "authors": "HuggingFaceFW",
+      "venue_or_id": "ODC-BY 1.0",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+      "verified_date": "2026-12-27",
+      "key_finding": "Common Crawl web text filtered by a classifier trained on Llama-3-70B-Instruct educational scores (0-5); ODC-BY 1.0 license requires attribution."
+    }
+  ]
+}
